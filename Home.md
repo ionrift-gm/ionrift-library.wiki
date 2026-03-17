@@ -4,7 +4,8 @@ Welcome to the Ionrift module documentation.
 
 ## Guides
 
-- **[Setup Guide](Setup-Guide)** - Installation, first-time setup, troubleshooting, and FAQ
+- **[Setup: Core Library](Setup:-Core-Library)** - Installation and Creature Indexing
+- **[Setup: Resonance](Setup:-Resonance)** - Sound Configuration and Presets
 
 ## Modules
 
