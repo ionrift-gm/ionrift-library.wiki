@@ -22,6 +22,10 @@ After installing, two separate setup wizards are available. They do different th
 
 These are under **Game Settings > Module Settings**, listed separately. Make sure you scroll to the correct module section.
 
+### Library Settings
+
+![Library module settings](https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/library-settings.png)
+
 ### Library Setup (Creature Index)
 
 1. Open **Game Settings > Module Settings > Ionrift Library**
@@ -29,13 +33,25 @@ These are under **Game Settings > Module Settings**, listed separately. Make sur
 3. Walk through the three steps: Ingest Core Data, Scan Expansion Modules, Integrity Verification
 4. Done. The creature classifier is now active.
 
+![Library wizard - initial state](https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/library-wizard-step1.png)
+
+![Library wizard - all steps complete](https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/library-wizard-complete.png)
+
+### Resonance Settings
+
+![Resonance module settings](https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/resonance-settings.png)
+
 ### Resonance Setup (Sound Configuration)
 
 1. Open **Game Settings > Module Settings > Ionrift Resonance**
 2. Click **Open Attunement Protocol**
-3. **Step 1 - Sound Provider**: Connect Syrinscape (optional). If you only want local sounds, leave the token blank and click "Skip" or "Verify" to proceed in Local-Only mode.
-4. **Step 2 - Apply Sound Preset**: Select **"Ionrift SFX Pack"** to activate ~400 built-in sounds. This is the step most users are looking for.
+3. **Step 1 - Sound Provider**: Connect Syrinscape (optional). If you only want local sounds, select "Foundry Audio Only" to proceed in Local-Only mode.
+4. **Step 2 - Apply Sound Preset**: Select **"Ionrift SFX Pack"** to activate 370+ built-in sounds. This is the step most users are looking for.
 5. **Step 3 - Final Verification**: Confirm and finish.
+
+![Resonance wizard - preset selection](https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/resonance-wizard-preset.png)
+
+![Resonance wizard - protocol complete](https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/resonance-wizard-complete.png)
 
 If you don't see an "Ionrift Resonance" section in Module Settings at all, see Troubleshooting below.
 
