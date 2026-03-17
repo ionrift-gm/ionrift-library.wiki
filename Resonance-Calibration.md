@@ -1,6 +1,6 @@
 # Resonance Calibration UI
 
-Once you've completed the initial [Attunement Protocol](Setup:-Resonance), you can dive into the **Resonance Calibration** tool to fine-tune exactly what sounds play and when. 
+Once you've completed the initial [Attunement Protocol](Setup-Resonance), you can dive into the **Resonance Calibration** tool to fine-tune exactly what sounds play and when. 
 
 ## Opening Calibration
 1. Navigate to **Game Settings** > **Module Settings** 
@@ -29,7 +29,7 @@ To change a sound:
 ---
 
 ### Tier 3: Monsters
-This tier allows you to quickly assign pain and attack sounds to entire families of creatures at once, utilizing the [Ionrift Library's Creature Indexing](Setup:-Core-Library). 
+This tier allows you to quickly assign pain and attack sounds to entire families of creatures at once, utilizing the [Ionrift Library's Creature Indexing](Setup-Core-Library). 
 
 ![Calibration Monsters](https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/resonance-calibration-monsters.png)
 

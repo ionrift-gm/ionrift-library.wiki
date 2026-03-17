@@ -25,12 +25,17 @@ Open **Game Settings > Module Settings** and scroll to **Ionrift Resonance**.
 
 ## Sound Configuration
 
-1. Click **Open Attunement Protocol**
-2. **Step 1 - Sound Provider**: Connect Syrinscape (optional). If you only want local sounds, select "Foundry Audio Only" to proceed in Local-Only mode.
-3. **Step 2 - Apply Sound Preset**: Select **"Ionrift SFX Pack"** to activate 370+ built-in sounds. This is the step most users are looking for.
-4. **Step 3 - Final Verification**: Confirm and finish.
+Click **Open Attunement Protocol** from the Resonance settings panel to start the sound setup wizard.
+
+1. **Sound Provider**: Choose your audio source. Connect Syrinscape if you have it, or select "Foundry Audio Only" to use local sounds only.
+
+![Resonance wizard - sound provider](https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/resonance-wizard-provider.png)
+
+2. **Apply Sound Preset**: Select **"Ionrift SFX Pack"** to activate 370+ built-in sounds. This is the step most users are looking for.
 
 ![Resonance wizard - preset selection](https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/resonance-wizard-preset.png)
+
+3. **Final Verification**: Confirm and finish.
 
 Once all steps show "Done", click **Finish Attunement**.
 
