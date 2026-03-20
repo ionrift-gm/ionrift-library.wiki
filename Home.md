@@ -8,7 +8,7 @@ Welcome to the Ionrift module documentation.
 - **[Setup: Resonance](Setup-Resonance)** - Sound Configuration and Presets
 - **[Resonance Calibration](Resonance-Calibration)** - Tuning, Customizing, and Binding specific Sounds
 - **[Advanced Diagnostics](Advanced-Diagnostics)** - Manifest Inspection and Troubleshooting Tools
-- [5 Fixing Generic Attack Sounds](5-Fixing-Generic-Attack-Sounds) - Silencing or replacing fallback sounds per creature
+- [5 Targeting Sounds Per Creature](5-Targeting-Sounds-Per-Creature) - Scoping specific sounds to a creature or attack
 
 ## Modules
 
