@@ -24,14 +24,13 @@ This scopes the binding to a single attack on a single creature. Nothing else ch
 
 ![Item Sound Configuration window - all slots empty](https://raw.githubusercontent.com/ionrift-gm/ionrift-resonance/main/docs/img/item-sound-config-empty.png)
 
-Two options from here:
+From here, search the Pack or Syrinscape tabs and select something that fits the creature. Click the + to add it to the slot. This overrides the fallback for that attack only.
 
-- **Assign a specific sound** - search the Pack or Syrinscape tabs and select something that fits the creature. Click the + to add it to the slot.
-- **Mute this slot** - close the picker without selecting, then click the mute icon on the slot row. This silences the initial swing sound for this attack only.
+Click **Save**. The change applies only to that item on that actor. `NO BINDING` means "use the fallback chain" - leaving a slot empty doesn't silence it, it falls through to the default.
 
-Click **Save**. The change applies only to that item on that actor.
+Use item overrides when a creature is hitting the wrong fallback and a more fitting sound exists - when a Tail should sound like a slam rather than a sword swing, or when one attack needs its own specific binding.
 
-Use item overrides when a creature is playing the wrong sound and the change should stay scoped to that actor - when one attack needs its own sound, or when the initial swing needs silencing on one creature without pulling the fallback for everything else.
+To silence a slot entirely rather than replace it, use **Browse Files** in the Sound Picker to assign a silent audio file (a 0.1s empty `.ogg` or `.wav`). The chain stops at the item binding, but nothing audible plays. This is a workaround - there's no native per-item mute toggle yet.
 
 ---
 
@@ -56,4 +55,4 @@ By default Resonance plays two sounds per attack:
 
 Phase 1 is the initial sound - the swing or cast at the moment of the attack action. That's by design - the swing fires at the attack moment, the impact fires when the roll resolves. Two separate beats rather than one. The timing between Phase 1 and Phase 2 is controlled by the **Vocal Delay (after impact)** offset in the Orchestration tab.
 
-To skip Phase 1 entirely for a creature, use the item override approach above and mute the Attack / Cast slot on each of its attack items.
+To skip Phase 1 entirely, either mute the relevant fallback sound (`CORE_WHOOSH` for melee) in the Calibration tab, or assign a silent audio file per-item (see Option 1). Item overrides replace sounds, Calibration controls whether the fallback plays at all.
