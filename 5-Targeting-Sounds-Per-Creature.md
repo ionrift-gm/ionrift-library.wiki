@@ -2,7 +2,7 @@
 
 Resonance works through a resolution chain when a creature attacks. If nothing specific is configured for a creature or its weapon, it falls back to a generic swing sound (`CORE_WHOOSH`). That's expected behaviour - a bone devil's Tail attack plays a sword swing because no Tail-specific mapping exists yet. This page shows how to scope sounds to a specific creature or attack.
 
-There are two ways to fix this. The targeted way is almost always better.
+There are two approaches. The targeted way is almost always better.
 
 ---
 
