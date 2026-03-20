@@ -30,7 +30,9 @@ Click **Save**. The change applies only to that item on that actor. `NO BINDING`
 
 Use item overrides when a creature is hitting the wrong fallback and a more fitting sound exists - when a Tail should sound like a slam rather than a sword swing, or when one attack needs its own specific binding.
 
-To silence a slot entirely rather than replace it, use **Browse Files** in the Sound Picker to assign a silent audio file (a 0.1s empty `.ogg` or `.wav`). The chain stops at the item binding, but nothing audible plays. This is a workaround - there's no native per-item mute toggle yet.
+To silence a slot entirely rather than replace it, click the **speaker icon** on the row. It toggles to a red crossed-out speaker and the badge changes to "MUTED". The chain stops at the item binding but nothing plays. Click again to unmute.
+
+![Item Sound Configuration with Attack / Cast muted](https://raw.githubusercontent.com/ionrift-gm/ionrift-resonance/main/docs/img/item-sound-config-muted.png)
 
 ---
 
@@ -55,4 +57,4 @@ By default Resonance plays two sounds per attack:
 
 Phase 1 is the initial sound - the swing or cast at the moment of the attack action. That's by design - the swing fires at the attack moment, the impact fires when the roll resolves. Two separate beats rather than one. The timing between Phase 1 and Phase 2 is controlled by the **Vocal Delay (after impact)** offset in the Orchestration tab.
 
-To skip Phase 1 entirely, either mute the relevant fallback sound (`CORE_WHOOSH` for melee) in the Calibration tab, or assign a silent audio file per-item (see Option 1). Item overrides replace sounds, Calibration controls whether the fallback plays at all.
+To skip Phase 1 entirely, either mute the relevant fallback sound (`CORE_WHOOSH` for melee) in the Calibration tab, or mute the Attack / Cast slot per-item (see Option 1). Item overrides and mutes replace sounds, Calibration controls whether the fallback plays at all.
