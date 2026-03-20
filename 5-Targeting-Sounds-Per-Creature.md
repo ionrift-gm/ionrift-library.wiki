@@ -17,6 +17,8 @@ This scopes the fix to a single attack on a single creature. Nothing else change
 ![Actor sheet with item overflow menu open](https://raw.githubusercontent.com/ionrift-gm/ionrift-resonance/main/docs/img/item-overflow-menu.png)
 
 4. Select **Configure Sounds**
+
+![Configure Sounds option highlighted in the item header menu](https://raw.githubusercontent.com/ionrift-gm/ionrift-resonance/main/docs/img/item-configure-sounds-menu.png)
 5. In the **Attack / Cast** slot, click the edit icon to open the Sound Picker
 
 ![Item Sound Configuration window - all slots empty](https://raw.githubusercontent.com/ionrift-gm/ionrift-resonance/main/docs/img/item-sound-config-empty.png)
