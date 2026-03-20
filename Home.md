@@ -4,11 +4,11 @@ Welcome to the Ionrift module documentation.
 
 ## Guides
 
-- **[Setup: Core Library](Setup-Core-Library)** - Installation and Creature Indexing
-- **[Setup: Resonance](Setup-Resonance)** - Sound Configuration and Presets
-- **[Resonance Calibration](Resonance-Calibration)** - Tuning, Customizing, and Binding specific Sounds
-- **[Advanced Diagnostics](Advanced-Diagnostics)** - Manifest Inspection and Troubleshooting Tools
-- [5 Targeting Sounds Per Creature](5-Targeting-Sounds-Per-Creature) - Scoping specific sounds to a creature or attack
+- **[Setup: Core Library](1-Setup-Core-Library)** - Installation and Creature Indexing
+- **[Setup: Resonance](2-Setup-Resonance)** - Sound Configuration and Presets
+- **[Resonance Calibration](3-Resonance-Calibration)** - Tuning, Customizing, and Binding specific Sounds
+- **[Advanced Diagnostics](4-Advanced-Diagnostics)** - Manifest Inspection and Troubleshooting Tools
+- **[Targeting Sounds Per Creature](5-Targeting-Sounds-Per-Creature)** - Scoping specific sounds to a creature or attack
 
 ## Modules
 
