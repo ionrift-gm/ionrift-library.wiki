@@ -13,8 +13,13 @@ This scopes the fix to a single attack on a single creature. Nothing else change
 1. Open the bone devil's (or any creature's) actor sheet
 2. Find the attack item in the inventory (e.g. "Tail", "Sting", "Claws")
 3. Click the **three-dot overflow menu** on the item row
+
+![Screenshot 2026-03-20 111406](IMAGE_URL_PLACEHOLDER_1)
+
 4. Select **Configure Sounds**
 5. In the **Attack / Cast** slot, click the edit icon to open the Sound Picker
+
+![Screenshot 2026-03-20 111534](IMAGE_URL_PLACEHOLDER_2)
 
 From here you have two options:
 
