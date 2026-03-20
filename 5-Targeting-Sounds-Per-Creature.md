@@ -58,6 +58,6 @@ By default Resonance plays two sounds per attack:
 1. **Phase 1** (the attack moment) - swing, cast, or throw sound
 2. **Phase 2** (the result) - hit, miss, or spell impact - plus pain/death vocals if damage lands
 
-The initial sound normac describes is Phase 1. It is deliberate - the sequence is meant to sell the weight of the attack. The timing between Phase 1 and Phase 2 is controlled by the **Vocal Delay (after impact)** offset in the Orchestration tab.
+Phase 1. It is deliberate - the swing fires at the attack moment, the impact fires when the roll resolves - two separate beats rather than one. The timing between Phase 1 and Phase 2 is controlled by the **Vocal Delay (after impact)** offset in the Orchestration tab.
 
 If you prefer to skip Phase 1 entirely for a creature, use the item override approach above and mute the Attack / Cast slot on each of its attack items.
