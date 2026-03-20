@@ -24,19 +24,14 @@ This scopes the binding to a single attack on a single creature. Nothing else ch
 
 ![Item Sound Configuration window - all slots empty](https://raw.githubusercontent.com/ionrift-gm/ionrift-resonance/main/docs/img/item-sound-config-empty.png)
 
-From here you have two options:
+Two options from here:
 
 - **Assign a specific sound** - search the Pack or Syrinscape tabs and select something that fits the creature. Click the + to add it to the slot.
 - **Mute this slot** - close the picker without selecting, then click the mute icon on the slot row. This silences the initial swing sound for this attack only.
 
 Click **Save**. The change applies only to that item on that actor.
 
-### When to use this
-
-Use item overrides when:
-- A specific creature is playing the wrong sound and you want to fix it without touching anything else
-- You want to assign a unique sound to one creature's attack
-- You want to silence the initial swing for one creature while keeping the generic swing for everything else
+Use item overrides when a creature is playing the wrong sound and the change should stay scoped to that actor - when one attack needs its own sound, or when the initial swing needs silencing on one creature without pulling the fallback for everything else.
 
 ---
 
@@ -44,9 +39,9 @@ Use item overrides when:
 
 Open **Resonance Calibration** from Module Settings. Find `CORE_WHOOSH` in the Core Events tier. Click the speaker icon to mute it.
 
-This silences the generic swing for every creature and attack that falls through to the fallback - not just the bone devil. If most of your creatures have no specific mapping, this will silence a lot of initial sounds at once.
+This silences the generic swing for every creature and attack that falls through to the fallback - not just the bone devil. If most creatures have no specific mapping, this will silence a lot of initial sounds at once.
 
-Use this if you want no initial swing sounds at all and plan to assign specific sounds per-creature, or if you prefer the two-beat sequence to start with the hit/miss sound rather than a swing.
+Use this when no initial swing sounds are needed at all, or when the preference is for the two-beat sequence to start with the hit/miss sound rather than a swing.
 
 **Note**: Muting the fallback does not affect attacks that have a specific sound already mapped (via item override or creature classification). Those will continue to play their assigned sounds.
 
@@ -59,6 +54,6 @@ By default Resonance plays two sounds per attack:
 1. **Phase 1** (the attack moment) - swing, cast, or throw sound
 2. **Phase 2** (the result) - hit, miss, or spell impact - plus pain/death vocals if damage lands
 
-Phase 1 is the initial sound - the swing or cast at the moment of the attack action. It is deliberate - the swing fires at the attack moment, the impact fires when the roll resolves. Two separate beats rather than one. The timing between Phase 1 and Phase 2 is controlled by the **Vocal Delay (after impact)** offset in the Orchestration tab.
+Phase 1 is the initial sound - the swing or cast at the moment of the attack action. That's by design - the swing fires at the attack moment, the impact fires when the roll resolves. Two separate beats rather than one. The timing between Phase 1 and Phase 2 is controlled by the **Vocal Delay (after impact)** offset in the Orchestration tab.
 
-If you prefer to skip Phase 1 entirely for a creature, use the item override approach above and mute the Attack / Cast slot on each of its attack items.
+To skip Phase 1 entirely for a creature, use the item override approach above and mute the Attack / Cast slot on each of its attack items.
