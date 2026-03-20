@@ -8,7 +8,7 @@ There are two approaches. The targeted way is almost always better.
 
 ## Option 1: Item override (targeted)
 
-This scopes the fix to a single attack on a single creature. Nothing else changes.
+This scopes the binding to a single attack on a single creature. Nothing else changes.
 
 1. Open the bone devil's (or any creature's) actor sheet
 2. Find the attack item in the inventory (e.g. "Tail", "Sting", "Claws")
@@ -19,6 +19,7 @@ This scopes the fix to a single attack on a single creature. Nothing else change
 4. Select **Configure Sounds**
 
 ![Configure Sounds option highlighted in the item header menu](https://raw.githubusercontent.com/ionrift-gm/ionrift-resonance/main/docs/img/item-configure-sounds-menu.png)
+
 5. In the **Attack / Cast** slot, click the edit icon to open the Sound Picker
 
 ![Item Sound Configuration window - all slots empty](https://raw.githubusercontent.com/ionrift-gm/ionrift-resonance/main/docs/img/item-sound-config-empty.png)
