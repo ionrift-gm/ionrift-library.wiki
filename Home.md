@@ -4,11 +4,16 @@ Welcome to the Ionrift module documentation.
 
 ## Guides
 
+### Resonance (Combat Sounds)
 - **[Setup: Core Library](1-Setup-Core-Library)** - Installation and Creature Indexing
 - **[Setup: Resonance](2-Setup-Resonance)** - Sound Configuration and Presets
 - **[Resonance Calibration](3-Resonance-Calibration)** - Tuning, Customizing, and Binding specific Sounds
 - **[Advanced Diagnostics](4-Advanced-Diagnostics)** - Manifest Inspection and Troubleshooting Tools
 - **[Targeting Sounds Per Creature](5-Targeting-Sounds-Per-Creature)** - Scoping specific sounds to a creature or attack
+
+### Respite (Structured Rests)
+- **[Setup: Respite](6-Setup-Respite)** - Installation, Settings, and Starting a Rest
+- **[Respite Rest Flow](7-Respite-Rest-Flow)** - Walkthrough of each rest phase with screenshots
 
 ## Modules
 
@@ -16,6 +21,7 @@ Welcome to the Ionrift module documentation.
 |--------|-------------|--------|
 | [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) | Shared logic and creature classifier | v1.4.5 |
 | [Ionrift Resonance](https://github.com/ionrift-gm/ionrift-resonance) | Automated combat sound effects | v2.2.2 |
+| [Ionrift Respite](https://github.com/ionrift-gm/ionrift-respite) | Structured long rest phases | v1.0.0 |
 | [Ionrift Animator](https://github.com/ionrift-gm/ionrift-daggerheart-animator) | Daggerheart attack animations | v1.0.12 |
 
 ## Support
