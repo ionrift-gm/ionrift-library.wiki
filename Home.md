@@ -26,5 +26,5 @@ Welcome to the Ionrift module documentation.
 
 ## Support
 
-- [Discord](https://discord.gg/YmgdNNu4) - Bug reports, questions, feature requests
+- [Discord](https://discord.gg/8p9Fp6wa) - Bug reports, questions, feature requests
 - [Patreon](https://patreon.com/ionrift) - Dev updates, early access

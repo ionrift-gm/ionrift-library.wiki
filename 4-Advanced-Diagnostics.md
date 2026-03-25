@@ -23,7 +23,7 @@ This is highly useful for troubleshooting. It verifies:
 
 ![System Diagnostics](https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/library-system-diagnostics.png)
 
-If you are experiencing unexpected behavior, running this diagnostic is the first step. If any tests show up as **Failed (Red)**, taking a screenshot of this window and posting it in the [Ionrift Discord](https://discord.gg/YmgdNNu4) will rapidly accelerate support.
+If you are experiencing unexpected behavior, running this diagnostic is the first step. If any tests show up as **Failed (Red)**, taking a screenshot of this window and posting it in the [Ionrift Discord](https://discord.gg/8p9Fp6wa) will rapidly accelerate support.
 
 ---
 

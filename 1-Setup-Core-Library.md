@@ -46,7 +46,7 @@ Make sure you have the DnD5e SRD module (or your game system equivalent) install
 
 ### "Integrity Verification shows failures"
 
-Run **System Diagnostics** from the Library settings panel. If specific creatures show classification mismatches, the classifier may need an update. Report the diagnostic output on [Discord](https://discord.gg/YmgdNNu4).
+Run **System Diagnostics** from the Library settings panel. If specific creatures show classification mismatches, the classifier may need an update. Report the diagnostic output on [Discord](https://discord.gg/8p9Fp6wa).
 
 ## Checking Versions
 
