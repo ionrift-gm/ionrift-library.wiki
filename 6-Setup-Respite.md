@@ -39,6 +39,7 @@ All settings are under **Game Settings > Module Settings > Ionrift Respite**.
 | Track Food & Water | Enables the rations phase between Activities and Events |
 | Partial Sustenance | Allows half rations without full starvation penalties |
 | Content Packs | Enable or disable expansion event packs per terrain |
+| Campfire Token Name | Name of the scene token to sync with the campfire light (default: Campfire) |
 | Debug Logging | Console diagnostics for troubleshooting (off by default) |
 
 ## What happens next

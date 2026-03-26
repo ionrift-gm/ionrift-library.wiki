@@ -43,9 +43,30 @@ Available activities:
 
 ### Campfire
 
-The campfire is a side panel that opens during activities. The GM drags firewood from inventory to fuel it. Fire level affects encounter modifiers.
+The campfire is a side panel that opens during activities. Players drag Kindling from their inventory onto the fire to fuel it. The GM cannot add firewood directly.
 
-![Campfire lit with firewood stacked](https://raw.githubusercontent.com/ionrift-gm/ionrift-respite/master/assets/screenshots/fire_lit.png)
+Fire level affects both comfort and encounter modifiers:
+
+| Fire Level | Comfort | Encounter DC |
+|------------|---------|-------------|
+| Unlit | -1 step | No modifier |
+| Embers | No change | No modifier |
+| Campfire | No change | +1 (light aids watch) |
+| Bonfire | +1 step | -1 (visible from distance) |
+
+#### Token Linking
+
+The module can sync the campfire state to a token on the canvas. When the campfire is lit, the token's light turns on. When the rest moves past the campfire phase, the light turns off.
+
+To set this up:
+
+1. Place a token on the scene named **Campfire** (or whatever name you set in settings).
+2. Configure the token with a light source (bright radius, dim radius, color, animation).
+3. Start a rest. The module detects the token automatically.
+
+The name match is case-insensitive. If the module finds a matching token, the GM sees a green "linked" indicator in the campfire drawer. If no matching token is found, a warning appears with the expected name.
+
+The module stores the token's original light values before toggling, so your configured light radius and animation are preserved.
 
 Magical shelter (Leomund's Tiny Hut, Mordenkainen's Mansion) and taverns skip campfire management automatically.
 
