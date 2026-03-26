@@ -60,10 +60,13 @@ The module can sync the campfire state to a token on the canvas. When the campfi
 
 Light configuration comes from a **template actor** in your world:
 
-1. Create an Actor named **Campfire** (or whatever name you set in settings).
-2. Open the actor, go to the **Prototype Token** tab, and configure the **Light** section however you want (radius, color, animation).
-3. Place a token from that actor onto your scene.
-4. Start a rest. The module detects the token and reads the light config from the actor.
+1. Create a folder named **Ionrift** in your Actors tab (optional, but keeps things tidy).
+2. Create an Actor named **Campfire** inside that folder (or anywhere in the world).
+3. Open the actor, go to the **Prototype Token** tab, and configure the **Light** section however you want (radius, color, animation).
+4. Place a token from that actor onto your scene.
+5. Start a rest. The module detects the token and reads the light config from the actor.
+
+The module checks for the actor inside an "Ionrift" folder first. If it does not find one there, it falls back to any world actor with a matching name.
 
 When the campfire is lit, the module copies the prototype token's light configuration onto the scene token. When the fire goes out, the light is removed. This means you configure the light once on the actor and every scene that uses a token from it gets the same campfire glow.
 
