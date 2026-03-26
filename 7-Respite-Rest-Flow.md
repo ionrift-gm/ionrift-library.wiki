@@ -58,15 +58,18 @@ Fire level affects both comfort and encounter modifiers:
 
 The module can sync the campfire state to a token on the canvas. When the campfire is lit, the token's light turns on. When the rest moves past the campfire phase, the light turns off.
 
-To set this up:
+Light configuration comes from a **template actor** in your world:
 
-1. Place a token on the scene named **Campfire** (or whatever name you set in settings).
-2. Configure the token with a light source (bright radius, dim radius, color, animation).
-3. Start a rest. The module detects the token automatically.
+1. Create an Actor named **Campfire** (or whatever name you set in settings).
+2. Open the actor, go to the **Prototype Token** tab, and configure the **Light** section however you want (radius, color, animation).
+3. Place a token from that actor onto your scene.
+4. Start a rest. The module detects the token and reads the light config from the actor.
 
-The name match is case-insensitive. If the module finds a matching token, the GM sees a green "linked" indicator in the campfire drawer. If no matching token is found, a warning appears with the expected name.
+When the campfire is lit, the module copies the prototype token's light configuration onto the scene token. When the fire goes out, the light is removed. This means you configure the light once on the actor and every scene that uses a token from it gets the same campfire glow.
 
-The module stores the token's original light values before toggling, so your configured light radius and animation are preserved.
+If no template actor exists, the module uses built-in defaults (warm orange torch glow, bright 20, dim 40).
+
+The name match is case-insensitive. If the module finds a matching token, the GM sees a green "linked" indicator in the campfire drawer.
 
 Magical shelter (Leomund's Tiny Hut, Mordenkainen's Mansion) and taverns skip campfire management automatically.
 
