@@ -29,7 +29,7 @@ To change a sound:
 ---
 
 ### Tier 3: Monsters
-This tier allows you to quickly assign pain and attack sounds to entire families of creatures at once, utilizing the [Ionrift Library's Creature Indexing](Setup-Core-Library). 
+This tier allows you to quickly assign pain and attack sounds to entire families of creatures at once, using the [Ionrift Library's Creature Indexing](Setup-Core-Library). 
 
 ![Calibration Monsters](https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/resonance-calibration-monsters.png)
 
