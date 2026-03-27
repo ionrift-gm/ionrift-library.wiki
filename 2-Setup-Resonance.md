@@ -85,4 +85,4 @@ When reporting errors, include:
 2. What you were doing when it happened
 3. Your module versions
 
-Post to [Discord](https://discord.gg/8p9Fp6wa) or open a [GitHub Issue](https://github.com/ionrift-gm/ionrift-resonance/issues).
+Post to [Discord](https://discord.gg/vFGXf7Fncj) or open a [GitHub Issue](https://github.com/ionrift-gm/ionrift-resonance/issues).
