@@ -22,7 +22,7 @@ Two ways to open the rest flow:
 - **Chat command** - Type `/respite` in the chat bar.
 - **Scene control** - Click the campground icon in the token controls toolbar (left side of the canvas).
 
-![Scene control button](https://raw.githubusercontent.com/ionrift-gm/ionrift-respite/master/assets/screenshots/button.png)
+![Scene control button](https://media.githubusercontent.com/media/ionrift-gm/ionrift-respite/master/assets/screenshots/button.png)
 
 By default, the module intercepts player long rests. When a player clicks "Long Rest" on their character sheet, Respite opens instead of the standard dialog. Toggle this off in settings if you prefer manual triggers only.
 
