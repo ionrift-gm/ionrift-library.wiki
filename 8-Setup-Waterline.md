@@ -10,6 +10,8 @@ Ionrift Waterline adds animated water overlays and procedural border walls to Fo
 
 ## Water FX
 
+[![Water FX Demo](https://img.youtube.com/vi/USmx-8CmQGk/maxresdefault.jpg)](https://youtu.be/USmx-8CmQGk)
+
 ### Detection
 
 Open the **Regions** palette in the left sidebar. Click the **Water FX** button to open the detection dialog.
@@ -32,6 +34,8 @@ Once a Water Region is created, open its config to customise the shader:
 - **Presets** - built-in profiles: River, Lake, Puddle, Coast, Deep Sea. Select one to set all sliders, or save custom profiles per world.
 
 ## Border Walls
+
+[![Border Walls Demo](https://img.youtube.com/vi/_zGnOfai5YA/maxresdefault.jpg)](https://youtu.be/_zGnOfai5YA)
 
 Open the **Walls** palette. Click the **Border Walls** button.
 
