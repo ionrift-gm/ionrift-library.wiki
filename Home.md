@@ -15,6 +15,9 @@ Welcome to the Ionrift module documentation.
 - **[Setup: Respite](6-Setup-Respite)** - Installation, Settings, and Starting a Rest
 - **[Respite Rest Flow](7-Respite-Rest-Flow)** - Walkthrough of each rest phase with screenshots
 
+### Waterline (Water FX)
+- **[Setup: Waterline](8-Setup-Waterline)** - Installation, detection, and FX configuration
+
 ## Modules
 
 | Module | Description | Latest |
@@ -23,6 +26,8 @@ Welcome to the Ionrift module documentation.
 | [Ionrift Resonance](https://github.com/ionrift-gm/ionrift-resonance) | Automated combat sound effects | v2.2.2 |
 | [Ionrift Respite](https://github.com/ionrift-gm/ionrift-respite) | Structured long rest phases | v1.0.0 |
 | [Ionrift Animator](https://github.com/ionrift-gm/ionrift-daggerheart-animator) | Daggerheart attack animations | v1.0.12 |
+| [Ionrift Waterline](https://github.com/ionrift-gm/ionrift-waterline) | Animated water and region FX | v0.1.0 |
+
 
 ## Support
 
