@@ -110,11 +110,9 @@ Events can be:
 - **Complications** - Weather hazards, equipment damage, resource loss
 - **Discoveries** - Beneficial finds, loot, useful locations
 
-Some events present the GM with decision trees: choices that branch into different outcomes. Skill checks show pass/fail results and mechanical consequences.
+Some events present the GM with decision trees: choices that branch into different outcomes. Skill checks resolve on a 4-tier scale based on how far above or below the DC the roll lands. Beat it by 5 or more and you get a triumph. Miss it by less than 5 and the outcome is softer than a full failure. The GM always has override controls with Force Pass and Force Fail buttons.
 
-![Vermin Nest event with group Nature check and pass/fail outcomes](https://media.githubusercontent.com/media/ionrift-gm/ionrift-respite/master/assets/screenshots/pure/12_events_vermin.png)
-
-The GM always has override controls. Force Pass and Force Fail buttons let the GM change any outcome after the roll.
+![Vermin Nest event with group Nature check](https://media.githubusercontent.com/media/ionrift-gm/ionrift-respite/master/assets/screenshots/pure/12_events_vermin.png)
 
 ### Natural 1 and 20
 
