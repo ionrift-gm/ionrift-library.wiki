@@ -66,14 +66,6 @@ Click **Re-import Art Pack** to overwrite the current art. Only one art pack can
 
 Click the trash icon next to the installed pack to remove all art files and revert to placeholder banners.
 
-## Creating art
-
-A few practical notes:
-
-- Fantasy landscape art works well. Aim for mood over detail since these are banner crops.
-- Consistent color temperature across all four phases for a terrain looks more polished.
-- The base module ships a core art pack covering all six terrains. Use it as a reference for dimensions and framing.
-
 ## Questions?
 
 Drop by the [Ionrift Discord](https://discord.gg/ionrift) if you get stuck.
