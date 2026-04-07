@@ -14,6 +14,7 @@ Welcome to the Ionrift module documentation.
 ### Respite (Structured Rests)
 - **[Setup: Respite](6-Setup-Respite)** - Installation, Settings, and Starting a Rest
 - **[Respite Rest Flow](7-Respite-Rest-Flow)** - Walkthrough of each rest phase with screenshots
+- **[Art Packs](Art-Packs)** - Custom terrain art for the rest UI
 
 ### Waterline (Water FX)
 - **[Setup: Waterline](8-Setup-Waterline)** - Installation, detection, and FX configuration
