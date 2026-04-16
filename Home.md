@@ -16,6 +16,9 @@ Welcome to the Ionrift module documentation.
 - **[Respite Rest Flow](7-Respite-Rest-Flow)** - Walkthrough of each rest phase with screenshots
 - **[Art Packs](Art-Packs)** - Custom terrain art for the rest UI
 
+### Patreon & Early Access
+- **[Early Access on The Forge](Early-Access-on-The-Forge)** - Installing EA modules on The Forge hosting platform
+
 ### Waterline (Water FX)
 - **[Setup: Waterline](8-Setup-Waterline)** - Installation, detection, and FX configuration
 
