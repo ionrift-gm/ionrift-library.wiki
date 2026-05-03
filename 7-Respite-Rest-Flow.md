@@ -71,7 +71,7 @@ Starting a long rest deploys a camp directly onto the scene. A campfire pit, wor
 
 ### Campfire
 
-The campfire is a physical token on the map. Click it to open the Campfire Station — adjust the fire level, spend firewood, and view fire tier effects.
+The campfire is a physical token on the map. Click it to open the Campfire Station to adjust the fire level, spend firewood, and view fire tier effects.
 
 ![Campfire station panel — fire tier cards (Embers / Campfire / Bonfire) with Camp Comfort label](images/camp-campfire-station-panel.png)
 
@@ -88,7 +88,7 @@ Taverns and magical shelters (Tiny Hut, Mansion) skip campfire management automa
 
 ### Station tokens
 
-Station tokens use art pack assets when available, Foundry core icons otherwise. Players can drag gear tokens (bedrolls, tents, mess kits) onto the scene from the campfire menu — placement is aesthetic only and has no mechanical effect.
+Station tokens use art pack assets when available, Foundry core icons otherwise. Players can drag gear tokens (bedrolls, tents, mess kits) onto the scene from the campfire menu. Placement is aesthetic only and has no mechanical effect.
 
 ![Station tokens — Randal’s bedroll token placed on the scene canvas with camp station icon overhead](images/camp-station-bedroll-token.png)
 
@@ -168,7 +168,7 @@ Characters with Cook's Utensils can select **Cook a Meal** as their rest activit
 
 ![Cooking tab — recipe list on left, Hearty Stew selected with DC 12, ingredients, and Standard/Ambitious approach](images/cooking-recipe-selection.png)
 
-Completed meals go into the cook's inventory and can be served to the party. Certain meals grant a **Well Fed** buff when consumed — an ActiveEffect with mechanical benefits (advantage on Constitution saves, bonus temp HP) that persists until the next long rest.
+Completed meals go into the cook's inventory and can be served to the party. Certain meals grant a **Well Fed** buff when consumed: an ActiveEffect with mechanical benefits (advantage on Constitution saves, bonus temp HP) that persists until the next long rest.
 
 **Feasts** are meals flagged for party-wide distribution. When served, each party member either eats immediately or receives the meal in their inventory. Feast ingredient costs scale with party size.
 

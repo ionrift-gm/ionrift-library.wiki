@@ -4,7 +4,7 @@ How the camp scene works, station interactions, and gear placement.
 
 ## Camp deployment
 
-When the GM starts a long rest (after setup), the module deploys a camp layout onto the active scene. Station tokens — campfire pit, workbench, weapon rack, medical bedding, and cooking station — are placed automatically around the party's position.
+When the GM starts a long rest (after setup), the module deploys a camp layout onto the active scene. Station tokens (campfire pit, workbench, weapon rack, medical bedding, and cooking station) are placed automatically around the party's position.
 
 ![Full camp deployed — campfire, workbench, weapon rack, bedroll, and cooking station arranged on the River scene](images/camp-hero-canvas.png)
 
@@ -26,7 +26,7 @@ Click any station token on the canvas to open its interaction panel. Each statio
 
 ### Player gear placement
 
-Players can drag gear tokens (bedrolls, tents, mess kits) onto the scene from the campfire menu. Placement is aesthetic only — it does not affect mechanics. The module detects gear by checking each character's inventory, not by token position on the canvas.
+Players can drag gear tokens (bedrolls, tents, mess kits) onto the scene from the campfire menu. Placement is aesthetic only and does not affect mechanics. The module detects gear by checking each character's inventory, not by token position on the canvas.
 
 Gear effects are driven by inventory ownership:
 
@@ -59,7 +59,7 @@ Players pledge firewood from their inventory. The GM can add firewood without co
 
 ### Auto-fire
 
-Tavern terrain lights the campfire automatically — no kindling or cantrip needed. The linked scene token syncs with the hearth state.
+Tavern terrain lights the campfire automatically with no kindling or cantrip needed. The linked scene token syncs with the hearth state.
 
 ### Token linking
 
@@ -75,4 +75,4 @@ When the rest resolves or is cancelled, the module removes all deployed camp and
 
 ## Tavern rests
 
-Tavern terrain skips the camp deployment and campfire management phases entirely. The rest flow moves directly from Setup to Activities. Supplies are assumed to be available — no foraging, hunting, or firewood management.
+Tavern terrain skips the camp deployment and campfire management phases entirely. The rest flow moves directly from Setup to Activities. Supplies are assumed to be available, so there is no foraging, hunting, or firewood management.

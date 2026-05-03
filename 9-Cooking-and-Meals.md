@@ -11,7 +11,7 @@ v2.0 adds a full cooking system. Characters with **Cook's Utensils** proficiency
 To cook, a character needs:
 1. **Cook's Utensils** in their inventory (proficiency required)
 2. A **lit campfire** (Campfire or Bonfire tier)
-3. **Ingredients** — gathered through foraging, hunting, or carried in inventory
+3. **Ingredients** gathered through foraging, hunting, or carried in inventory
 
 ## The cooking tab
 
@@ -50,7 +50,7 @@ Cooked outputs (Spiced Jerky, Smoked Fish) are **shelf-stable** and do not spoil
 
 Meals flagged as feasts can be served to the entire party from a dedicated distribution screen. Each party member either eats immediately or receives the meal in their inventory.
 
-Feast ingredient costs scale with party size using an offset formula — larger parties need proportionally more ingredients.
+Feast ingredient costs scale with party size using an offset formula, so larger parties need proportionally more ingredients.
 
 ![Feast serve — Hearty Stew crafted successfully with Keep in Inventory / Serve Now options and party member avatars](images/cooking-feast-serve-choice.png)
 
@@ -76,9 +76,9 @@ Players drag consumables from their inventory onto the food and water slots. Ite
 ### What counts as food
 
 The module recognises food items by three methods:
-1. **DnD5e consumable subtype** — Items with the `food` subtype
-2. **Respite item flags** — Items with `ionrift-respite.foodType` flag
-3. **Name matching** — "Rations", plus any names in the Custom Food Items setting
+1. **DnD5e consumable subtype**: Items with the `food` subtype
+2. **Respite item flags**: Items with `ionrift-respite.foodType` flag
+3. **Name matching**: "Rations", plus any names in the Custom Food Items setting
 
 Water detection works the same way: Waterskins, Water Flasks, Canteens, and items in the Custom Water Items setting.
 
