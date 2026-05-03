@@ -88,7 +88,7 @@ Taverns and magical shelters (Tiny Hut, Mansion) skip campfire management automa
 
 ### Station tokens
 
-Player gear (bedrolls, tents, mess kits) is placed automatically around the camp based on inventory. Station tokens use art pack assets when available, Foundry core icons otherwise.
+Station tokens use art pack assets when available, Foundry core icons otherwise. Players can drag gear tokens (bedrolls, tents, mess kits) onto the scene from the campfire menu — placement is aesthetic only and has no mechanical effect.
 
 ![Station tokens — Randal’s bedroll token placed on the scene canvas with camp station icon overhead](images/camp-station-bedroll-token.png)
 

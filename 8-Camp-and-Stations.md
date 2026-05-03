@@ -26,15 +26,15 @@ Click any station token on the canvas to open its interaction panel. Each statio
 
 ### Player gear placement
 
-Player gear (bedrolls, tents, mess kits) is detected from inventory and placed around the camp automatically. Each piece of gear provides a mechanical benefit:
+Players can drag gear tokens (bedrolls, tents, mess kits) onto the scene from the campfire menu. Placement is aesthetic only — it does not affect mechanics. The module detects gear by checking each character's inventory, not by token position on the canvas.
+
+Gear effects are driven by inventory ownership:
 
 | Gear | Detection | Effect |
 |------|-----------|--------|
 | Bedroll | Any item with "bedroll" in the name | +1 Hit Die recovery during rest |
 | Tent | Any item with "tent" in the name | Encounter threshold -2, weather protection |
 | Mess Kit | "Mess Kit" or "Cook's Utensils" | Advantage on exhaustion save when campfire is lit |
-
-Gear placement can be adjusted by dragging tokens on the canvas during the Camp phase. Placement must be within 3 squares of the campfire. Tokens cannot overlap.
 
 ## Campfire details
 
