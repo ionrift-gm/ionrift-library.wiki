@@ -160,7 +160,6 @@ These only show up in the grid if the character has the right spells.
 | Activity | What it does | If combat occurs |
 |----------|-------------|-----------------|
 | Identify Items (Scan) | Ritual Detect Magic/Identify. Scan party gear for magical auras. Free action, no activity slot used. | Normal readiness |
-| Attune Item | No check. Pick from un-attuned inventory, tracks attunement slots (X/3). | Disadvantage on initiative (meditation) |
 | Copy Spell | Arcana DC 10 + spell level. Costs 50gp per level. Scroll consumed regardless. | Disadvantage on initiative and surprise |
 
 ### Cooking (profession-gated)
