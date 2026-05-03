@@ -14,7 +14,9 @@ Welcome to the Ionrift module documentation.
 ### Respite (Structured Rests)
 - **[Setup: Respite](6-Setup-Respite)** - Installation, Settings, and Starting a Rest
 - **[Respite Rest Flow](7-Respite-Rest-Flow)** - Walkthrough of each rest phase with screenshots
-- **[Art Packs](Art-Packs)** - Custom terrain art for the rest UI
+- **[Camp and Stations](8-Camp-and-Stations)** - Scene placement, campfire interaction, and workbench stations
+- **[Cooking and Meals](9-Cooking-and-Meals)** - Recipes, feasts, Well Fed buffs, and the meal phase
+- **[Art Packs](Art-Packs)** - Custom terrain and station art for the rest UI
 
 ### Patreon & Early Access
 - **[Early Access on The Forge](Early-Access-on-The-Forge)** - Installing EA modules on The Forge hosting platform
@@ -26,9 +28,9 @@ Welcome to the Ionrift module documentation.
 
 | Module | Description | Latest |
 |--------|-------------|--------|
-| [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) | Shared logic and creature classifier | v1.4.5 |
+| [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) | Shared logic and creature classifier | v2.0.0 |
 | [Ionrift Resonance](https://github.com/ionrift-gm/ionrift-resonance) | Automated combat sound effects | v2.2.2 |
-| [Ionrift Respite](https://github.com/ionrift-gm/ionrift-respite) | Structured long rest phases | v1.0.0 |
+| [Ionrift Respite](https://github.com/ionrift-gm/ionrift-respite) | Structured rest phases | v2.0.0 |
 | [Ionrift Animator](https://github.com/ionrift-gm/ionrift-daggerheart-animator) | Daggerheart attack animations | v1.0.12 |
 | [Ionrift Waterline](https://github.com/ionrift-gm/ionrift-waterline) | Animated water and region FX | v0.1.0 |
 

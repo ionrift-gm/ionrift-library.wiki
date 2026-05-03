@@ -5,9 +5,9 @@ Installation and first-run configuration for Ionrift Respite.
 ## Requirements
 
 - Foundry VTT v12+
-- DnD 5e system
+- DnD 5e system **or** Pathfinder 2e (early support)
 - [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) (required)
-- [Simple Calendar](https://foundryvtt.com/packages/foundryvtt-simple-calendar) (optional, enables date tracking)
+- [Simple Calendar](https://foundryvtt.com/packages/foundryvtt-simple-calendar) (optional, enables date tracking and "already rested today" checks)
 
 ## Installation
 
@@ -22,7 +22,7 @@ Two ways to open the rest flow:
 - **Chat command** - Type `/respite` in the chat bar.
 - **Scene control** - Click the campground icon in the token controls toolbar (left side of the canvas).
 
-![Scene control button](https://media.githubusercontent.com/media/ionrift-gm/ionrift-respite/master/assets/screenshots/button.png)
+![Scene control button — the campground icon in the token controls toolbar](images/scene-control-button.png)
 
 By default, the module intercepts player long rests. When a player clicks "Long Rest" on their character sheet, Respite opens instead of the standard dialog. Toggle this off in settings if you prefer manual triggers only.
 
@@ -30,18 +30,51 @@ By default, the module intercepts player long rests. When a player clicks "Long 
 
 All settings are under **Game Settings > Module Settings > Ionrift Respite**.
 
-| Setting | What it does |
-|---------|-------------|
-| Default Comfort Level | Comfort tier used when the GM skips the override during setup |
-| Intercept Player Rests | Redirects "Long Rest" button clicks through Respite |
-| Armor Doff/Don Advisory | Reminds the GM when characters sleep in heavy armor (Xanathar's) |
-| Study Activity | Enables the Study tile for identifying items, copying spells, Detect Magic |
-| Track Food & Water | Enables the rations phase between Activities and Events |
-| Partial Sustenance | Allows half rations without full starvation penalties |
-| Content Packs | Enable or disable expansion event packs per terrain |
-| Campfire Token Name | Name of the scene token to sync with the campfire light (default: Campfire) |
-| Debug Logging | Console diagnostics for troubleshooting (off by default) |
+![Module settings — Ionrift Respite settings panel showing the v2 settings list](images/setup-module-settings.png)
+
+![Module settings continued — Lock controls, AFK HUD, and attunement options](images/setup-module-settings-2.png)
+
+### Gameplay
+
+| Setting | What it does | Default |
+|---------|-------------|---------|
+| Intercept Player Rests | Redirects "Long Rest" and "Short Rest" button clicks through Respite | On |
+| Armor Sleep Penalties | Characters sleeping in medium/heavy armor recover fewer Hit Dice and cannot reduce exhaustion (Xanathar's). Characters on watch are exempt. | On |
+| Spell Recovery Max Level | Maximum spell slot level recoverable via Arcane Recovery and Natural Recovery. Default matches 2014 rules cap of 5. | 5 |
+| Song of Rest Timing | When the Bard's bonus die is applied: end of short rest (strict) or with first Hit Die spend (immediate, per character). | End of rest |
+| Short Rest: Max Hit Dice | Homebrew rule. Each Hit Die heals for its maximum roll plus CON modifier instead of rolling. Not RAW. | Off |
+| Study Activity | Enables the Study activity during long rests. Requires Arcana or Investigation proficiency. | Off |
+| Training Activity | Enables the Training activity during long rests. Characters level 5 and below can train for XP. | On |
+| Track Food & Water | Shows the Meal phase during long rests. Characters consume rations and water, with advisories for starvation and dehydration. | On |
+| Partial Sustenance | In terrains requiring double rations or water, partial fulfilment grants a benefit instead of a hard fail. | On |
+| Lock Player Quantity Controls | Prevents players from adjusting item quantities on their character sheet. The GM can still modify quantities. | Off |
+| Lock Attunement to Rest | Players can only attune or de-attune items during an active rest. RAW: attunement requires a short rest. | On |
+
+### Menus
+
+| Menu | What it does |
+|------|-------------|
+| Diet Profiles | Per-character dietary rules: what each character can eat and drink. Presets for Warforged, Herbivore, etc. |
+| Content Packs | Enable or disable event and art expansion packs per terrain. Shows event counts. |
+| Reset Rest Date | Clears the "already rested today" flag so the party can rest again on the same in-game day. |
+| Reset Rest State | Emergency escape hatch. Clears stuck rest state, flow locks, removes camp tokens, and reloads all clients. |
+
+### Display
+
+| Setting | What it does | Default |
+|---------|-------------|---------|
+| Ambient AFK HUD | Keeps the party AFK strip visible outside of rest. Toggle off to show it only during rest. | Off |
+| Debug Mode | Console diagnostics for troubleshooting. | Off |
+
+## System support
+
+| System | Status | What works |
+|--------|--------|------------|
+| DnD 5e | Full | All activities, recovery, events, campfire, cooking, short rest |
+| Pathfinder 2e | Early | Core rest flow, campfire, events, activity grid, HP/focus recovery. PF2e-specific activities (Treat Wounds, Refocus) are planned. |
+
+When running PF2e, the module shows a one-time advisory on first load explaining what's supported and what's coming.
 
 ## What happens next
 
-Once a rest starts, it moves through four phases in order. See the **[Respite Rest Flow](6-Respite-Rest-Flow)** guide for a walkthrough of each phase.
+Once a rest starts, it moves through several phases in order. See the **[Respite Rest Flow](7-Respite-Rest-Flow)** guide for a walkthrough of each phase.
