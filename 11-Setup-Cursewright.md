@@ -59,7 +59,7 @@ Cursewright tracks how the player uses the cursed item. Each use (attack roll, s
 > *"For a moment, the sword felt heavier than it should."*
 > *"A faint ringing in your ears. It fades, but slowly."*
 
-![Escalation hint — a whispered message in the chat log](images/cw-escalation-hint.png)
+![Escalation notification — the GM sees Oathcleaver's curse progressing at Stage 15 of 60 with narrative text](images/cw-escalation-hint.png)
 
 The GM receives private notifications tracking the escalation progress. When the threshold is reached, the activation dialog appears.
 
@@ -67,11 +67,11 @@ The GM receives private notifications tracking the escalation progress. When the
 
 When an item is ready to activate, the GM sees a dialog with three choices:
 
-![Activation dialog — Apply & Narrate, Silent Activate, and Not Yet buttons](images/cw-activation-dialog.png)
+![Activation dialog — Gauntlets of Ogre Power showing what the curse will do at full activation, with Apply & Narrate, Silent Activate, and Cancel buttons](images/cw-activation-dialog.png)
 
 - **Apply & Narrate** — Activates the curse and sends a dramatic narration to the chat.
 - **Silent Activate** — Activates the curse quietly (no chat message). Good for curses that should creep in unnoticed.
-- **Not Yet** — Dismisses the dialog. The curse will prompt again after further use.
+- **Cancel** — Dismisses the dialog. The curse will prompt again after further use.
 
 ### Sticky guards
 
