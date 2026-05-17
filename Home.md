@@ -18,6 +18,12 @@ Welcome to the Ionrift module documentation.
 - **[Cooking and Meals](9-Cooking-and-Meals)** - Recipes, feasts, Well Fed buffs, and the meal phase
 - **[Art Packs](Art-Packs)** - Custom terrain and station art for the rest UI
 
+### Quartermaster (Loot Engine)
+- **[Setup: Quartermaster](10-Setup-Quartermaster)** - Installation, cache generation, and first-time configuration
+
+### Cursewright (Cursed Items) ✦
+- **[Setup: Cursewright](11-Setup-Cursewright)** - Installation and cursed item lifecycle (Patreon EA)
+
 ### Patreon & Early Access
 - **[Early Access on The Forge](Early-Access-on-The-Forge)** - Installing EA modules on The Forge hosting platform
 
@@ -28,9 +34,11 @@ Welcome to the Ionrift module documentation.
 
 | Module | Description | Latest |
 |--------|-------------|--------|
-| [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) | Shared logic and creature classifier | v2.0.0 |
+| [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) | Shared logic and creature classifier | v2.0.2 |
 | [Ionrift Resonance](https://github.com/ionrift-gm/ionrift-resonance) | Automated combat sound effects | v2.2.2 |
 | [Ionrift Respite](https://github.com/ionrift-gm/ionrift-respite) | Structured rest phases | v2.0.0 |
+| [Ionrift Quartermaster](https://github.com/ionrift-gm/ionrift-quartermaster) | Terrain-aware loot generation | v1.3.2 |
+| [Ionrift Cursewright](https://patreon.com/ionrift) | Cursed item engine ✦ | v0.1.0-ea |
 | [Ionrift Animator](https://github.com/ionrift-gm/ionrift-daggerheart-animator) | Daggerheart attack animations | v1.0.12 |
 | [Ionrift Waterline](https://github.com/ionrift-gm/ionrift-waterline) | Animated water and region FX | v0.1.0 |
 
