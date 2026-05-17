@@ -1,13 +1,13 @@
 # Setup: Quartermaster
 
-Installation and first-run configuration for Ionrift Quartermaster — the GM's loot engine.
+Installation and first-run configuration for Ionrift Quartermaster, the GM's loot engine.
 
 ## Requirements
 
 - Foundry VTT v12+
 - DnD 5e system
 - [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) v2.0.0+ (required)
-- [Item Piles](https://foundryvtt.com/packages/itempilesdnd5e) (recommended — enables drag-to-canvas loot containers)
+- [Item Piles](https://foundryvtt.com/packages/itempilesdnd5e) (recommended, enables drag-to-canvas loot containers)
 
 ## Installation
 
@@ -26,10 +26,10 @@ EA builds are available to [Ionrift Patreon](https://patreon.com/ionrift) subscr
 
 Two buttons appear at the top of the **Items** sidebar tab when Quartermaster is active:
 
-![Items sidebar buttons — Loot Cache and Quartermaster buttons in the Items tab header](images/qm-item-tab-buttons.png)
+![Items sidebar buttons - Loot Cache and Quartermaster buttons in the Items tab header](images/qm-item-tab-buttons.png)
 
-- **Loot Cache** — Opens the Cache Generator. This is the primary loot creation tool.
-- **Quartermaster** — Opens the Signature Ledger, a campaign-length item distribution planner.
+- **Loot Cache** - Opens the Cache Generator. This is the primary loot creation tool.
+- **Quartermaster** - Opens the Signature Ledger, a campaign-length item distribution planner.
 
 ### Generating your first cache
 
@@ -38,19 +38,19 @@ Two buttons appear at the top of the **Items** sidebar tab when Quartermaster is
 3. Select an **owner profile** (bandits, merchant, dragon hoard, etc.) to flavour the contents.
 4. Click **Generate**. The preview panel populates with items.
 
-![Cache Generator — terrain, tier, and owner selection with a populated preview](images/qm-cache-generator.png)
+![Cache Generator - terrain, tier, and owner selection with a populated preview](images/qm-cache-generator.png)
 
 5. Review the preview. You can **re-roll** individual slots, adjust quantities, or swap items before committing.
 
 6. **Place on canvas**: If Item Piles is installed, drag the container card onto the scene. A loot token appears that players can interact with. The narrative hook text appears alongside the container.
 
-![Placed loot pile — the container card and its canvas token with narrative text](images/qm-placed-pile.png)
+![Placed loot pile - the container card and its canvas token with narrative text](images/qm-placed-pile.png)
 
 ### Masked items and identification
 
-Some items in the cache are **masked** — they appear as mundane objects to players ("Unidentified Scroll", "Weapon") even though the GM can see their true identity. Compare the generator preview (left) with the placed pile contents (right):
+Some items in the cache are **masked**: they appear as mundane objects to players ("Unidentified Scroll", "Weapon") even though the GM can see their true identity. Compare the generator preview (left) with the placed pile contents (right):
 
-![Generator preview vs placed pile — real names on the left, masked names on the right](images/qm-masked-vs-identified.png)
+![Generator preview vs placed pile - real names on the left, masked names on the right](images/qm-masked-vs-identified.png)
 
 
 
@@ -59,34 +59,34 @@ To reveal a masked item's true identity:
 2. Click the **identification wand** button (🪄) in the item header.
 3. The item's real name, rarity, price, and properties are revealed to the player.
 
-Players cannot identify items themselves — the wand button is silently blocked for non-GM users.
+Players cannot identify items themselves. The wand button is silently blocked for non-GM users.
 
 ### Scrolls
 
 Generated caches include tagged spell scrolls with:
 - Spell name, level, and school
 - Class eligibility hints
-- Party awareness — scrolls the party already has access to are deprioritised
+- Party awareness: scrolls the party already has access to are deprioritised
 
 ### Cursed items
 
 If the **Cursed Item Pool** is enabled in settings, some cache items are secretly cursed. They're indistinguishable from ordinary loot: same names, same icons, same rarity badges. The GM sees a subtle indicator; players see nothing unusual.
 
-For the full cursed item lifecycle — escalation, activation, and narration — install the premium companion module **[Ionrift Cursewright](11-Setup-Cursewright)**.
+For the full cursed item lifecycle (escalation, activation, and narration), install the premium companion module **[Ionrift Cursewright](11-Setup-Cursewright)**.
 
 ## Module settings
 
 All settings are under **Game Settings > Module Settings > Ionrift Quartermaster**.
 
-![Module settings — Quartermaster settings panel showing loot pool sources, coinage, abundance, and magic frequency](images/qm-settings.png)
+![Module settings - Quartermaster settings panel showing loot pool sources, coinage, abundance, and magic frequency](images/qm-settings.png)
 
-![Module settings continued — scroll obscuring, milestone profiles, scroll jitter, and auto-seed drift](images/qm-settings-2.png)
+![Module settings continued - scroll obscuring, milestone profiles, scroll jitter, and auto-seed drift](images/qm-settings-2.png)
 
 ### Loot Generation
 
 | Setting | What it does | Default |
 |---------|-------------|-------|
-| Content Packs | Import and manage item packs, loot tables, and artwork | — |
+| Content Packs | Import and manage item packs, loot tables, and artwork | - |
 | Loot Pool Sources | Which compendiums contribute items to the cache generator | SRD |
 | Distribute Coinage | Converts cache gold into a randomised mix of cp, sp, ep, gp, and pp | On |
 | Loot Abundance | Scales the value of generated caches. Below 1.0 for gritty, above 1.0 for high-fantasy | 1 |
@@ -101,7 +101,7 @@ All settings are under **Game Settings > Module Settings > Ionrift Quartermaster
 
 The Signature Ledger is a campaign-length item distribution planner. Open it via the **Quartermaster** button in the Items sidebar.
 
-![Signature Ledger — per-character milestone grid with item icons, power scores, and fairness tracking](images/qm-signature-ledger.png)
+![Signature Ledger - per-character milestone grid with item icons, power scores, and fairness tracking](images/qm-signature-ledger.png)
 
 Use it to:
 - Plan when each character receives their signature items
@@ -113,7 +113,7 @@ Use it to:
 
 The **Cursed Pool** tab in the Quartermaster shows all cursed items available to the generator, organised by tier. You can also pin specific curses to milestone levels via the **Planned Curses** timeline.
 
-![Cursed Pool — tiered pool items, planned curse timeline, and SRD cursed item loader](images/qm-cursed-pool.png)
+![Cursed Pool - tiered pool items, planned curse timeline, and SRD cursed item loader](images/qm-cursed-pool.png)
 
 The **Curse Tracker** button (top-right) opens the Cursewright Tracked Curses panel if Cursewright is installed.
 
