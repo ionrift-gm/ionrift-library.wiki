@@ -1,6 +1,6 @@
 # Resonance Calibration UI
 
-Once you've completed the initial [Attunement Protocol](Setup-Resonance), you can dive into the **Resonance Calibration** tool to fine-tune exactly what sounds play and when. 
+Once you've completed the initial Audio Mode setup (see [Setup: Resonance](2-Setup-Resonance)), you can dive into the **Resonance Calibration** tool to fine-tune exactly what sounds play and when. 
 
 ## Opening Calibration
 1. Navigate to **Game Settings** > **Module Settings** 
@@ -38,4 +38,28 @@ If your players are exploring a dungeon full of Undead, you can expand the **Und
 - **Default Attack**: A default attack sound (like a generic bite or claw) that plays if the specific weapon or attack they use doesn't have a sound mapped in Tier 2.
 
 ### Local vs Syrinscape Sounds
-When selecting sounds, the UI will clearly differentiate between `Local Audio` paths included in the SFX Pack and `Syrinscape` cloud elements. If you selected the *Ionrift SFX Pack* during Attunement, you'll see green Local Audio pills populating these menus.
+When selecting sounds, the UI will clearly differentiate between `Local Audio` paths included in the SFX Pack and `Syrinscape` cloud elements. If you selected the *Ionrift Local SFX* audio mode, you'll see green Local Audio pills populating these menus.
+
+---
+
+### Volume Sliders & Sound Tuning
+Each category in the Calibration UI features a dedicated volume slider. You can lower the volume of all heavy armor hits while keeping spell sounds punchy, or reduce the UI notification volume without affecting combat elements.
+
+![Calibration Volume Sliders](images/resonance-calibration-volume.png)
+
+### Per-Item and Event Mutes
+Sometimes a specific sound doesn't fit the moment. You can mute individual sounds or specific events (e.g., muting just the critical hit sound for a specific weapon) directly from the Calibration UI. Click the speaker icon next to any bound sound to toggle it off.
+
+## System Compatibility
+Resonance integrates deeply with Foundry's data structure, allowing it to support multiple game systems automatically. Currently supported systems include:
+- D&D 5e (Full automation via Midi-QOL)
+- Pathfinder 2e
+- Starfinder RPG
+- D&D 3.5e
+- Old-School Essentials (OSE)
+- Call of Cthulhu 7e
+- Savage Worlds Adventure Edition (SWADE)
+- Warhammer Fantasy Roleplay 4e
+- Cyberpunk RED
+- Blades in the Dark
+- Daggerheart

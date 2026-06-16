@@ -7,7 +7,7 @@ Installation and first-run configuration for Ionrift Quartermaster, the GM's loo
 - Foundry VTT v12+
 - DnD 5e system
 - [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) v2.0.0+ (required)
-- [Item Piles](https://foundryvtt.com/packages/itempilesdnd5e) (recommended, enables drag-to-canvas loot containers)
+- [Item Piles](https://foundryvtt.com/packages/item-piles) and its companion [Item Piles: D&D 5e](https://foundryvtt.com/packages/itempilesdnd5e) (recommended, enables drag-to-canvas loot containers. *Note: You must install the D&D 5e specific module, not just the base Item Piles module.*)
 
 ## Installation
 
@@ -61,12 +61,14 @@ To reveal a masked item's true identity:
 
 Players cannot identify items themselves. The wand button is silently blocked for non-GM users.
 
-### Scrolls
+### Scrolls & Scroll Policy
 
 Generated caches include tagged spell scrolls with:
 - Spell name, level, and school
 - Class eligibility hints
 - Party awareness: scrolls the party already has access to are deprioritised
+
+**Scroll Policy UI**: GMs can define the exact distribution curve of scroll levels using the Scroll Policy panel. This allows you to set a bell-curve or weighted distribution (e.g., heavily weighting 1st and 2nd level scrolls, with a rare chance for 3rd level) specific to your campaign's tier.
 
 ### Cursed items
 
@@ -78,9 +80,13 @@ For the full cursed item lifecycle (escalation, activation, and narration), inst
 
 All settings are under **Game Settings > Module Settings > Ionrift Quartermaster**.
 
-![Module settings - Quartermaster settings panel showing loot pool sources, coinage, abundance, and magic frequency](images/qm-settings.png)
+![Quartermaster module settings](images/quartermaster-settings.png)
 
-![Module settings continued - scroll obscuring, milestone profiles, scroll jitter, and auto-seed drift](images/qm-settings-2.png)
+## Compendium Forge
+
+The **Compendium Forge** compiles loot from selected SRD and custom compendiums into optimized tables.
+
+![Compendium Forge](images/qm-compendium-forge.png)
 
 ### Loot Generation
 
@@ -106,8 +112,8 @@ The Signature Ledger is a campaign-length item distribution planner. Open it via
 Use it to:
 - Plan when each character receives their signature items
 - Track party-wide item fairness across the campaign
-- Monitor power scores and distribution balance
-- Maintain a party shelf of items waiting to be awarded
+- Monitor **Live Power Scores**: Quartermaster uses a heuristic grading system to dynamically score the relative power level of each awarded item, helping you maintain distribution balance.
+- Maintain a **Party Shelf**: A holding area for items waiting to be awarded. The shelf allows you to configure attunement bias and rarity spread, so generated caches naturally favor the types of items the party actually needs.
 
 ### Cursed Pool
 
@@ -122,7 +128,7 @@ The **Curse Tracker** button (top-right) opens the Cursewright Tracked Curses pa
 | Module | Required? | What it enables |
 |--------|-----------|----------------|
 | [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) v2.0.0+ | **Yes** | Core shared utilities |
-| [Item Piles](https://foundryvtt.com/packages/itempilesdnd5e) | Recommended | Drag-to-canvas loot containers, player looting UI |
+| [Item Piles](https://foundryvtt.com/packages/item-piles) + [Item Piles: D&D 5e](https://foundryvtt.com/packages/itempilesdnd5e) | Recommended | Drag-to-canvas loot containers, player looting UI. *Requires the 5e companion module to function in D&D 5e.* |
 | [Ionrift Cursewright](11-Setup-Cursewright) | Optional | Full cursed item lifecycle (escalation, activation, narration) |
 | [Ionrift Resonance](https://github.com/ionrift-gm/ionrift-resonance) | Optional | Sound effects bound to item actions |
 

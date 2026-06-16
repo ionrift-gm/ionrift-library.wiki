@@ -10,7 +10,7 @@ As of v2.0, a long rest moves through up to six phases: **Setup → Travel (opti
 
 The GM picks the terrain, shelter, and weather. The encounter DC updates live as each factor changes.
 
-![Setup phase — terrain dropdown set to Forest, Clear weather, Long Rest toggle, and Begin Rest button](images/flow-setup-phase.png)
+![Respite Setup Phase](images/flow-setup-phase.png)
 
 **Terrain** sets the event pool and baseline encounter difficulty. Available terrains:
 
@@ -23,7 +23,7 @@ The GM picks the terrain, shelter, and weather. The encounter DC updates live as
 | Arctic | Hostile | Double ration requirement. Severe weather. |
 | Urban | Sheltered | No foraging or hunting. Markets available. |
 | Dungeon | Rough | No foraging or hunting. Enclosed spaces. |
-| Tavern | Safe | Skips campfire setup. Supplies available. |
+| Tavern (Safe Rest) | Safe | Bypasses events, comfort penalties, and campfire setup. Full recovery. |
 
 Content packs can add additional terrains.
 
@@ -272,8 +272,12 @@ Event effects (damage, conditions, resource loss) are factored into the final nu
 
 ## Short Rest
 
-Separate single-screen wizard. Per-die HD spending, shelter detection, and an RP prompt. The Bard's Song of Rest bonus is applied according to the timing setting (end of rest or with first Hit Die).
+The Short Rest is a separate single-screen wizard. It features:
+- **Live HD Spending**: Click Hit Dice to roll and recover HP instantly, per-die.
+- **Arcane Recovery**: For classes that recover spell slots on a short rest (Wizards, Warlocks), a spell slot recovery interface is built right in.
+- **Song of Rest**: The Bard's bonus healing die is applied according to your timing setting (either injected into the final resolution, or applied immediately on the first Hit Die spent).
+- **Shelter Detection**: The short rest wizard automatically detects if the party is resting in a Tiny Hut or a purchased Tavern room.
 
-<!-- 📸 SCREENSHOT: Short rest wizard with HD spending and shelter options -->
+<!-- 📸 SCREENSHOT: Short rest wizard showing HD spending and Arcane Recovery -->
 
-When the Max Hit Dice homebrew setting is enabled, each Hit Die heals for its maximum value plus CON modifier instead of rolling.
+When the **Max Hit Dice** homebrew setting is enabled, each Hit Die heals for its maximum value plus CON modifier instead of rolling.

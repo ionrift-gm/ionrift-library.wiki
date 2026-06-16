@@ -14,44 +14,36 @@ Install **Ionrift Resonance** from the Foundry VTT package manager.
 
 Open **Game Settings > Module Settings** and scroll to **Ionrift Resonance**.
 
-![Resonance module settings](https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/resonance-settings.png)
+![Resonance module settings](images/resonance-settings.png)
 
 | Setting | Purpose |
 |---------|---------|
-| **Attunement Protocol** | First-time sound preset and provider setup |
+| **Audio Mode** | Choose your core sound configuration (Ionrift SFX, Syrinscape, or Custom) |
 | **Resonance Calibration** | Fine-tune sound bindings after initial setup |
 | **Get Support** | Link to Ionrift Discord |
 | **Enable Debug Logging** | Console logging for sound event troubleshooting |
 
-## Sound Configuration
+## Audio Mode Configuration
 
-Click **Open Attunement Protocol** from the Resonance settings panel to start the sound setup wizard.
+Click **Audio Mode** from the Resonance settings panel to configure your core sound setup. The old Attunement Wizard has been replaced with this streamlined dialog.
 
-1. **Sound Provider**: Choose your audio source. Connect Syrinscape if you have it, or select "Foundry Audio Only" to use local sounds only.
+![Resonance Audio Mode Dialog](images/resonance-audio-mode.png)
 
-![Resonance wizard - sound provider](https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/resonance-wizard-provider.png)
+1. **Select Mode**: Choose your desired base configuration:
+   - **Ionrift Local SFX**: Activates 370+ built-in high-quality sounds. This is the recommended option for most users.
+   - **Syrinscape Web API**: Routes commands to your Syrinscape account.
+   - **Custom / Manual**: A clean slate for configuring everything yourself.
 
-2. **Apply Sound Preset**: Select **"Ionrift SFX Pack"** to activate 370+ built-in sounds. This is the step most users are looking for.
+2. **Save**: Click Save Mode. The settings apply instantly.
 
-![Resonance wizard - preset selection](https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/resonance-wizard-preset.png)
+After initial setup, use **[Resonance Calibration](3-Resonance-Calibration)** to fine-tune individual sound bindings.
 
-3. **Final Verification**: Confirm and finish.
+## Sound Packs
 
-Once all steps show "Done", click **Finish Attunement**.
-
-![Resonance wizard - complete](https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/resonance-wizard-complete.png)
-
-After initial setup, use **[Resonance Calibration](Resonance-Calibration)** to fine-tune individual sound bindings.
-
-## Preset Options
-
-| Preset | Description |
-|--------|-------------|
-| **Ionrift SFX Pack** | 370+ sounds across combat, weapons, spells, and system events |
-| **Keep Current Configuration** | Preserve your existing sound bindings and overrides |
-| **Standard Setup (Manual)** | Clean slate for bringing your own sounds via the Calibration UI |
-
-Applying a preset will warn you if you have existing customizations. You can choose to overwrite or cancel.
+Resonance now supports external Sound Pack expansions!
+- You can install sound packs via the **Patreon Library** panel or manual `.zip` import.
+- Installed sound packs appear under the **Sound Packs** submenu in settings.
+- You can toggle individual sound packs on or off without losing your base configuration. Their bindings merge dynamically.
 
 ## Troubleshooting
 
@@ -73,7 +65,7 @@ Common causes:
 
 Check these in order:
 
-1. **Preset active?** Open Module Settings > Ionrift Resonance. Is the Sound Preset set to "Ionrift SFX Pack"? If it says "None", run the Attunement Protocol again.
+1. **Audio Mode Active?** Open Module Settings > Ionrift Resonance. Is Audio Mode set to "Ionrift Local SFX"? If it says "None", select the correct mode.
 2. **DnD5e users: Midi-QOL installed?** Resonance needs Midi-QOL for DnD5e automation. Without it, only basic attack roll sounds work.
 3. **Midi-QOL workflow settings**: Open Midi-QOL settings > Workflow. Enable "Auto Apply Damage to Target" so HP changes trigger pain/death sounds.
 4. **Volume**: Check Foundry's audio settings (Interface volume slider).

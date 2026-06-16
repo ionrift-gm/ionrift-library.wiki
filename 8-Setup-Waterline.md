@@ -8,6 +8,8 @@ Ionrift Waterline adds animated water overlays and procedural border walls to Fo
 2. Install **Ionrift Waterline** via the Foundry module browser or manifest URL.
 3. Enable the module in your World Settings.
 
+*Note: Waterline is built for Foundry V12+ and is fully V14 ready.*
+
 ## Water FX
 
 [![Water FX Demo](https://img.youtube.com/vi/USmx-8CmQGk/maxresdefault.jpg)](https://youtu.be/USmx-8CmQGk)
@@ -30,6 +32,7 @@ Once a Water Region is created, open its config to customise the shader:
 - **Distortion** - how much the background image warps under the overlay.
 - **Scale** - size of the caustic pattern.
 - **Flow Direction** - angle (0-360) for the current direction.
+- **Wake Wobble** - configure the strength and amplitude of dynamic wakes behind moving tokens.
 - **Edge Fade** - how sharply the effect fades at region boundaries.
 - **Presets** - built-in profiles: River, Lake, Puddle, Coast, Deep Sea. Select one to set all sliders, or save custom profiles per world.
 

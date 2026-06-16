@@ -2,15 +2,18 @@
 
 How the camp scene works, station interactions, and gear placement.
 
-## Camp deployment
+## Interface Modes: Canvas vs Theater of the Mind
 
-When the GM starts a long rest (after setup), the module deploys a camp layout onto the active scene. Station tokens (campfire pit, workbench, weapon rack, medical bedding, and cooking station) are placed automatically around the party's position.
+Respite supports two interface modes for managing your camp, configurable in the module settings.
 
-![Full camp deployed — campfire, workbench, weapon rack, bedroll, and cooking station arranged on the River scene](images/camp-hero-canvas.png)
+### Canvas Mode (Default)
+When the GM starts a long rest, the module deploys a physical camp layout onto the active scene. Station tokens (campfire pit, workbench, weapon rack, medical bedding, and cooking station) are placed automatically around the party's position.
 
-![Make Camp placement — campfire pit preview following the pointer before being dropped](images/camp-make-camp-placement.png)
-
+![Respite Interface Mode](images/respite-interface-mode.png)
 Station tokens use art pack assets when an art pack is installed, and fall back to Foundry core icons otherwise.
+
+### Theater of the Mind (TotM)
+In TotM mode, no tokens are placed on the canvas. Instead, all camp interactions, including the campfire and workbench, happen directly inside a sleek, centered UI panel. This is perfect for campaigns that rely heavily on theater of the mind, region maps, or landing pages rather than tactical grids.
 
 ### Interacting with stations
 
@@ -18,8 +21,8 @@ Click any station token on the canvas to open its interaction panel. Each statio
 
 | Station | Function |
 |---------|----------|
-| Campfire | Manage fire level, pledge firewood, view comfort effects |
-| Workbench | Activity selection, identify items, meal management |
+| Campfire | Play the lighting ceremony minigame, manage fire level, pledge firewood |
+| Workbench | Activity selection, identify items, cast Detect Magic, meal management |
 | Weapon Rack | Gear stashing (visual) |
 | Medical Bedding | Tend Wounds activity target |
 | Cooking Station | Recipe crafting interface |
@@ -38,11 +41,13 @@ Gear effects are driven by inventory ownership:
 
 ## Campfire details
 
-### Lighting the fire
+### The Campfire Ceremony
 
-The fire requires one of:
+Lighting the fire is an interactive minigame during the camp phase. The fire requires one of:
 - A character with a **Tinderbox** or **Flint and Steel** in inventory
 - A character with a fire cantrip: **Produce Flame**, **Fire Bolt**, **Prestidigitation** (DnD5e) or **Produce Flame**, **Ignition**, **Prestidigitation** (PF2e)
+
+When a player clicks the "Light Fire" button, an interactive mini-game prompts them to strike the flint or channel the cantrip. If they fail the check (or the wind blows it out, based on weather conditions), they must try again or have another party member attempt it.
 
 ### Fire tiers
 

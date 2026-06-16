@@ -10,14 +10,16 @@ Install **Ionrift Library** from the Foundry VTT package manager. Library must b
 
 Open **Game Settings > Module Settings** and scroll to **Ionrift Library**.
 
-![Library module settings](https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/library-settings.png)
+![Library module settings](images/library-settings.png)
 
 | Setting | Purpose |
 |---------|---------|
 | **Attunement Protocol** | First-time creature database setup |
+| **Quick Setup Profiles** | Apply standardized presets to configure modules instantly |
+| **Patreon Library** | Manage your Patreon connection, install early-access modules, and manage content packs ([see Content & Sound Packs](Content-Packs)) |
 | **System Diagnostics** | Health check across all Ionrift modules |
+| **Bug Reporter** | Capture console errors and module state directly from the game |
 | **Logic Inspector** | Debug tool for creature classification |
-| **Debug Mode** | Verbose console logging for troubleshooting |
 
 ## Creature Index Setup
 
@@ -53,5 +55,10 @@ Run **System Diagnostics** from the Library settings panel. If specific creature
 Open **Game Settings > Manage Modules**. Each module shows its version number. When reporting bugs, include:
 
 - Foundry version and build number
-- Game system and version (e.g. DnD5e 5.2.5)
+- Game system and version (e.g., DnD5e 5.2.5, PF2e 5.14.0, SFRPG, OSE)
 - Ionrift Library version
+
+> [!TIP]
+> Use the **Bug Reporter** tool in the Ionrift Library settings to instantly capture your console errors, module state, and active versions.
+
+![Bug Reporter](images/library-bug-report.png)

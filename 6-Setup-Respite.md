@@ -5,8 +5,7 @@ Installation and first-run configuration for Ionrift Respite.
 ## Requirements
 
 - Foundry VTT v12+
-- DnD 5e system **or** Pathfinder 2e (early support)
-- [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) (required)
+- DnD 5e system **or** PF2e, SFRPG, OSE, DnD 3.5e
 - [Simple Calendar](https://foundryvtt.com/packages/foundryvtt-simple-calendar) (optional, enables date tracking and "already rested today" checks)
 
 ## Installation
@@ -30,9 +29,17 @@ By default, the module intercepts player long rests. When a player clicks "Long 
 
 All settings are under **Game Settings > Module Settings > Ionrift Respite**.
 
-![Module settings — Ionrift Respite settings panel showing the v2 settings list](images/setup-module-settings.png)
+![Respite Rest Setup Profiles](images/respite-settings-profiles.png)
 
-![Module settings continued — Lock controls, AFK HUD, and attunement options](images/setup-module-settings-2.png)
+### Quick Setup Profiles
+Respite includes three core profiles that instantly configure the module's detail level:
+- **Simple**: Streamlined rest. Skips the event phase entirely and ignores comfort tracking.
+- **Standard**: The intended Respite experience. Full activities, events, and meals, but without granular comfort tracking.
+- **Survival**: For gritty campaigns. Activates comfort tiers, terrain penalties, and exhaustion saves.
+
+### Rest Interface Mode
+- **Canvas Stations**: The default mode. Places a camp directly onto your scene with interactive tokens.
+- **Theater of the Mind (TotM)**: A panel-only mode that doesn't rely on a map. All activities, the campfire ceremony, and cooking resolve fully inline.
 
 ### Gameplay
 
@@ -56,8 +63,7 @@ All settings are under **Game Settings > Module Settings > Ionrift Respite**.
 |------|-------------|
 | Diet Profiles | Per-character dietary rules: what each character can eat and drink. Presets for Warforged, Herbivore, etc. |
 | Content Packs | Enable or disable event and art expansion packs per terrain. Shows event counts. |
-| Reset Rest Date | Clears the "already rested today" flag so the party can rest again on the same in-game day. |
-| Reset Rest State | Emergency escape hatch. Clears stuck rest state, flow locks, removes camp tokens, and reloads all clients. |
+| Reset Rest State | Clears rest locks (including same-day cooldown), stuck rest flow, camp tokens on the active scene, and reloads all clients. |
 
 ### Display
 
@@ -66,14 +72,13 @@ All settings are under **Game Settings > Module Settings > Ionrift Respite**.
 | Ambient AFK HUD | Keeps the party AFK strip visible outside of rest. Toggle off to show it only during rest. | Off |
 | Debug Mode | Console diagnostics for troubleshooting. | Off |
 
-## System support
-
 | System | Status | What works |
 |--------|--------|------------|
 | DnD 5e | Full | All activities, recovery, events, campfire, cooking, short rest |
-| Pathfinder 2e | Early | Core rest flow, campfire, events, activity grid, HP/focus recovery. PF2e-specific activities (Treat Wounds, Refocus) are planned. |
-
-When running PF2e, the module shows a one-time advisory on first load explaining what's supported and what's coming.
+| Pathfinder 2e | Full | Activities, recovery, events, campfire. |
+| SFRPG | Full | Activities, recovery, events, campfire. |
+| DnD 3.5e | Full | Activities, recovery, events, campfire. |
+| OSE | Full | Activities, recovery, events, campfire. |
 
 ## What happens next
 

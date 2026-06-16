@@ -22,7 +22,8 @@ Cursewright extends this with the full cursed item lifecycle:
 | **Deceptive poison potions** | - | ✅ Potions that blend into healing stacks |
 | **Curse reveal narration** | - | ✅ Atmospheric whispers, item image changes |
 | **Curse Registry Panel** | - | ✅ Campaign-wide curse tracking |
-| **20+ handcrafted recipes** | - | ✅ SRD cursed items with escalation ladders |
+| **Curse Author (Archetypes)**| - | ✅ Homebrew your own cursed items using 4 template archetypes |
+| **20+ handcrafted recipes** | - | ✅ Including Oathcleaver, Maw Satchel, Hellforged Plate, Lodestone Aegis, and Vigil Robe |
 
 ## Requirements
 
@@ -87,6 +88,17 @@ Only a GM using Remove Curse (or the `curseBypass` flag) can release a stuck ite
 Cursewright includes **poison potions** that masquerade as healing potions. On a pile, a poisoned "Potion of Greater Healing" is indistinguishable from the real thing: same name, same icon, same stack. When consumed, the poison triggers instead.
 
 The GM sees the infection count in the item flags. Players see nothing.
+
+## Curse Author & Archetypes
+
+Cursewright includes an authoring tool to let you homebrew your own cursed items quickly. From the Curse Registry Panel, you can use the **Curse Author** to attach one of four Archetypes to any standard Foundry item:
+
+1. **Slow-Burn Equipment**: Standard escalation. Tracks uses or rests until a threshold is reached, then prompts for activation.
+2. **Deceptive Consumable**: The poison potion logic. Stacks cleanly with mundane items until consumed.
+3. **Combat Trigger**: Activates when a specific combat condition is met (e.g., rolling a natural 1, taking a critical hit).
+4. **Devouring Container**: Specialized logic for items like the Maw Satchel that consume other inventory items or gold over time.
+
+Selecting an Archetype injects the correct tracking macros and escalation logic without you needing to write any code.
 
 ## Curse Registry Panel
 

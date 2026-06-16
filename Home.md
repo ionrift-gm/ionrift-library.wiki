@@ -4,9 +4,12 @@ Welcome to the Ionrift module documentation.
 
 ## Guides
 
+### Core & Infrastructure
+- **[Setup: Core Library](1-Setup-Core-Library)** - Installation, Settings, and Tooling
+- **[Content & Sound Packs](Content-Packs)** - Managing overlays, sounds, and Patreon integration
+
 ### Resonance (Combat Sounds)
-- **[Setup: Core Library](1-Setup-Core-Library)** - Installation and Creature Indexing
-- **[Setup: Resonance](2-Setup-Resonance)** - Sound Configuration and Presets
+- **[Setup: Resonance](2-Setup-Resonance)** - Sound Configuration and Audio Mode
 - **[Resonance Calibration](3-Resonance-Calibration)** - Tuning, Customizing, and Binding specific Sounds
 - **[Advanced Diagnostics](4-Advanced-Diagnostics)** - Manifest Inspection and Troubleshooting Tools
 - **[Targeting Sounds Per Creature](5-Targeting-Sounds-Per-Creature)** - Scoping specific sounds to a creature or attack
@@ -34,13 +37,13 @@ Welcome to the Ionrift module documentation.
 
 | Module | Description | Latest |
 |--------|-------------|--------|
-| [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) | Shared logic and creature classifier | v2.0.2 |
-| [Ionrift Resonance](https://github.com/ionrift-gm/ionrift-resonance) | Automated combat sound effects | v2.2.2 |
-| [Ionrift Respite](https://github.com/ionrift-gm/ionrift-respite) | Structured rest phases | v2.0.0 |
-| [Ionrift Quartermaster](https://github.com/ionrift-gm/ionrift-quartermaster) | Terrain-aware loot generation | v1.3.2 |
-| [Ionrift Cursewright](https://patreon.com/ionrift) | Cursed item engine ✦ | v0.1.0-ea |
+| [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) | Shared logic and infrastructure | v2.4.1 |
+| [Ionrift Resonance](https://github.com/ionrift-gm/ionrift-resonance) | Automated combat sound effects | v2.10.1 |
+| [Ionrift Respite](https://github.com/ionrift-gm/ionrift-respite) | Structured rest phases | v3.2.0 |
+| [Ionrift Quartermaster](https://github.com/ionrift-gm/ionrift-quartermaster) | Terrain-aware loot generation | v1.7.0 |
+| [Ionrift Cursewright](https://patreon.com/ionrift) | Cursed item engine & homebrew author ✦ | v1.1.1 |
 | [Ionrift Animator](https://github.com/ionrift-gm/ionrift-daggerheart-animator) | Daggerheart attack animations | v1.0.12 |
-| [Ionrift Waterline](https://github.com/ionrift-gm/ionrift-waterline) | Animated water and region FX | v0.1.0 |
+| [Ionrift Waterline](https://github.com/ionrift-gm/ionrift-waterline) | Animated water and region FX | v0.2.4 |
 
 
 ## Support
