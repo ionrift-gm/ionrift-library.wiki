@@ -2,18 +2,21 @@
 
 How the camp scene works, station interactions, and gear placement.
 
-## Interface Modes: Canvas vs Theater of the Mind
+## Interface Modes: Camp Stations vs One Window
 
-Respite supports two interface modes for managing your camp, configurable in the module settings.
+Respite supports two interface modes for managing your camp. You choose between them in the **Rest Interface** dropdown during the Setup phase, or set a default in **Module Settings > Ionrift Respite**.
 
-### Canvas Mode (Default)
-When the GM starts a long rest, the module deploys a physical camp layout onto the active scene. Station tokens (campfire pit, workbench, weapon rack, medical bedding, and cooking station) are placed automatically around the party's position.
+<img src="images/respite-interface-mode.png" alt="Rest Interface Mode dropdown showing One Window and Camp Stations" width="700" />
 
-<img src="images/respite-interface-mode.png" alt="Respite Interface Mode" width="700" />
+### Camp Stations (place on scene)
+When the GM starts a long rest with **Camp Stations** selected, the module deploys a physical camp layout onto the active scene. Station tokens (campfire pit, workbench, weapon rack, medical bedding, and cooking station) are placed automatically around the party's position.
+
+<img src="images/camp-hero-canvas.png" alt="Deployed camp with station tokens on the canvas" width="700" />
+
 Station tokens use art pack assets when an art pack is installed, and fall back to Foundry core icons otherwise.
 
-### Theater of the Mind (TotM)
-In TotM mode, no tokens are placed on the canvas. Instead, all camp interactions, including the campfire and workbench, happen directly inside a sleek, centered UI panel. This is perfect for campaigns that rely heavily on theater of the mind, region maps, or landing pages rather than tactical grids.
+### One Window (Theater of the Mind)
+In **One Window** mode, no tokens are placed on the canvas. Instead, all camp interactions — including the campfire ceremony, workbench activities, and cooking — happen directly inside a single centered UI panel. This is ideal for campaigns that rely on theater of the mind, region maps, or landing pages rather than tactical grids.
 
 ### Interacting with stations
 

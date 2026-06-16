@@ -38,8 +38,8 @@ Respite includes three core profiles that instantly configure the module's detai
 - **Survival**: For gritty campaigns. Activates comfort tiers, terrain penalties, and exhaustion saves.
 
 ### Rest Interface Mode
-- **Canvas Stations**: The default mode. Places a camp directly onto your scene with interactive tokens.
-- **Theater of the Mind (TotM)**: A panel-only mode that doesn't rely on a map. All activities, the campfire ceremony, and cooking resolve fully inline.
+- **Camp stations (place on scene)**: Places a camp directly onto your scene with interactive station tokens. See [Camp and Stations](8-Camp-and-Stations) for details.
+- **One window**: A panel-only mode that doesn't rely on a map. All activities, the campfire ceremony, and cooking resolve fully inline. Ideal for theater of the mind campaigns.
 
 ### Gameplay
 
