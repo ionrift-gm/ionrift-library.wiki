@@ -23,7 +23,6 @@ Cursewright extends this with the full cursed item lifecycle:
 | **Curse reveal narration** | - | ✅ Atmospheric whispers, item image changes |
 | **Curse Registry Panel** | - | ✅ Campaign-wide curse tracking |
 | **Curse Author (Archetypes)**| - | ✅ Homebrew your own cursed items using 4 template archetypes |
-| **20+ handcrafted recipes** | - | ✅ Including Oathcleaver, Maw Satchel, Hellforged Plate, Lodestone Aegis, and Vigil Robe |
 
 ## Requirements
 
