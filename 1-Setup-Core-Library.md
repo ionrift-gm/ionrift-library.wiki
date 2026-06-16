@@ -14,18 +14,18 @@ Open **Game Settings > Module Settings** and scroll to **Ionrift Library**.
 
 | Setting | Purpose |
 |---------|---------|
-| **Creature Index** | First-time creature database setup |
-| **Quick Setup Profiles** | Apply standardized presets to configure modules instantly |
 | **Patreon Library** | Manage your Patreon connection, install early-access modules, and manage content packs ([see Content & Sound Packs](Content-Packs)) |
-| **System Diagnostics** | Health check across all Ionrift modules |
-| **Bug Reporter** | Capture console errors and module state directly from the game |
-| **Logic Inspector** | Debug tool for creature classification |
+| **Creature Database** | Build the local creature index. Required for Resonance and other monster-aware modules |
+| **Party Roster** | Choose which characters are in the active adventuring party. Used by Respite, Workshop, and other modules |
+| **Logic Inspector** | Debug tool — inspect how creatures are classified |
+| **Get Support** | Link to Ionrift Discord for bug reports and questions |
+| **Bug Report** | Capture console errors and module state directly from the game |
 
 ## Creature Index Setup
 
 The Library indexes all creatures in your world to support features like Adaptive Sounds. It scans your installed content to build a local classification map.
 
-1. Click **Build Creature Index**
+1. Click **Initialize Database**
 2. **Ingest Core Data**: Click "Ingest SRD" to import standard creature definitions
 3. **Scan Expansion Modules**: Automatically detects installed compendiums with compatible entity definitions
 4. **Integrity Verification (Spot Check)**: Verifies classifier logic and database integrity
