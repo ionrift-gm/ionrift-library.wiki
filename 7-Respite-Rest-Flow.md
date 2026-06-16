@@ -122,7 +122,7 @@ If no template actor exists, the module uses built-in defaults (warm orange torc
 
 Each character picks one camp activity for the night. The Activities phase uses a **Workbench hub** with three tabs: **Activity**, **Identify**, and **Meals**.
 
-<!-- 📸 SCREENSHOT: Workbench hub showing three-tab layout with Activity tab active -->
+<img src="images/workbench-hub.png" alt="Workbench hub showing Activities and Identify tabs with Focus and Potion slots" width="700" />
 
 Players pick from their own client. Most activities are self-serve; the GM doesn't need to manage each one.
 
@@ -278,6 +278,6 @@ The Short Rest is a separate single-screen wizard. It features:
 - **Song of Rest**: The Bard's bonus healing die is applied according to your timing setting (either injected into the final resolution, or applied immediately on the first Hit Die spent).
 - **Shelter Detection**: The short rest wizard automatically detects if the party is resting in a Tiny Hut or a purchased Tavern room.
 
-<!-- 📸 SCREENSHOT: Short rest wizard showing HD spending and Arcane Recovery -->
+<img src="images/short-rest-wizard.png" alt="Short Rest wizard with per-character HD spending, Arcane Recovery, and class features" width="700" />
 
 When the **Max Hit Dice** homebrew setting is enabled, each Hit Die heals for its maximum value plus CON modifier instead of rolling.

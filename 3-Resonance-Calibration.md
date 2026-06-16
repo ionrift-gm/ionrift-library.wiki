@@ -45,7 +45,7 @@ When selecting sounds, the UI will clearly differentiate between `Local Audio` p
 ### Volume Sliders & Sound Tuning
 Each category in the Calibration UI features a dedicated volume slider. You can lower the volume of all heavy armor hits while keeping spell sounds punchy, or reduce the UI notification volume without affecting combat elements.
 
-![Calibration Volume Sliders](images/resonance-calibration-volume.png)
+<img src="images/resonance-calibration-volume.png" alt="Calibration Volume Sliders — per-category volume with Attacks (Melee), Attacks (Ranged), Magic (Spells), and Spell Schools" width="700" />
 
 ### Per-Item and Event Mutes
 Sometimes a specific sound doesn't fit the moment. You can mute individual sounds or specific events (e.g., muting just the critical hit sound for a specific weapon) directly from the Calibration UI. Click the speaker icon next to any bound sound to toggle it off.
