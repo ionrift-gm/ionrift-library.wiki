@@ -4,7 +4,7 @@ Sound configuration and preset setup for Ionrift Resonance.
 
 ## Prerequisites
 
-**Ionrift Library** must be installed, enabled, and attuned before setting up Resonance. If you haven't run the Library setup yet, see the [Core Library guide](Setup-Core-Library) first.
+**Ionrift Library** must be installed, enabled, and indexed before setting up Resonance. If you haven't run the Library setup yet, see the [Core Library guide](1-Setup-Core-Library) first.
 
 ## Installation
 
@@ -14,7 +14,7 @@ Install **Ionrift Resonance** from the Foundry VTT package manager.
 
 Open **Game Settings > Module Settings** and scroll to **Ionrift Resonance**.
 
-![Resonance module settings](images/resonance-settings.png)
+<img src="images/resonance-settings.png" alt="Resonance module settings" width="700" />
 
 | Setting | Purpose |
 |---------|---------|
@@ -25,9 +25,9 @@ Open **Game Settings > Module Settings** and scroll to **Ionrift Resonance**.
 
 ## Audio Mode Configuration
 
-Click **Audio Mode** from the Resonance settings panel to configure your core sound setup. The old Attunement Wizard has been replaced with this streamlined dialog.
+Click **Configure Audio Mode** from the Resonance settings panel to configure your core sound setup.
 
-![Resonance Audio Mode Dialog](images/resonance-audio-mode.png)
+<img src="images/resonance-audio-mode.png" alt="Resonance Audio Mode Dialog" width="500" />
 
 1. **Select Mode**: Choose your desired base configuration:
    - **Ionrift Local SFX**: Activates 370+ built-in high-quality sounds. This is the recommended option for most users.

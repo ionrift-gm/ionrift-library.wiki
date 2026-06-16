@@ -29,7 +29,7 @@ By default, the module intercepts player long rests. When a player clicks "Long 
 
 All settings are under **Game Settings > Module Settings > Ionrift Respite**.
 
-![Respite Rest Setup Profiles](images/respite-settings-profiles.png)
+<img src="images/respite-settings-profiles.png" alt="Respite Rest Setup Profiles" width="700" />
 
 ### Quick Setup Profiles
 Respite includes three core profiles that instantly configure the module's detail level:

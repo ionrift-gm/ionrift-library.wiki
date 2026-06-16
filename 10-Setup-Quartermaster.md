@@ -80,13 +80,13 @@ For the full cursed item lifecycle (escalation, activation, and narration), inst
 
 All settings are under **Game Settings > Module Settings > Ionrift Quartermaster**.
 
-![Quartermaster module settings](images/quartermaster-settings.png)
+<img src="images/quartermaster-settings.png" alt="Quartermaster module settings" width="700" />
 
 ## Compendium Forge
 
 The **Compendium Forge** compiles loot from selected SRD and custom compendiums into optimized tables.
 
-![Compendium Forge](images/qm-compendium-forge.png)
+<img src="images/qm-compendium-forge.png" alt="Compendium Forge" width="700" />
 
 ### Loot Generation
 

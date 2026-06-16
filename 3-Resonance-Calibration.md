@@ -14,12 +14,12 @@ The Resonance Calibration interface is divided into functional Tiers on the left
 ### Tier 1: Essentials
 This tier handles the core sounds of your game, including generic misses (when an attack fails to hit AC) and vocals (pain and death sounds for your Player Characters).
 
-![Calibration Essentials](https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/resonance-calibration-essentials.png)
+<img src="https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/resonance-calibration-essentials.png" alt="Calibration Essentials" width="700" />
 
 #### Managing Strike Misses
 You can expand the **Strike Missed** categories to define default whooshes for melee, arrow whizzes for ranged attacks, and fizzles for magic. 
 
-![Calibration Misses](https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/resonance-calibration-misses.png)
+<img src="https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/resonance-calibration-misses.png" alt="Calibration Misses" width="700" />
 
 To change a sound:
 1. Click the Pencil icon next to a category (e.g., "Strike Missed (Ranged)").
@@ -29,9 +29,9 @@ To change a sound:
 ---
 
 ### Tier 3: Monsters
-This tier allows you to quickly assign pain and attack sounds to entire families of creatures at once, using the [Ionrift Library's Creature Indexing](Setup-Core-Library). 
+This tier allows you to quickly assign pain and attack sounds to entire families of creatures at once, using the [Ionrift Library's Creature Indexing](1-Setup-Core-Library). 
 
-![Calibration Monsters](https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/resonance-calibration-monsters.png)
+<img src="https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/resonance-calibration-monsters.png" alt="Calibration Monsters" width="700" />
 
 If your players are exploring a dungeon full of Undead, you can expand the **Undead** category and define:
 - **Vocal / Pain Sound**: The default sound played when any Undead takes damage.

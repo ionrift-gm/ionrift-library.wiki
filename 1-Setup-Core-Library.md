@@ -10,11 +10,11 @@ Install **Ionrift Library** from the Foundry VTT package manager. Library must b
 
 Open **Game Settings > Module Settings** and scroll to **Ionrift Library**.
 
-![Library module settings](images/library-settings.png)
+<img src="images/library-settings.png" alt="Library module settings" width="700" />
 
 | Setting | Purpose |
 |---------|---------|
-| **Attunement Protocol** | First-time creature database setup |
+| **Creature Index** | First-time creature database setup |
 | **Quick Setup Profiles** | Apply standardized presets to configure modules instantly |
 | **Patreon Library** | Manage your Patreon connection, install early-access modules, and manage content packs ([see Content & Sound Packs](Content-Packs)) |
 | **System Diagnostics** | Health check across all Ionrift modules |
@@ -25,22 +25,22 @@ Open **Game Settings > Module Settings** and scroll to **Ionrift Library**.
 
 The Library indexes all creatures in your world to support features like Adaptive Sounds. It scans your installed content to build a local classification map.
 
-1. Click **Begin Attunement**
+1. Click **Build Creature Index**
 2. **Ingest Core Data**: Click "Ingest SRD" to import standard creature definitions
 3. **Scan Expansion Modules**: Automatically detects installed compendiums with compatible entity definitions
 4. **Integrity Verification (Spot Check)**: Verifies classifier logic and database integrity
 
-![Library wizard - step 1](https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/library-wizard-step1.png)
+<img src="images/library-settings.png" alt="Library creature index setup" width="700" />
 
-Once all three steps show "Done" and you see "System Operational", click **Finish Attunement**.
+Once all three steps show "Done" and you see "System Operational", click **Finish**.
 
-![Library wizard - complete](https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/library-wizard-complete.png)
+
 
 ## Troubleshooting
 
-### "I clicked Begin Attunement but I don't see the SFX Pack option"
+### "I ran the Creature Index but I don't see the SFX Pack option"
 
-That's expected. The Library wizard handles creature indexing only. Sound configuration is in the **Resonance** module under a separate settings section. See the [Resonance setup guide](Setup-Resonance).
+That's expected. The Library handles creature indexing only. Sound configuration is in the **Resonance** module under a separate settings section. See the [Resonance setup guide](2-Setup-Resonance).
 
 ### "Ingest SRD button does nothing"
 
@@ -61,4 +61,4 @@ Open **Game Settings > Manage Modules**. Each module shows its version number. W
 > [!TIP]
 > Use the **Bug Reporter** tool in the Ionrift Library settings to instantly capture your console errors, module state, and active versions.
 
-![Bug Reporter](images/library-bug-report.png)
+<img src="images/library-bug-report.png" alt="Bug Reporter dialog" width="420" />

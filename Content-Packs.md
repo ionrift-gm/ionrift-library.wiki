@@ -6,7 +6,7 @@ Ionrift modules are built around a robust content distribution system. Whether y
 
 The easiest way to manage your content is through the **Patreon Library** panel, found in **Game Settings > Module Settings > Ionrift Library**.
 
-![Patreon Library panel](images/patreon-library.png)
+<img src="images/patreon-library.png" alt="Patreon Library panel" width="700" />
 
 This unified dashboard allows you to:
 - Connect and authenticate your Patreon account.

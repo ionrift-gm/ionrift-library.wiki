@@ -10,7 +10,7 @@ As of v2.0, a long rest moves through up to six phases: **Setup → Travel (opti
 
 The GM picks the terrain, shelter, and weather. The encounter DC updates live as each factor changes.
 
-![Respite Setup Phase](images/flow-setup-phase.png)
+<img src="images/flow-setup-phase.png" alt="Respite Setup Phase" width="700" />
 
 **Terrain** sets the event pool and baseline encounter difficulty. Available terrains:
 

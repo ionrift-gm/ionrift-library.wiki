@@ -9,7 +9,7 @@ Respite supports two interface modes for managing your camp, configurable in the
 ### Canvas Mode (Default)
 When the GM starts a long rest, the module deploys a physical camp layout onto the active scene. Station tokens (campfire pit, workbench, weapon rack, medical bedding, and cooking station) are placed automatically around the party's position.
 
-![Respite Interface Mode](images/respite-interface-mode.png)
+<img src="images/respite-interface-mode.png" alt="Respite Interface Mode" width="700" />
 Station tokens use art pack assets when an art pack is installed, and fall back to Foundry core icons otherwise.
 
 ### Theater of the Mind (TotM)
