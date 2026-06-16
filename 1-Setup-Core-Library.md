@@ -10,7 +10,7 @@ Install **Ionrift Library** from the Foundry VTT package manager. Library must b
 
 Open **Game Settings > Module Settings** and scroll to **Ionrift Library**.
 
-<img src="images/library-settings.png" alt="Library module settings" width="700" />
+<img src="images/library-settings-v2.png" alt="Library module settings" width="700" />
 
 | Setting | Purpose |
 |---------|---------|
