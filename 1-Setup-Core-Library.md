@@ -30,11 +30,8 @@ The Library indexes all creatures in your world to support features like Adaptiv
 3. **Scan Expansion Modules**: Automatically detects installed compendiums with compatible entity definitions
 4. **Integrity Verification (Spot Check)**: Verifies classifier logic and database integrity
 
-<img src="images/library-settings.png" alt="Library creature index setup" width="700" />
 
 Once all three steps show "Done" and you see "System Operational", click **Finish**.
-
-
 
 ## Troubleshooting
 
