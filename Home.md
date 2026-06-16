@@ -25,26 +25,28 @@ Welcome to the Ionrift module documentation.
 - **[Setup: Quartermaster](10-Setup-Quartermaster)** - Installation, cache generation, and first-time configuration
 
 ### Cursewright (Cursed Items) ✦
-- **[Setup: Cursewright](11-Setup-Cursewright)** - Installation and cursed item lifecycle (Patreon EA)
+- **[Setup: Cursewright](11-Setup-Cursewright)** - Installation and cursed item lifecycle
 
-### Patreon & Early Access
-- **[Early Access on The Forge](Early-Access-on-The-Forge)** - Installing EA modules on The Forge hosting platform
+### Patreon & The Forge
+- **[Installing on The Forge](Installing-on-The-Forge)** - EA modules and sound packs on Forge hosting
+- **[Early Access on The Forge](Early-Access-on-The-Forge)** - Step-by-step Forge import walkthrough
 
 ### Waterline (Water FX)
 - **[Setup: Waterline](8-Setup-Waterline)** - Installation, detection, and FX configuration
 
 ## Modules
 
-| Module | Description | Latest |
-|--------|-------------|--------|
-| [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) | Shared logic and infrastructure | v2.4.1 |
-| [Ionrift Resonance](https://github.com/ionrift-gm/ionrift-resonance) | Automated combat sound effects | v2.10.1 |
-| [Ionrift Respite](https://github.com/ionrift-gm/ionrift-respite) | Structured rest phases | v3.2.0 |
-| [Ionrift Quartermaster](https://github.com/ionrift-gm/ionrift-quartermaster) | Terrain-aware loot generation | v1.7.0 |
-| [Ionrift Cursewright](https://patreon.com/ionrift) | Cursed item engine & homebrew author ✦ | v1.1.1 |
-| [Ionrift Animator](https://github.com/ionrift-gm/ionrift-daggerheart-animator) | Daggerheart attack animations | v1.0.12 |
-| [Ionrift Waterline](https://github.com/ionrift-gm/ionrift-waterline) | Animated water and region FX | v0.2.4 |
+| Module | Description |
+|--------|-------------|
+| [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) | Shared logic and infrastructure |
+| [Ionrift Resonance](https://github.com/ionrift-gm/ionrift-resonance) | Automated combat sound effects |
+| [Ionrift Respite](https://github.com/ionrift-gm/ionrift-respite) | Structured rest phases |
+| [Ionrift Quartermaster](https://github.com/ionrift-gm/ionrift-quartermaster) | Terrain-aware loot generation |
+| [Ionrift Cursewright](https://patreon.com/ionrift) | Cursed item engine & homebrew author ✦ |
+| [Ionrift Animator](https://github.com/ionrift-gm/ionrift-daggerheart-animator) | Daggerheart attack animations |
+| [Ionrift Waterline](https://github.com/ionrift-gm/ionrift-waterline) | Animated water and region FX |
 
+✦ Patreon Early Access
 
 ## Support
 
