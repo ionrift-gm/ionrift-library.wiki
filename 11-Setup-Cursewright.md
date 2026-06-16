@@ -152,12 +152,9 @@ Cursewright adds its own recipe compendium, but cache generation is handled by *
 2. The **Cursed Item Pool** is turned on in Quartermaster's settings.
 3. CurseForge has been compiled (recipes must be compiled before they appear in the pool).
 
-### "Players can see curse information"
-
-Curse metadata is stored in the Curse Registry (a GM-restricted world setting), not on the item's flags. Players cannot access it via F12. If you're seeing flags on items during development, run a CurseForge recompilation.
 
 ## Support
 
 - [Discord](https://discord.gg/vFGXf7Fncj) - Bug reports, questions, feature requests
-- [Patreon](https://patreon.com/ionrift) - Dev updates, EA builds, manifest URLs
+- [Patreon](https://patreon.com/collection/2221410) - Dev updates and EA builds
 - [Ionrift Wiki home](Home) - Guides for all Ionrift modules
