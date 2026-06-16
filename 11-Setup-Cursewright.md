@@ -2,7 +2,7 @@
 
 Installation and configuration for Ionrift Cursewright, the premium cursed item engine.
 
-> **Cursewright is a premium module** available to [Ionrift Patreon](https://patreon.com/ionrift) subscribers. The manifest URL is provided in the Patreon Early Access channel.
+> **Cursewright is a premium module** available to [Ionrift Patreon](https://patreon.com/collection/2221410) subscribers. The manifest URL is provided in the Patreon Early Access channel.
 
 ## What Cursewright adds
 
