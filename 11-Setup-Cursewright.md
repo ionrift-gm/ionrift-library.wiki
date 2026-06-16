@@ -2,7 +2,7 @@
 
 Installation and configuration for Ionrift Cursewright, the premium cursed item engine.
 
-> **Cursewright is a premium module** available to [Ionrift Patreon](https://patreon.com/collection/2221410) subscribers. The manifest URL is provided in the Patreon Early Access channel.
+> **Cursewright is a premium module** available to [Ionrift Patreon](https://patreon.com/collection/2221410) subscribers. It installs directly through the Ionrift Library's Patreon overlay — no manifest URL needed.
 
 ## What Cursewright adds
 
@@ -34,12 +34,15 @@ Cursewright extends this with the full cursed item lifecycle:
 
 ## Installation
 
-1. Get the manifest URL from the **Ionrift Patreon** Early Access channel.
-2. In Foundry, go to **Add-on Modules > Install Module**.
-3. Paste the manifest URL and click **Install**.
-4. Enable the module in your world under **Game Settings > Manage Modules**.
+Cursewright installs through the **Ionrift Library Patreon overlay** — no manifest URL or ZIP file required.
 
-For Forge hosting, see **[Early Access on The Forge](Early-Access-on-The-Forge)**.
+1. Ensure **Ionrift Library** is installed and your Patreon account is connected (see [Content & Sound Packs](Content-Packs) for how to connect).
+2. In Foundry, open **Game Settings > Module Settings > Ionrift Library**.
+3. Click **Open Library** under Patreon Library.
+4. Find Cursewright in the Early Access section and click **Install Now**.
+5. Foundry will install the module automatically. Enable it in **Game Settings > Manage Modules**.
+
+For Forge hosting, the overlay generates a download link instead of installing directly — follow the **[Early Access on The Forge](Early-Access-on-The-Forge)** guide.
 
 ## How it works
 
