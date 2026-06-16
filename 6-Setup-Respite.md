@@ -6,6 +6,7 @@ Installation and first-run configuration for Ionrift Respite.
 
 - Foundry VTT v12+
 - DnD 5e system **or** PF2e, SFRPG, OSE, DnD 3.5e
+- [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) (required)
 - [Simple Calendar](https://foundryvtt.com/packages/foundryvtt-simple-calendar) (optional, enables date tracking and "already rested today" checks)
 
 ## Installation

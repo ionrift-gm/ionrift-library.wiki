@@ -9,7 +9,7 @@ This guide walks you through installing Ionrift Early Access modules when using 
 ## Prerequisites
 
 - An active **Patreon** subscription at the **Acolyte** tier or higher
-- **Ionrift Library** installed and up to date (v1.7.5+)
+- **Ionrift Library** installed and up to date (v2.0.0+)
 - Your Patreon account connected via the Ionrift Library settings
 
 ---

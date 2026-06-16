@@ -97,4 +97,4 @@ Art packs work on [The Forge](https://forge-vtt.com) hosting platform. The modul
 
 ## Questions?
 
-Drop by the [Ionrift Discord](https://discord.gg/ionrift) if you get stuck.
+Drop by the [Ionrift Discord](https://discord.gg/vFGXf7Fncj) if you get stuck.
