@@ -126,16 +126,15 @@ For each tracked curse, you can:
 
 Cursewright settings are under **Game Settings > Module Settings > Ionrift Cursewright** (GM only).
 
-<img src="images/cw-settings.png" alt="Cursewright module settings — Manage Curses, Deep Repair, curse badge toggle, and debug options" width="700" />
+<img src="images/cw-settings-v2.png" alt="Cursewright module settings — Manage Curses, Author Curse, curse badge toggle, Compulsion Automation, and Get Support" width="700" />
 
 | Setting | What it does |
 |---------|-------------|
 | Cursed Items → Manage Curses | Opens the Curse Registry Panel |
-| Rebuild Cursed Item Compendium → Deep Repair | Recompiles all recipes, resyncs pool UUIDs, and migrates live cursed items. Use after updates. |
+| Author Curse | Opens the Curse Author tool to homebrew cursed items from archetype templates |
 | Show Curse Badge on Inventory Items | Displays a small GM-only skull badge on cursed item icons. Players never see this. |
-| Log Oathcleaver Auto-Strike Trace | Debug console trace for the Oathcleaver reaction pipeline. Turn off after debugging. |
+| Compulsion Automation Default | Controls how far Oathcleaver and similar compulsion curses automate rolls. **Ask**: GM confirms each strike with sticky auto-confirm. **GM Confirm**: prompts before each forced action. **Auto**: full automation (legacy). |
 | Get Support → Join Discord | Direct link to the Ionrift Discord |
-| Wiki / Guides → Open Wiki | Direct link to this wiki |
 
 ## Troubleshooting
 
