@@ -35,11 +35,19 @@ If you are not connected to the cloud, or you're sideloading a community-provide
 ## Custom Event Imports (Respite)
 
 GMs can import custom `.json` event packs directly into Respite:
-1. Open the **Respite** module settings.
-2. Navigate to the **Curate Event Pool** panel.
-3. Use the import function to add your JSON event pack.
+1. Open **Game Settings > Module Settings > Ionrift Respite**.
+2. Open **Curate Event Pool** (or use **Import Custom Events** from the Content Packs panel).
+3. Select your JSON file. Review the validation report, then save the event pool.
 
-Custom terrains (e.g., specific tavern types or unique wilderness areas) are recognized automatically. Travel and forage options for custom terrains default to off until enabled by the GM.
+Each event uses `terrainTags` to say where it can fire. If a tag is not in the shipped or installed overlay set (for example `underdark`), Respite registers it as a **custom terrain** in the environment dropdown. Rest events for that tag work normally.
+
+Custom terrains created from event imports are events-only. Travel, forage, and hunt stay off for that tag. A full terrain pack with a `terrain.json` (installed via Patreon Library or **Install .zip**) is required for travel mechanics, weather defaults, and scout flavor on a new environment.
+
+### Authoring Kit (free)
+
+The **Respite Authoring Kit** on Patreon (free tier) includes the event schema reference, a step-by-step authoring guide, and two importable example JSON packs (skill check and ambient). It covers standard rest events; disaster events and full terrain overlay authoring are documented separately.
+
+Download: [Respite Authoring Kit](https://www.patreon.com/posts/respite-kit-your-154855569)
 
 ## Pack Dependencies & Terrain Plugins
 
