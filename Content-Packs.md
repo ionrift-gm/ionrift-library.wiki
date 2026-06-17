@@ -41,7 +41,7 @@ GMs can import custom `.json` event packs directly into Respite:
 
 Each event uses `terrainTags` to say where it can fire. If a tag is not in the shipped or installed overlay set (for example `underdark`), Respite registers it as a **custom terrain** in the environment dropdown. Rest events for that tag work normally.
 
-Custom terrains created from event imports are events-only. Travel, forage, and hunt stay off for that tag. A full terrain pack with a `terrain.json` (installed via Patreon Library or **Install .zip**) is required for travel mechanics, weather defaults, and scout flavor on a new environment.
+Custom terrains created from event imports are **rest events only**. Travel, forage, and hunt stay off for that tag. Those mechanics come from shipped terrain overlay packs (Patreon Library or **Install .zip**), not from the event JSON import. For travel today, pick the closest built-in or installed terrain (for example **Dungeon** or **Catacombs** for underground travel-off rests).
 
 ### Authoring Kit (free)
 
