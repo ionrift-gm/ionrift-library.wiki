@@ -47,7 +47,7 @@ Custom terrains created from event imports are events-only. Travel, forage, and 
 
 The **Respite Authoring Kit** on Patreon (free tier) includes the event schema reference, a step-by-step authoring guide, and two importable example JSON packs (skill check and ambient). It covers standard rest events; disaster events and full terrain overlay authoring are documented separately.
 
-Download: [Respite Authoring Kit](https://www.patreon.com/posts/respite-kit-your-154855569)
+Download: [Respite Authoring Kit](https://www.patreon.com/posts/respite-kit-your-154855569) (Patreon post) or direct: [CDN download](https://api.ionrift.cloud/packs/public/respite-authoring-kit/latest)
 
 ## Pack Dependencies & Terrain Plugins
 
