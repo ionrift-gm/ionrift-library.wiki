@@ -2,6 +2,8 @@
 
 The cooking profession, recipe system, feast distribution, and meal tracking.
 
+For GM-authored recipes, custom compendium outputs, and JSON import/export, see **[Homebrew Recipes](12-Homebrew-Recipes)**.
+
 ## Overview
 
 v2.0 adds a full cooking system. Characters with **Cook's Utensils** proficiency can prepare meals during the Activity phase. Meals can feed individual characters or the entire party, and certain recipes grant **Well Fed** buffs with mechanical benefits.

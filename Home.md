@@ -19,6 +19,7 @@ Welcome to the Ionrift module documentation.
 - **[Respite Rest Flow](7-Respite-Rest-Flow)** - Walkthrough of each rest phase with screenshots
 - **[Camp and Stations](8-Camp-and-Stations)** - Scene placement, campfire interaction, and workbench stations
 - **[Cooking and Meals](9-Cooking-and-Meals)** - Recipes, feasts, Well Fed buffs, and the meal phase
+- **[Homebrew Recipes](12-Homebrew-Recipes)** - GM recipe editor, custom outputs, and JSON import
 - **[Art Packs](Art-Packs)** - Custom terrain and station art for the rest UI
 
 ### Quartermaster (Loot Engine)
