@@ -9,7 +9,7 @@ For the full hunt, butcher, and cook loop, see **[Monstrous Feast: Butchering an
 ## Requirements
 
 - Foundry VTT v12+ (verified on v13)
-- DnD 5e **or** Pathfinder 2e
+- DnD 5e
 - [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) v2.5.3+ (required; Foundry installs it automatically)
 - [Ionrift Respite](6-Setup-Respite) (optional; enables rest-phase cooking handoff and ingredient spoilage)
 
@@ -107,8 +107,7 @@ Replace `bookItem` with the Monster Cooking item on the actor's sheet.
 
 | System | Status |
 |--------|--------|
-| DnD 5e | Full launch support |
-| Pathfinder 2e | Full launch support |
+| DnD 5e | Supported |
 
 Other systems may load the module but butcher and cook flows are blocked until support is added.
 
