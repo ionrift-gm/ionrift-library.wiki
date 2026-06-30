@@ -214,6 +214,8 @@ Import replaces the world's stored homebrew. Export first if you want a backup. 
 
 You can also share plain `creatures.json` or `recipes.json` files for the file drop-in folder.
 
+When you have homebrew worth sharing with other tables, post the export or drop-in files in **#community-packs** on the [Ionrift Discord](https://discord.gg/vFGXf7Fncj). Include a short note on what you added and which Monstrous Feast version you tested against.
+
 ## Related guides
 
 - [Setup: Monstrous Feast](13-Setup-Monstrous-Feast)
