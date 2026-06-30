@@ -4,6 +4,8 @@ The cooking profession, recipe system, feast distribution, and meal tracking.
 
 For GM-authored recipes, custom compendium outputs, and JSON import/export, see **[Homebrew Recipes](12-Homebrew-Recipes)**.
 
+For butchering slain creatures and cooking monster recipes with the shared party cookbook, see **[Monstrous Feast](13-Setup-Monstrous-Feast)**. When both modules are enabled, the rest Cooking activity can hand off to Monstrous Feast.
+
 ## Overview
 
 v2.0 adds a full cooking system. Characters with **Cook's Utensils** proficiency can prepare meals during the Activity phase. Meals can feed individual characters or the entire party, and certain recipes grant **Well Fed** buffs with mechanical benefits.

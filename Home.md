@@ -22,6 +22,11 @@ Welcome to the Ionrift module documentation.
 - **[Homebrew Recipes](12-Homebrew-Recipes)** - GM recipe editor, custom outputs, and JSON import
 - **[Art Packs](Art-Packs)** - Custom terrain and station art for the rest UI
 
+### Monstrous Feast (Monster Cooking)
+- **[Setup: Monstrous Feast](13-Setup-Monstrous-Feast)** - Installation, settings, and first run
+- **[Butchering and Cooking](14-Monstrous-Feast-Butchering-and-Cooking)** - Hunt loop, recipe pages, party meals, and buffs
+- **[Homebrew JSON](15-Monstrous-Feast-Homebrew-JSON)** - Author custom creatures and recipes by hand
+
 ### Quartermaster (Loot Engine)
 - **[Setup: Quartermaster](10-Setup-Quartermaster)** - Installation, cache generation, and first-time configuration
 
@@ -42,6 +47,7 @@ Welcome to the Ionrift module documentation.
 | [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) | Shared logic and infrastructure |
 | [Ionrift Resonance](https://github.com/ionrift-gm/ionrift-resonance) | Automated combat sound effects |
 | [Ionrift Respite](https://github.com/ionrift-gm/ionrift-respite) | Structured rest phases |
+| [Ionrift Monstrous Feast](https://github.com/ionriftgm/ionrift-monstrous-feast) | Butcher and cook slain creatures |
 | [Ionrift Quartermaster](https://github.com/ionrift-gm/ionrift-quartermaster) | Terrain-aware loot generation |
 | [Ionrift Cursewright](https://patreon.com/collection/2221410) | Cursed item engine & homebrew author ✦ |
 | [Ionrift Animator](https://github.com/ionrift-gm/ionrift-daggerheart-animator) | Daggerheart attack animations |
