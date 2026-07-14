@@ -20,7 +20,7 @@ Welcome to the Ionrift module documentation.
 - **[Camp and Stations](8-Camp-and-Stations)** - Scene placement, campfire interaction, and workbench stations
 - **[Cooking and Meals](9-Cooking-and-Meals)** - Recipes, feasts, Well Fed buffs, and the meal phase
 - **[Homebrew Recipes](12-Homebrew-Recipes)** - GM recipe editor, custom outputs, and JSON import
-- **[Art Packs](Art-Packs)** - Custom terrain and station art for the rest UI
+- **[Art Packs](Art-Packs)** - Core Art and themed packs via Patreon download + Import zip
 
 ### Monstrous Feast (Monster Cooking)
 - **[Setup: Monstrous Feast](13-Setup-Monstrous-Feast)** - Installation, settings, and first run
@@ -34,7 +34,7 @@ Welcome to the Ionrift module documentation.
 - **[Setup: Cursewright](11-Setup-Cursewright)** - Installation and cursed item lifecycle
 
 ### Patreon & The Forge
-- **[Installing on The Forge](Installing-on-The-Forge)** - EA modules and sound packs on Forge hosting
+- **[Installing on The Forge](Installing-on-The-Forge)** - EA modules plus sound/art pack Import zip on Forge
 - **[Early Access on The Forge](Early-Access-on-The-Forge)** - Step-by-step Forge import walkthrough
 
 ### Waterline (Water FX)

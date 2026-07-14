@@ -6,7 +6,7 @@ Replace Respite's placeholder terrain banners and station tokens with custom art
 
 Art packs are ZIP files containing terrain images and station token art organized by environment. When imported, these images replace the default placeholder banners shown during each phase of the rest flow and the default station tokens deployed during camp setup.
 
-A free **Core Art Pack** is available from the [Ionrift Patreon](https://patreon.com/ionrift) (public post, no subscription required). The module will nudge you to install it during camp setup if placeholder art is detected.
+A free **Core Art Pack** is available from the [Ionrift Patreon](https://patreon.com/ionrift) (public post, no subscription required). Download the zip, then import it in Foundry. The module will nudge you during camp setup if placeholder art is detected.
 
 ## File structure
 
@@ -67,29 +67,35 @@ You do not need to include every terrain. The module falls back to the default p
 
 ## Installing the free Core Art Pack
 
-1. Visit the [Ionrift Patreon](https://patreon.com/ionrift) and find the public "Respite Terrain Art Pack" post.
-2. Download the ZIP file.
-3. In Foundry, open **Game Settings > Module Settings > Ionrift Respite**.
-4. Click **Content Packs**.
-5. Switch to the **Art Packs** tab.
-6. Click **Import Art Pack** and select the downloaded ZIP.
-7. The Content Packs panel shows which terrains are covered and the total file count.
+Art packs with terrain and station art install from a downloaded zip. They do not use one-click cloud Install.
+
+1. Visit the [Ionrift Patreon](https://patreon.com/ionrift) and open the public Core Art / Respite terrain art post.
+2. Download the ZIP (or use the public download link on that post).
+3. In Foundry, open **Game Settings > Module Settings > Ionrift Library**.
+4. Open **Patreon Library**.
+5. Click **Import zip** and select the downloaded file.
+6. The pack shows under Respite once imported. Packs already on disk keep working.
+
+Direct public download (same zip the Patreon post links):  
+`https://api.ionrift.cloud/packs/public/respite-core-overlay/latest`
+
+Paid or themed art packs (Frost & Stone, Dust & Bone, and similar) use the same Import zip path. Use **Get from Patreon** on the pack row when a post link is available, then Import zip.
 
 ### In-app nudge
 
-If no art pack is installed, the module shows a subtle nudge banner during camp setup pointing to the free download. The nudge can be snoozed (7 days) or permanently dismissed. It reappears if you uninstall the art pack.
+If no art pack is installed, the module shows a subtle nudge during camp setup pointing to the free download. The nudge can be snoozed (7 days) or permanently dismissed. It reappears if you remove the art pack.
 
 ## Replacing an existing pack
 
-Click **Re-import Art Pack** to overwrite the current art. Only one art pack can be active at a time. The previous pack's files are replaced.
+Import a newer zip via **Patreon Library → Import zip**. The new overlay replaces the previous files for that pack. Only one Core art overlay is active at a time for the core slot.
 
 ## Uninstalling
 
-Click the trash icon next to the installed pack to remove all art files and revert to placeholder banners and default station icons. A confirmation dialog prevents accidental removal.
+Use the remove control on the pack row in Patreon Library (or Content Packs where still shown). Confirm when prompted. Art reverts to placeholder banners and default station icons.
 
 ## Pack update notifications
 
-The Content Packs screen shows when a newer version of an installed pack is available. If you downloaded via Patreon, a link to the updated download is shown.
+Patreon Library shows when a newer version is available. For art packs, use **Get update zip** (or the Patreon post), download, then **Import zip** again.
 
 ## The Forge
 

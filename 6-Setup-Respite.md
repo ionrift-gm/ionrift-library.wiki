@@ -66,6 +66,12 @@ Respite includes three core profiles that instantly configure the module's detai
 | Content Packs | Enable or disable event and art expansion packs per terrain. Shows event counts. |
 | Reset Rest State | Clears rest locks (including same-day cooldown), stuck rest flow, camp tokens on the active scene, and reloads all clients. |
 
+### Terrain art packs
+
+Free Core Art and themed art packs (Frost & Stone, Dust & Bone) install via **Ionrift Library → Patreon Library → Import zip** after you download the zip from Patreon. They do not use one-click cloud Install. See **[Art Packs](Art-Packs)** for steps and the public Core Art download URL.
+
+Data-only packs (events, cooking plugins without art) can still use one-click Install when Patreon Library offers it.
+
 ### Display
 
 | Setting | What it does | Default |

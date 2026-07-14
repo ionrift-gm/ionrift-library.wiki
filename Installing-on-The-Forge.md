@@ -20,14 +20,18 @@ The short version:
 
 ---
 
-## Installing Sound Packs
+## Installing Sound and Art Packs
 
-Sound packs are distributed as ZIP files. To install one:
+Core SFX, Core Art, and other media packs are ZIP files. On The Forge:
 
-1. Upload the ZIP file to your Forge **Assets Library** (forge-vtt.com → My Assets)
-2. From inside your world, open **Game Settings → Ionrift Resonance → Manage Sound Packs**
-3. Click **Import Sound Pack** and select the ZIP from your Assets Library
-4. The pack will appear in the list — toggle it on and click **Save Changes**
+1. Download the zip from the Patreon pack post (or the public download link on that post).
+2. From inside your world, open **Game Settings → Ionrift Library → Patreon Library**.
+3. Click **Import zip** and select the downloaded file.
+4. The pack appears under the matching module once import finishes.
+
+If Forge file pickers only see the Assets Library, upload the zip there first, then choose it from Import zip.
+
+Art pack details: [Art Packs](Art-Packs). Resonance SFX steps: [Setup: Resonance](2-Setup-Resonance).
 
 ---
 
