@@ -14,12 +14,13 @@ Open **Game Settings > Module Settings** and scroll to **Ionrift Library**.
 
 | Setting | Purpose |
 |---------|---------|
-| **Patreon Library** | Manage your Patreon connection, install early-access modules, and manage content packs ([see Content & Sound Packs](Content-Packs)) |
 | **Creature Database** | Build the local creature index. Required for Resonance and other monster-aware modules |
 | **Party Roster** | Choose which characters are in the active adventuring party. Used by Respite, Workshop, and other modules |
-| **Logic Inspector** | Debug tool — inspect how creatures are classified |
+| **Logic Inspector** | Debug tool: inspect how creatures are classified |
 | **Get Support** | Link to Ionrift Discord for bug reports and questions |
 | **Bug Report** | Capture console errors and module state directly from the game |
+
+Content packs are browser downloads unzipped into `ionrift-data/overlays/`. See [Content & Sound Packs](Content-Packs).
 
 ## Creature Index Setup
 

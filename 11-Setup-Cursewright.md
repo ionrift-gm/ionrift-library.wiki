@@ -2,7 +2,7 @@
 
 Installation and configuration for Ionrift Cursewright, the premium cursed item engine.
 
-> **Cursewright is a premium module** available to [Ionrift Patreon](https://patreon.com/collection/2221410) subscribers. It installs directly through the Ionrift Library's Patreon overlay — no manifest URL needed.
+> **Cursewright is a premium module** available to [Ionrift Patreon](https://patreon.com/collection/2221410) subscribers. Download the module zip from the Patreon post, then install it with Foundry's Add-on Modules installer.
 
 ## What Cursewright adds
 
@@ -33,15 +33,14 @@ Cursewright extends this with the full cursed item lifecycle:
 
 ## Installation
 
-Cursewright installs through the **Ionrift Library Patreon overlay** — no manifest URL or ZIP file required.
+1. Download the Cursewright module zip from the [Patreon collection](https://patreon.com/collection/2221410).
+2. In Foundry Setup (or the host dashboard), open **Add-on Modules > Install Module**.
+3. Choose **Install from file** / import the zip (on The Forge, use the Import Wizard).
+4. Enable **Ionrift Cursewright** and **Ionrift Library** under **Game Settings > Manage Modules**.
 
-1. Ensure **Ionrift Library** is installed and your Patreon account is connected (see [Content & Sound Packs](Content-Packs) for how to connect).
-2. In Foundry, open **Game Settings > Module Settings > Ionrift Library**.
-3. Click **Open Library** under Patreon Library.
-4. Find Cursewright in the Early Access section and click **Install Now**.
-5. Foundry will install the module automatically. Enable it in **Game Settings > Manage Modules**.
+Optional curse archetype overlays unzip into `ionrift-data/overlays/ionrift-cursewright/...` after you download them from their Patreon post. See [Content & Sound Packs](Content-Packs).
 
-For Forge hosting, the overlay generates a download link instead of installing directly — follow the **[Early Access on The Forge](Early-Access-on-The-Forge)** guide.
+Forge walkthrough: [Installing on The Forge](Installing-on-The-Forge).
 
 ## How it works
 

@@ -12,16 +12,22 @@ Install **Ionrift Resonance** from the Foundry VTT package manager.
 
 ## Core SFX Pack
 
-Combat sounds ship as a separate free **Core SFX Pack**, not inside the module download. Install it from a zip:
+Combat sounds ship as a separate free **Core SFX Pack**, not inside the module download.
 
-1. Download the Core SFX Pack from the [Ionrift Patreon](https://patreon.com/ionrift) public post (or the public download link on that post).
-2. Open **Game Settings > Module Settings > Ionrift Library > Patreon Library**.
-3. Click **Import zip** and select the downloaded file.
+1. Download the Core SFX Pack from the [Ionrift Patreon](https://patreon.com/ionrift) public post, or:
 
-Direct public download:  
 `https://api.ionrift.cloud/packs/public/resonance-core-overlay/latest`
 
-After import, run Attunement and apply the **Ionrift SFX Pack** preset so bindings point at the local files.
+2. Unzip it so `overlay-manifest.json` sits in:
+
+```text
+ionrift-data/overlays/ionrift-resonance/core/
+```
+
+3. Reload the world.
+4. Open Resonance **Audio Mode**, choose **Ionrift Local SFX**, and apply the **Ionrift SFX Pack** preset so bindings point at the local files.
+
+Pinned URL: `https://api.ionrift.cloud/packs/public/resonance-core-overlay/0.1.0`
 
 ## Module Settings
 
@@ -53,10 +59,7 @@ After initial setup, use **[Resonance Calibration](3-Resonance-Calibration)** to
 
 ## Sound Packs
 
-Resonance now supports external Sound Pack expansions!
-- You can install sound packs via the **Patreon Library** panel or manual `.zip` import.
-- Installed sound packs appear under the **Sound Packs** submenu in settings.
-- You can toggle individual sound packs on or off without losing your base configuration. Their bindings merge dynamically.
+External sound packs unzip into `ionrift-data/overlays/ionrift-resonance/...` the same way as Core SFX. After reload, apply or refresh the SFX preset in Audio Mode so bindings pick up the new files.
 
 ## Troubleshooting
 

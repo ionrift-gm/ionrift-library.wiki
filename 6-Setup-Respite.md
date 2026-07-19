@@ -63,14 +63,11 @@ Respite includes three core profiles that instantly configure the module's detai
 | Menu | What it does |
 |------|-------------|
 | Diet Profiles | Per-character dietary rules: what each character can eat and drink. Presets for Warforged, Herbivore, etc. |
-| Content Packs | Enable or disable event and art expansion packs per terrain. Shows event counts. |
 | Reset Rest State | Clears rest locks (including same-day cooldown), stuck rest flow, camp tokens on the active scene, and reloads all clients. |
 
-### Terrain art packs
+### Terrain and content packs
 
-Free Core Art and themed art packs (Frost & Stone, Dust & Bone) install via **Ionrift Library → Patreon Library → Import zip** after you download the zip from Patreon. They do not use one-click cloud Install. See **[Art Packs](Art-Packs)** for steps and the public Core Art download URL.
-
-Data-only packs (events, cooking plugins without art) can still use one-click Install when Patreon Library offers it.
+Download pack zips in a browser, unzip them into `ionrift-data/overlays/ionrift-respite/...`, then reload. See **[Content & Sound Packs](Content-Packs)** and **[Art Packs](Art-Packs)** for folders and public URLs.
 
 ### Display
 

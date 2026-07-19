@@ -6,7 +6,7 @@ Welcome to the Ionrift module documentation.
 
 ### Core & Infrastructure
 - **[Setup: Core Library](1-Setup-Core-Library)** - Installation, Settings, and Tooling
-- **[Content & Sound Packs](Content-Packs)** - Managing overlays, sounds, and Patreon integration
+- **[Content & Sound Packs](Content-Packs)** - Browser download, unzip paths, and public pack URLs
 
 ### Resonance (Combat Sounds)
 - **[Setup: Resonance](2-Setup-Resonance)** - Sound Configuration and Audio Mode
@@ -20,7 +20,7 @@ Welcome to the Ionrift module documentation.
 - **[Camp and Stations](8-Camp-and-Stations)** - Scene placement, campfire interaction, and workbench stations
 - **[Cooking and Meals](9-Cooking-and-Meals)** - Recipes, feasts, Well Fed buffs, and the meal phase
 - **[Homebrew Recipes](12-Homebrew-Recipes)** - GM recipe editor, custom outputs, and JSON import
-- **[Art Packs](Art-Packs)** - Core Art and themed packs via Patreon download + Import zip
+- **[Art Packs](Art-Packs)** - Core Art and themed packs via download and unzip
 
 ### Monstrous Feast (Monster Cooking)
 - **[Setup: Monstrous Feast](13-Setup-Monstrous-Feast)** - Installation, settings, and first run
@@ -34,8 +34,8 @@ Welcome to the Ionrift module documentation.
 - **[Setup: Cursewright](11-Setup-Cursewright)** - Installation and cursed item lifecycle
 
 ### Patreon & The Forge
-- **[Installing on The Forge](Installing-on-The-Forge)** - EA modules plus sound/art pack Import zip on Forge
-- **[Early Access on The Forge](Early-Access-on-The-Forge)** - Step-by-step Forge import walkthrough
+- **[Installing on The Forge](Installing-on-The-Forge)** - Module zips and overlay folders on Forge
+- **[Early Access on The Forge](Early-Access-on-The-Forge)** - Patreon module zip through the Forge Import Wizard
 
 ### Waterline (Water FX)
 - **[Setup: Waterline](8-Setup-Waterline)** - Installation, detection, and FX configuration

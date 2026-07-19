@@ -4,9 +4,9 @@ Replace Respite's placeholder terrain banners and station tokens with custom art
 
 ## Overview
 
-Art packs are ZIP files containing terrain images and station token art organized by environment. When imported, these images replace the default placeholder banners shown during each phase of the rest flow and the default station tokens deployed during camp setup.
+Art packs are ZIP files containing terrain images and station token art organized by environment. When unzipped into the Respite overlay folder, these images replace the default placeholder banners shown during each phase of the rest flow and the default station tokens deployed during camp setup.
 
-A free **Core Art Pack** is available from the [Ionrift Patreon](https://patreon.com/ionrift) (public post, no subscription required). Download the zip, then import it in Foundry. The module will nudge you during camp setup if placeholder art is detected.
+A free **Core Art Pack** is available from the [Ionrift Patreon](https://patreon.com/ionrift) (public post, no subscription required) and from the public download URL below. Download the zip, unzip it into the Respite overlay folder, then reload the world.
 
 ## File structure
 
@@ -67,39 +67,34 @@ You do not need to include every terrain. The module falls back to the default p
 
 ## Installing the free Core Art Pack
 
-Art packs with terrain and station art install from a downloaded zip. They do not use one-click cloud Install.
+1. Download the zip from the [Ionrift Patreon](https://patreon.com/ionrift) Core Art post, or use the public URL below.
+2. Unzip it so `overlay-manifest.json` sits in:
 
-1. Visit the [Ionrift Patreon](https://patreon.com/ionrift) and open the public Core Art / Respite terrain art post.
-2. Download the ZIP (or use the public download link on that post).
-3. In Foundry, open **Game Settings > Module Settings > Ionrift Library**.
-4. Open **Patreon Library**.
-5. Click **Import zip** and select the downloaded file.
-6. The pack shows under Respite once imported. Packs already on disk keep working.
+```text
+ionrift-data/overlays/ionrift-respite/core/
+```
 
-Direct public download (same zip the Patreon post links):  
+3. Reload the world.
+
+Public download:  
 `https://api.ionrift.cloud/packs/public/respite-core-overlay/latest`
 
-Paid or themed art packs (Frost & Stone, Dust & Bone, and similar) use the same Import zip path. Use **Get from Patreon** on the pack row when a post link is available, then Import zip.
+Pinned:  
+`https://api.ionrift.cloud/packs/public/respite-core-overlay/0.2.3`
 
-### In-app nudge
-
-If no art pack is installed, the module shows a subtle nudge during camp setup pointing to the free download. The nudge can be snoozed (7 days) or permanently dismissed. It reappears if you remove the art pack.
+Themed art packs (Frost & Stone, Dust & Bone, Cooking Art) use the same steps with their own folder and URL. Full list: [Content & Sound Packs](Content-Packs).
 
 ## Replacing an existing pack
 
-Import a newer zip via **Patreon Library → Import zip**. The new overlay replaces the previous files for that pack. Only one Core art overlay is active at a time for the core slot.
+Download the newer zip, replace the files in the same overlay folder, then reload. Only one Core art overlay belongs in the `core/` slot.
 
 ## Uninstalling
 
-Use the remove control on the pack row in Patreon Library (or Content Packs where still shown). Confirm when prompted. Art reverts to placeholder banners and default station icons.
-
-## Pack update notifications
-
-Patreon Library shows when a newer version is available. For art packs, use **Get update zip** (or the Patreon post), download, then **Import zip** again.
+Delete that overlay folder under `ionrift-data/overlays/`, then reload. Art reverts to placeholder banners and default station icons.
 
 ## The Forge
 
-Art packs work on [The Forge](https://forge-vtt.com) hosting platform. The module uses the correct file source for Forge instances. If you encounter issues on Foundry v13, ensure both Respite and Library are updated to the latest version.
+Place the same `ionrift-data/overlays/...` tree through The Forge file browser / Assets Library, then reload or restart. Details: [Installing on The Forge](Installing-on-The-Forge).
 
 ## Questions?
 
