@@ -4,7 +4,7 @@ Ionrift content packs are zip files. Download them in a browser, unzip them into
 
 ## How it works
 
-1. Download the pack zip (public link or Patreon attachment).
+1. Download the pack zip from its Patreon post.
 2. Unzip it so `overlay-manifest.json` sits directly in the target folder below.
 3. Reload the world.
 
@@ -31,28 +31,15 @@ Examples:
 
 Self-hosted: unzip into the same `Data` folder Foundry uses for worlds and modules. On The Forge, place the same folder tree through the Assets Library / file browser, then restart or reload the world. See [Installing on The Forge](Installing-on-The-Forge).
 
-## Free public downloads
+## Getting packs
 
-Use **latest** when you want the current Free build. Use a **pinned** version URL when a post should stay on one release.
-
-| Pack | Latest | Pinned |
-|------|--------|--------|
-| Respite Core Art | https://api.ionrift.cloud/packs/public/respite-core-overlay/latest | https://api.ionrift.cloud/packs/public/respite-core-overlay/0.2.3 |
-| Wanderer's | https://api.ionrift.cloud/packs/public/respite-wanderers-overlay/latest | https://api.ionrift.cloud/packs/public/respite-wanderers-overlay/1.0.0 |
-| Frost & Stone (Respite) | https://api.ionrift.cloud/packs/public/respite-frost-stone-overlay/latest | https://api.ionrift.cloud/packs/public/respite-frost-stone-overlay/1.0.0 |
-| Cooking | https://api.ionrift.cloud/packs/public/respite-cooking-overlay/latest | https://api.ionrift.cloud/packs/public/respite-cooking-overlay/1.0.10 |
-| Cooking Art | https://api.ionrift.cloud/packs/public/respite-cooking-art-overlay/latest | https://api.ionrift.cloud/packs/public/respite-cooking-art-overlay/1.0.0 |
-| Dust & Bone (Respite) | https://api.ionrift.cloud/packs/public/respite-bone-dust-overlay/latest | https://api.ionrift.cloud/packs/public/respite-bone-dust-overlay/1.0.0 |
-| Resonance Core SFX | https://api.ionrift.cloud/packs/public/resonance-core-overlay/latest | https://api.ionrift.cloud/packs/public/resonance-core-overlay/0.1.0 |
-| Quartermaster Core | https://api.ionrift.cloud/packs/public/quartermaster-core-overlay/latest | https://api.ionrift.cloud/packs/public/quartermaster-core-overlay/0.3.1 |
-| QM Frost & Stone | https://api.ionrift.cloud/packs/public/quartermaster-frost-stone-overlay/latest | https://api.ionrift.cloud/packs/public/quartermaster-frost-stone-overlay/0.1.1 |
-| QM Bone & Dust | https://api.ionrift.cloud/packs/public/quartermaster-bone-dust-overlay/latest | https://api.ionrift.cloud/packs/public/quartermaster-bone-dust-overlay/0.1.4 |
+Free packs are available from their matching [Ionrift Patreon](https://patreon.com/ionrift) posts. Download the zip from the post, use the folder table above, then reload the world.
 
 ## Patreon-gated packs
 
 Paid overlays (for example Craft Professions, Cursewright archetype overlays) stay on their gated Patreon posts as zip attachments. Download from the post, then unzip into the folder named on that post.
 
-Premium **modules** (Cursewright, Monstrous Feast, Cartographer) are module zips. Install those with Foundry's **Add-on Modules** installer, not into `ionrift-data/overlays/`.
+Premium **modules** (Cursewright and Monstrous Feast) are module zips. Install those with Foundry's **Add-on Modules** installer, not into `ionrift-data/overlays/`.
 
 ## Updating a pack
 
@@ -78,7 +65,7 @@ Custom terrains created from event imports are **rest events only**. Travel, for
 
 The **Respite Authoring Kit** on Patreon includes the event schema reference, a step-by-step authoring guide, and two importable example JSON packs (skill check and ambient). It covers standard rest events; disaster events and full terrain overlay authoring are documented separately.
 
-Download: [Respite Authoring Kit](https://www.patreon.com/posts/respite-kit-your-154855569)
+Get the [Respite Authoring Kit on Patreon](https://www.patreon.com/posts/respite-kit-your-154855569).
 
 ## Pack Dependencies & Terrain Plugins
 

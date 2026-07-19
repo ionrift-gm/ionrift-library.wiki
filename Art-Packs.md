@@ -6,7 +6,7 @@ Replace Respite's placeholder terrain banners and station tokens with custom art
 
 Art packs are ZIP files containing terrain images and station token art organized by environment. When unzipped into the Respite overlay folder, these images replace the default placeholder banners shown during each phase of the rest flow and the default station tokens deployed during camp setup.
 
-A free **Core Art Pack** is available from the [Ionrift Patreon](https://patreon.com/ionrift) (public post, no subscription required) and from the public download URL below. Download the zip, unzip it into the Respite overlay folder, then reload the world.
+A free **Core Art Pack** is available from the [Ionrift Patreon](https://patreon.com/ionrift) (public post, no subscription required). Download the zip, unzip it into the Respite overlay folder, then reload the world.
 
 ## File structure
 
@@ -67,7 +67,7 @@ You do not need to include every terrain. The module falls back to the default p
 
 ## Installing the free Core Art Pack
 
-1. Download the zip from the [Ionrift Patreon](https://patreon.com/ionrift) Core Art post, or use the public URL below.
+1. Download the zip from the [Ionrift Patreon](https://patreon.com/ionrift) Core Art post.
 2. Unzip it so `overlay-manifest.json` sits in:
 
 ```text
@@ -76,13 +76,7 @@ ionrift-data/overlays/ionrift-respite/core/
 
 3. Reload the world.
 
-Public download:  
-`https://api.ionrift.cloud/packs/public/respite-core-overlay/latest`
-
-Pinned:  
-`https://api.ionrift.cloud/packs/public/respite-core-overlay/0.2.3`
-
-Themed art packs (Frost & Stone, Dust & Bone, Cooking Art) use the same steps with their own folder and URL. Full list: [Content & Sound Packs](Content-Packs).
+Themed art packs (Frost & Stone, Dust & Bone, Cooking Art) use the same steps with their own folder. Full list: [Content & Sound Packs](Content-Packs).
 
 ## Replacing an existing pack
 

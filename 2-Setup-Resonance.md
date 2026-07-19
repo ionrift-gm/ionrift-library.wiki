@@ -14,9 +14,7 @@ Install **Ionrift Resonance** from the Foundry VTT package manager.
 
 Combat sounds ship as a separate free **Core SFX Pack**, not inside the module download.
 
-1. Download the Core SFX Pack from the [Ionrift Patreon](https://patreon.com/ionrift) public post, or:
-
-`https://api.ionrift.cloud/packs/public/resonance-core-overlay/latest`
+1. Download the Core SFX Pack from the [Ionrift Patreon](https://patreon.com/ionrift) public post.
 
 2. Unzip it so `overlay-manifest.json` sits in:
 
@@ -26,8 +24,6 @@ ionrift-data/overlays/ionrift-resonance/core/
 
 3. Reload the world.
 4. Open Resonance **Audio Mode**, choose **Ionrift Local SFX**, and apply the **Ionrift SFX Pack** preset so bindings point at the local files.
-
-Pinned URL: `https://api.ionrift.cloud/packs/public/resonance-core-overlay/0.1.0`
 
 ## Module Settings
 
