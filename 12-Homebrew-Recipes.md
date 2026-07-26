@@ -23,11 +23,13 @@ The editor lists saved recipes on the left and shows the selected recipe on the 
 | DC | Difficulty class for the craft roll |
 | Skill | Skill or ability check (Survival, Nature, Medicine, etc.) |
 | Tool proficiency | Locked per profession (Cook's utensils or Brewer's supplies) |
-| Ingredients | Item names that must match party inventory or a compendium item |
+| Ingredients | Item names that must match party inventory or a compendium item. Open **Alternates** on a row to accept substitute names for that slot. |
 | Standard output | Item name, quantity, icon, description, meal effects |
 | Ambitious output | Optional upgraded result on a high roll or natural 20 |
 
 Each profession supports up to **20 custom recipes**.
+
+Drinks and water crafts belong under **Brewing** when Craft Professions Pack (or another pack that registers brewing) is enabled. Cooking stays for meals.
 
 ## Standard and ambitious outputs
 
@@ -54,7 +56,7 @@ During the Activities phase, characters with the correct tool proficiency craft 
 1. Pack and stub recipes load first.
 2. Custom recipes append, or **replace a recipe with the same id**.
 
-Ingredient checks match **item name only**. If a recipe calls for Wild Herbs, the party needs an item with that exact name in inventory or accessible from a compendium.
+Ingredient checks match **item name** (case-insensitive). If a recipe calls for Wild Herbs, the party needs an item with that name, or one of the ingredient's **alternates**, in inventory or accessible from a compendium.
 
 Custom outputs crafted during rest behave like any other consumable. Well Fed buffs apply through the normal meal phase.
 
@@ -80,7 +82,11 @@ Top-level keys are profession ids (`cooking`, `brewing`). Each holds an array of
       "toolRequired": "cook",
       "ingredients": [
         { "name": "Fresh Meat", "quantity": 1 },
-        { "name": "Wild Herbs", "quantity": 1 }
+        {
+          "name": "Wild Herbs",
+          "quantity": 1,
+          "alternates": ["Alpine Herbs", "Healing Herbs"]
+        }
       ],
       "output": {
         "name": "Hearty Stew",
@@ -92,6 +98,7 @@ Top-level keys are profession ids (`cooking`, `brewing`). Each holds an array of
         "ionrift-respite": {
           "foodTag": "cooked_meal",
           "satiates": ["food"],
+          "resourceType": "food",
           "wellFed": true,
           "buff": {
             "type": "temp_hp",
@@ -108,8 +115,62 @@ Top-level keys are profession ids (`cooking`, `brewing`). Each holds an array of
 
 Optional fields:
 
+- `alternates` on an ingredient: other item names that also fill that slot (also editable under **Alternates** in the UI)
 - `ambitiousOutput` and `ambitiousOutputFlags` for a second tier result
 - Custom `buff` objects beyond the editor presets (import only)
+- `resourceType` on output flags (`food` / `water`) so the meal phase classifies the item without relying on name matching
+
+### Advanced JSON only (no editor controls)
+
+These fields work on import and in content pack recipes. The Custom Recipes UI does not author them.
+
+**OR outputs.** Use `outputs` (or `ambitiousOutputs`) as an array of possible results. On a successful craft, Respite picks **one entry at random**. Prefer separate recipes when the result should depend on which ingredients were used.
+
+```json
+{
+  "id": "custom_camp_drink",
+  "name": "Camp Drink",
+  "profession": "brewing",
+  "dc": 10,
+  "skill": "wis",
+  "toolRequired": "brewer",
+  "ingredients": [
+    {
+      "name": "Unclean Water",
+      "quantity": 1,
+      "alternates": ["Snow", "Waterskin"]
+    }
+  ],
+  "outputs": [
+    {
+      "name": "Boiled Water",
+      "quantity": 1,
+      "type": "consumable",
+      "outputFlags": {
+        "ionrift-respite": {
+          "foodTag": "drink",
+          "satiates": ["water"],
+          "resourceType": "water"
+        }
+      }
+    },
+    {
+      "name": "Weak Tea",
+      "quantity": 1,
+      "type": "consumable",
+      "outputFlags": {
+        "ionrift-respite": {
+          "foodTag": "drink",
+          "satiates": ["water"],
+          "resourceType": "water"
+        }
+      }
+    }
+  ]
+}
+```
+
+Singular `output` / `ambitiousOutput` still work. If both `output` and `outputs` are present, the `outputs` list wins for standard success.
 
 Invalid entries are dropped on import. Each profession is capped at 20 recipes.
 
