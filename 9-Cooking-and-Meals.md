@@ -100,13 +100,17 @@ Consecutive missed meals are tracked across rests and escalate penalties.
 
 The GM can configure per-character dietary rules through the **Diet Profiles** menu in module settings:
 
-![Diet Profiles configuration — per-character dietary presets with Quillathe expanded showing Standard preset](images/setup-diet-configuration.png)
+![Diet Profiles configuration: per-character dietary presets with Quillathe expanded showing Standard preset](images/setup-diet-configuration.png)
 
 - **Warforged**: No food or water required
 - **Herbivore**: Only plant-based food accepted
 - **Custom**: Per-character overrides for specific dietary needs
 
 Characters with diet profiles that exempt them from food or water requirements skip the corresponding meal slots automatically.
+
+### Conditions that raise needs
+
+To make a character eat or drink more (disease, curse, trait), add an Active Effect that writes Respite actor flags. Override `flags.ionrift-respite.foodMultiplier` or `flags.ionrift-respite.waterMultiplier` to `2` for double food or water. Flat bumps use `foodModifier` / `waterModifier` instead. Daily caps still apply (defaults: 3 food, 4 water). The meal phase just shows more slots; there is no separate UI for these flags.
 
 ## Item enrichment
 
