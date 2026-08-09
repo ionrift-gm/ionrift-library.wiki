@@ -1,6 +1,6 @@
 # Homebrew Recipes
 
-Author custom cooking and brewing recipes in Respite. Built in and free. Custom recipes merge with any installed content packs and appear in the crafting UI during rest.
+Author custom cooking and brewing recipes in Respite. Included with Respite. Custom recipes merge with any installed content packs and appear in the crafting UI during rest.
 
 For the core cooking loop, feast distribution, and meal tracking, see [Cooking and Meals](9-Cooking-and-Meals).
 
@@ -64,7 +64,9 @@ Custom outputs crafted during rest behave like any other consumable. Well Fed bu
 
 Use **Export** to download `ionrift-custom-recipes.json`. Use **Import** to load a JSON file back into the world.
 
-Import **replaces the entire custom recipe store** for all professions. Export first if you want a backup.
+Import replaces the entire custom recipe store for all professions. Export beforehand if you want to keep the old set.
+
+Feel free to share recipe JSON in **#community-packs** on the [Ionrift Discord](https://discord.gg/vFGXf7Fncj).
 
 ### JSON shape
 
@@ -124,7 +126,7 @@ Optional fields:
 
 These fields work on import and in content pack recipes. The Custom Recipes UI does not author them.
 
-**OR outputs.** Use `outputs` (or `ambitiousOutputs`) as an array of possible results. On a successful craft, Respite picks **one entry at random**. Prefer separate recipes when the result should depend on which ingredients were used.
+**OR outputs.** Use `outputs` (or `ambitiousOutputs`) as an array of possible results. On a successful craft, Respite picks **one entry at random**. Use separate recipes when the result depends on which ingredients were used.
 
 ```json
 {
@@ -178,10 +180,10 @@ Invalid entries are dropped on import. Each profession is capped at 20 recipes.
 
 Homebrew authoring is separate from Patreon content packs:
 
-- **Homebrew editor**: free, built into Respite, stored in world settings
+- **Homebrew editor**: included with Respite, stored in world settings
 - **Core Cooking Pack and Profession packs**: optional overlays that add official recipes and items
 
-When a content pack is installed, its recipes and your custom recipes share the same crafting UI. Give custom recipes unique ids if you do not intend to override pack content.
+When a content pack is installed, its recipes and your custom recipes share the same crafting UI. Reuse a pack recipe id to override it. Use a new id to add alongside.
 
 ## Adding custom ingredients
 

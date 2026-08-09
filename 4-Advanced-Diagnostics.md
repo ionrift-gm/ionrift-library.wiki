@@ -1,6 +1,6 @@
 # Advanced Diagnostics
 
-Built-in tools to check module status and how the Creature Indexer classifies actors.
+Check module status and how the Creature Indexer classifies actors.
 
 ## Opening the Tools
 1. Navigate to **Game Settings** > **Module Settings**.
@@ -29,12 +29,12 @@ If something is acting up, run this first. **Failed (Red)** rows: screenshot the
 
 **Inspect Logic** opens the **Entity Manifest**.
 
-Shows how the Library classified each creature in the world. Useful when a sound is wrong or missing.
+Shows how the Library classified each creature in the world. Use when a sound is wrong or missing.
 
 <img src="https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/library-manifest-inspector.png" alt="Manifest Inspector" width="700" />
 
 #### Using the Inspector
-- **Search**: Quickly find a specific actor by name to see its classification.
+- **Search**: Find an actor by name to see its classification.
 - **Confidence Rating**: The percentage on the right shows how confident the Library is in its classification.
 - **Tags**: Shows the underlying tags assigned to the creature (e.g., `DRAGON`, `MONSTER DRAGON`).
 

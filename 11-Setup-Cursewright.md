@@ -1,14 +1,14 @@
 # Setup: Cursewright
 
-Installation and configuration for Ionrift Cursewright, the premium cursed item engine.
+Installation and configuration for Ionrift Cursewright.
 
-> **Cursewright is a premium module** available to [Ionrift Patreon](https://patreon.com/collection/2221410) subscribers. Download the module zip from the Patreon post, then install it with Foundry's Add-on Modules installer.
+> **Cursewright is a Patreon module** available to [Ionrift Patreon](https://patreon.com/collection/2221410) subscribers. Download the module zip from the Patreon post, then install it with Foundry's Add-on Modules installer.
 
 ## What Cursewright adds
 
-Ionrift Quartermaster includes a **Cursed Item Pool**: masked SRD cursed items that blend into generated loot. On its own, Quartermaster handles the basics: masking, identification, and pool management.
+Ionrift Quartermaster includes a **Cursed Item Pool**: masked SRD cursed items in generated loot. On its own, Quartermaster handles masking, identification, and pool management.
 
-Cursewright extends this with the full cursed item lifecycle:
+Cursewright adds escalation, activation, and narration:
 
 | Feature | Quartermaster alone | With Cursewright |
 |---------|-------------------|-----------------|
@@ -20,7 +20,7 @@ Cursewright extends this with the full cursed item lifecycle:
 | **GM activation gates** | - | ✅ Narration dialog with Apply / Silent / Not Yet |
 | **Sticky guards** | - | ✅ Players can't delete, unattune, or unequip cursed items |
 | **Deceptive poison potions** | - | ✅ Potions that blend into healing stacks |
-| **Curse reveal narration** | - | ✅ Atmospheric whispers, item image changes |
+| **Curse reveal narration** | - | ✅ Reveal narration, item image changes |
 | **Curse Registry Panel** | - | ✅ Campaign-wide curse tracking |
 | **Curse Author (Archetypes)**| - | ✅ Homebrew your own cursed items using 4 template archetypes |
 
@@ -72,7 +72,7 @@ When an item is ready to activate, the GM sees a dialog with three choices:
 <img src="images/cw-activation-dialog.png" alt="Activation dialog — Gauntlets of Ogre Power showing curse effects with Apply & Narrate, Silent Activate, and Cancel" width="500" />
 
 - **Apply & Narrate** - Activates the curse and sends a chat narration.
-- **Silent Activate** - Activates the curse quietly (no chat message). Good for curses that should creep in unnoticed.
+- **Silent Activate** - Activates the curse with no chat message.
 - **Cancel** - Dismisses the dialog. The curse will prompt again after further use.
 
 ### Sticky guards
@@ -86,7 +86,7 @@ Only a GM using Remove Curse (or the `curseBypass` flag) can release a stuck ite
 
 ### Deceptive potions
 
-Cursewright includes **poison potions** that masquerade as healing potions. On a pile, a poisoned "Potion of Greater Healing" is indistinguishable from the real thing: same name, same icon, same stack. When consumed, the poison triggers instead.
+Cursewright includes **poison potions** that use healing-potion names and icons. On a pile, a poisoned "Potion of Greater Healing" has the same name, icon, and stack as a real potion. When consumed, the poison triggers instead.
 
 The GM sees the infection count in the item flags. Players see nothing.
 
@@ -100,6 +100,8 @@ The GM sees the infection count in the item flags. Players see nothing.
 4. **Devouring Container**: Specialized logic for items like the Maw Satchel that consume other inventory items or gold over time.
 
 Selecting an Archetype injects tracking and escalation for that archetype.
+
+Feel free to share cursed-item homebrew in **#community-packs** on the [Ionrift Discord](https://discord.gg/vFGXf7Fncj).
 
 ## Curse Registry Panel
 

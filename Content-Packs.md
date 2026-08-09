@@ -67,6 +67,8 @@ The **Respite Authoring Kit** on Patreon includes the event schema reference, a 
 
 Get the [Respite Authoring Kit on Patreon](https://www.patreon.com/posts/respite-kit-your-154855569).
 
+Feel free to share event packs in **#community-packs** on the [Ionrift Discord](https://discord.gg/vFGXf7Fncj).
+
 ## Pack Dependencies & Terrain Plugins
 
 Many features expand from installed packs:

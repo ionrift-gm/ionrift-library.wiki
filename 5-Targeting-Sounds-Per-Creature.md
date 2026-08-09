@@ -1,8 +1,8 @@
 # Targeting Sounds Per Creature
 
-Resonance works through a resolution chain when a creature attacks. If nothing specific is configured for a creature or its weapon, it falls back to a generic swing sound (`CORE_WHOOSH`). That's expected behaviour - a bone devil's Tail attack plays a sword swing because no Tail-specific mapping exists yet. This page shows how to scope sounds to a specific creature or attack.
+Resonance works through a resolution chain when a creature attacks. If nothing specific is configured for a creature or its weapon, it falls back to a generic swing sound (`CORE_WHOOSH`). With no Tail mapping, a bone devil Tail uses that generic swing. This page shows how to scope sounds to a specific creature or attack.
 
-Two approaches. Prefer Option 1 when remapping one attack.
+Two approaches. Option 1 remaps a single attack.
 
 ---
 
@@ -24,7 +24,7 @@ This scopes the binding to a single attack on a single creature. Nothing else ch
 
 ![Item Sound Configuration window - all slots empty](https://raw.githubusercontent.com/ionrift-gm/ionrift-resonance/main/docs/img/item-sound-config-empty.png)
 
-From here, search the Pack or Syrinscape tabs and select something that fits the creature. Click the + to add it to the slot. This overrides the fallback for that attack only.
+From here, search the Pack or Syrinscape tabs and select a sound for that attack. Click the + to add it to the slot. This overrides the fallback for that attack only.
 
 Click **Save**. The change applies only to that item on that actor. `NO BINDING` means "use the fallback chain" - leaving a slot empty doesn't silence it, it falls through to the default.
 
@@ -42,7 +42,7 @@ Open **Resonance Calibration** from Module Settings. Find `CORE_WHOOSH` in the C
 
 This silences the generic swing for every creature and attack that falls through to the fallback - not just the bone devil. If most creatures have no specific mapping, this will silence a lot of initial sounds at once.
 
-Use this when no initial swing sounds are needed at all, or when the preference is for the two-beat sequence to start with the hit/miss sound rather than a swing.
+Use this when no initial swing sounds are needed at all, or when you want the two-beat sequence to start on hit/miss instead of a swing.
 
 **Note**: Muting the fallback does not affect attacks that have a specific sound already mapped (via item override or creature classification). Those will continue to play their assigned sounds.
 

@@ -1,6 +1,6 @@
 # Setup: Quartermaster
 
-Installation and first-run configuration for Ionrift Quartermaster, the GM's loot engine.
+Installation and first-run configuration for Ionrift Quartermaster: loot generation and distribution.
 
 ## Requirements
 
@@ -35,7 +35,7 @@ Two buttons appear at the top of the **Items** sidebar tab when Quartermaster is
 
 1. Click **Loot Cache** in the Items sidebar header.
 2. Choose a **terrain** (forest, desert, dungeon, etc.) and a **party tier** (1–4).
-3. Select an **owner profile** (bandits, merchant, dragon hoard, etc.) to flavour the contents.
+3. Select an **owner profile** (bandits, merchant, dragon hoard, etc.) to set the contents mix.
 4. Click **Generate**. The preview panel populates with items.
 
 ![Cache Generator - terrain, tier, and owner selection with a populated preview](images/qm-cache-generator.png)
@@ -68,13 +68,13 @@ Generated caches include tagged spell scrolls with:
 - Class eligibility hints
 - Party awareness: scrolls the party already has access to are deprioritised
 
-**Scroll Policy UI**: GMs can define the exact distribution curve of scroll levels using the Scroll Policy panel. This allows you to set a bell-curve or weighted distribution (e.g., heavily weighting 1st and 2nd level scrolls, with a rare chance for 3rd level) specific to your campaign's tier.
+**Scroll Policy UI**: Set a bell-curve or weighted scroll-level distribution for the campaign tier (for example, heavy on 1st and 2nd level, rare 3rd).
 
 ### Cursed items
 
-If the **Cursed Item Pool** is enabled in settings, some cache items are secretly cursed. They're indistinguishable from ordinary loot: same names, same icons, same rarity badges. The GM sees a subtle indicator; players see nothing unusual.
+If the **Cursed Item Pool** is enabled in settings, some cache items are secretly cursed. Players see the same names, icons, and rarity badges as ordinary loot. The GM sees a subtle indicator.
 
-For the full cursed item lifecycle (escalation, activation, and narration), install **[Ionrift Cursewright](11-Setup-Cursewright)**.
+For curse escalation, activation, and narration, install **[Ionrift Cursewright](11-Setup-Cursewright)**.
 
 ## Module settings
 
@@ -84,7 +84,7 @@ All settings are under **Game Settings > Module Settings > Ionrift Quartermaster
 
 ## Compendium Forge
 
-The **Compendium Forge** compiles loot from selected SRD and custom compendiums into optimized tables.
+The **Compendium Forge** compiles loot from selected SRD and custom compendiums into generation tables.
 
 <img src="images/qm-compendium-forge.png" alt="Compendium Forge" width="700" />
 
@@ -129,7 +129,7 @@ The **Curse Tracker** button (top-right) opens the Cursewright Tracked Curses pa
 |--------|-----------|----------------|
 | [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) v2.0.0+ | **Yes** | Core shared utilities |
 | [Item Piles](https://foundryvtt.com/packages/item-piles) + [Item Piles: D&D 5e](https://foundryvtt.com/packages/itempilesdnd5e) | Recommended | Drag-to-canvas loot containers, player looting UI. *Requires the 5e companion module to function in D&D 5e.* |
-| [Ionrift Cursewright](11-Setup-Cursewright) | Optional | Full cursed item lifecycle (escalation, activation, narration) |
+| [Ionrift Cursewright](11-Setup-Cursewright) | Optional | Curse escalation, activation, narration |
 | [Ionrift Resonance](https://github.com/ionrift-gm/ionrift-resonance) | Optional | Sound effects bound to item actions |
 
 ## Troubleshooting
@@ -143,13 +143,13 @@ The buttons appear in the **Items** sidebar tab header (top of the tab, near the
 
 ### "Generated items have no price or weight"
 
-Some SRD compendium items ship with incomplete data. Quartermaster enriches these automatically during generation, but if you see zeros, try regenerating the cache. If the issue persists, report it on [Discord](https://discord.gg/vFGXf7Fncj).
+Some SRD compendium items ship with incomplete data. Quartermaster fills missing price and weight during generation, but if you see zeros, try regenerating the cache. If the issue persists, report it on [Discord](https://discord.gg/vFGXf7Fncj).
 
 ### "Items don't appear on the canvas"
 
 Canvas placement requires **Item Piles**. Without it, items are created as sidebar items only. Install Item Piles from the Foundry package manager.
 
-## What's next
+## Related
 
-- Learn about the full cursed item lifecycle with **[Ionrift Cursewright](11-Setup-Cursewright)**
-- Browse the **[Ionrift Wiki home](Home)** for guides on other modules
+- [Ionrift Cursewright](11-Setup-Cursewright)
+- [Ionrift Wiki home](Home)

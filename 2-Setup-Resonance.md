@@ -34,7 +34,7 @@ Open **Game Settings > Module Settings** and scroll to **Ionrift Resonance**.
 | Setting | Purpose |
 |---------|---------|
 | **Audio Mode** | Choose your core sound configuration (Ionrift SFX, Syrinscape, or Custom) |
-| **Resonance Calibration** | Fine-tune sound bindings after initial setup |
+| **Resonance Calibration** | Adjust sound bindings after initial setup |
 | **Get Support** | Link to Ionrift Discord |
 | **Enable Debug Logging** | Console logging for sound event troubleshooting |
 
@@ -44,14 +44,14 @@ Click **Configure Audio Mode** from the Resonance settings panel to configure yo
 
 <img src="images/resonance-audio-mode.png" alt="Resonance Audio Mode Dialog" width="500" />
 
-1. **Select Mode**: Choose your desired base configuration:
+1. **Select Mode**: Choose a base configuration:
    - **Ionrift Local SFX**: Local SFX pack with 370+ sounds.
    - **Syrinscape Web API**: Routes commands to your Syrinscape account.
    - **Custom / Manual**: A clean slate for configuring everything yourself.
 
-2. **Save**: Click Save Mode. The settings apply instantly.
+2. **Save**: Click Save Mode. Settings apply on save.
 
-After initial setup, use **[Resonance Calibration](3-Resonance-Calibration)** to fine-tune individual sound bindings.
+After initial setup, use **[Resonance Calibration](3-Resonance-Calibration)** to adjust individual sound bindings.
 
 ## Sound Packs
 

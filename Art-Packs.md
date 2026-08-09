@@ -63,7 +63,7 @@ You do not need to include every terrain. The module falls back to the default p
 | Width | 800px minimum. Wider images get cropped to fit. |
 | Aspect ratio | Banner layout is about 3:1. |
 | File size | Keep individual files under 500KB for fast loading. |
-| Station tokens | Square, 200×200px minimum. `.webp` preferred. |
+| Station tokens | Square, 200×200px minimum. `.webp` works well. |
 
 ## Installing the free Core Art Pack
 
@@ -90,6 +90,6 @@ Delete that overlay folder under `ionrift-data/overlays/`, then reload. Art reve
 
 Place the same `ionrift-data/overlays/...` tree through The Forge file browser / Assets Library, then reload or restart. Details: [Installing on The Forge](Installing-on-The-Forge).
 
-## Stuck?
+Feel free to share art packs in **#community-packs** on the [Ionrift Discord](https://discord.gg/vFGXf7Fncj).
 
-[Ionrift Discord](https://discord.gg/vFGXf7Fncj)
+Questions: [Discord](https://discord.gg/vFGXf7Fncj).

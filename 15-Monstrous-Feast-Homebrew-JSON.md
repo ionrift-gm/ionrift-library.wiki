@@ -1,6 +1,6 @@
 # Monstrous Feast: Homebrew JSON
 
-Add custom creatures and recipes to Monstrous Feast by editing JSON. Anything bundled content can do, homebrew can do.
+Add custom creatures and recipes to Monstrous Feast by editing JSON. Homebrew uses the same creature and recipe fields as bundled content.
 
 For the play loop, see **[Butchering and Cooking](14-Monstrous-Feast-Butchering-and-Cooking)**. For settings, see **[Setup](13-Setup-Monstrous-Feast)**.
 
@@ -203,14 +203,14 @@ Notes:
 - **Reload after every edit.** Use **Reload Registry** or `reloadRegistries()`.
 - **Invalid JSON fails quietly.** If a file will not parse, the registry keeps the last good load. Check the console (F12) for a parse warning.
 - **Ingredient names are literal.** A recipe asking for `Bear Haunch` needs an item with that exact name. Spelling and case matter.
-- **Icons:** Foundry core `icons/...` paths always resolve. Custom art belongs in a shareable pack (see below).
-- **Module updates replace bundled files but leave `data/homebrew/` in place.** Keep a copy of your homebrew elsewhere as a backup.
+- **Icons:** Foundry core `icons/...` paths always resolve. Custom art usually lives in a shareable pack (see below).
+- **Module updates replace bundled files but leave `data/homebrew/` in place.** File drop-in survives updates; keep a copy outside the module folder if you want one.
 
 ## Sharing homebrew
 
 **Export JSON** from the GM console downloads `ionrift-monstrous-feast-homebrew.json`. Drop that into another world with **Import JSON**.
 
-Import overwrites the world's stored homebrew, so grab an export first if you want a backup. Bad entries are skipped; the GM console lists them under **Last validation notes**.
+Import overwrites the world's stored homebrew. Export first if you need the previous version. Bad entries are skipped; the GM console lists them under **Last validation notes**.
 
 File drop-in is the same idea with plain `creatures.json` or `recipes.json`.
 

@@ -24,7 +24,7 @@ Click any station token on the canvas to open its interaction panel. Each statio
 
 | Station | Function |
 |---------|----------|
-| Campfire | Play the lighting ceremony minigame, manage fire level, pledge firewood |
+| Campfire | Light the fire, set fire level, pledge firewood |
 | Workbench | Activity selection, identify items, cast Detect Magic, meal management |
 | Weapon Rack | Gear stashing (visual) |
 | Medical Bedding | Tend Wounds activity target |
@@ -46,7 +46,7 @@ Gear effects are driven by inventory ownership:
 
 ### The Campfire Ceremony
 
-Lighting the fire is an interactive minigame during the camp phase. The fire requires one of:
+Lighting the fire is a short interactive check during the camp phase. The fire requires one of:
 - A character with a **Tinderbox** or **Flint and Steel** in inventory
 - A character with a fire cantrip: **Produce Flame**, **Fire Bolt**, **Prestidigitation** (DnD5e) or **Produce Flame**, **Ignition**, **Prestidigitation** (PF2e)
 

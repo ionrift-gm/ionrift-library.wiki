@@ -124,9 +124,9 @@ Each character picks one camp activity for the night. The Activities phase uses 
 
 <img src="images/workbench-hub.png" alt="Workbench hub showing Activities and Identify tabs with Focus and Potion slots" width="700" />
 
-Players pick from their own client. Most activities are self-serve; the GM doesn't need to manage each one.
+Players pick on their own client. Most activities need no GM step per character.
 
-There's a tension between guarding the camp and getting rest. Someone on watch is safe if a fight breaks out but recovers less. Someone resting fully recovers better but wakes up groggy.
+There's a tension between guarding the camp and getting rest. Watch is safer in a fight but recovers less. Rest Fully raises recovery and applies readiness penalties.
 
 ### Camp duties
 
@@ -234,7 +234,7 @@ The GM can configure per-character roll modifiers (Normal, Advantage, Disadvanta
 
 ### Event Browser
 
-GMs can open a read-only event viewer from the Pack Registry to browse every loaded event with terrain filter, sentiment badge, and full outcome narratives. The base event pack can be disabled to run purely custom content.
+GMs can open a read-only event viewer from the Pack Registry to browse loaded events with terrain filter, sentiment badge, and outcome text. The base event pack can be disabled to run purely custom content.
 
 ---
 
@@ -260,7 +260,7 @@ Missing meals triggers CON saves. Exhaustion stacks following the standard 5e va
 
 ## Phase 5: Resolution
 
-HP, hit dice, spell slots, and exhaustion are processed automatically based on the comfort level. Each player is presented with the full results of their rest privately. The GM sees the full party breakdown.
+HP, hit dice, spell slots, and exhaustion resolve from the comfort level. Each player gets their rest results privately. The GM sees the party breakdown.
 
 ![Resolution panel — full v2 resolution with activity summary, per-character HP/HD recovery chips, and CON save results](images/flow-resolution-panel.png)
 
@@ -273,10 +273,10 @@ Event effects (damage, conditions, resource loss) are factored into the final nu
 ## Short Rest
 
 The Short Rest is a separate single-screen wizard. It features:
-- **Live HD Spending**: Click Hit Dice to roll and recover HP instantly, per-die.
+- **Live HD Spending**: Click Hit Dice to roll and recover HP per die.
 - **Arcane Recovery**: For classes that recover spell slots on a short rest (Wizards, Warlocks), includes Arcane Recovery.
 - **Song of Rest**: The Bard's bonus healing die is applied according to your timing setting (either injected into the final resolution, or applied immediately on the first Hit Die spent).
-- **Shelter Detection**: The short rest wizard automatically detects if the party is resting in a Tiny Hut or a purchased Tavern room.
+- **Shelter Detection**: The short rest wizard detects Tiny Hut or a purchased Tavern room.
 
 <img src="images/short-rest-wizard.png" alt="Short Rest wizard with per-character HD spending, Arcane Recovery, and class features" width="700" />
 

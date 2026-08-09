@@ -24,7 +24,7 @@ Two ways to open the rest flow:
 
 ![Scene control button — the campground icon in the token controls toolbar](images/scene-control-button.png)
 
-By default, the module intercepts player long rests. When a player clicks "Long Rest" on their character sheet, Respite opens instead of the standard dialog. Toggle this off in settings if you prefer manual triggers only.
+By default, the module intercepts player long rests. When a player clicks "Long Rest" on their character sheet, Respite opens instead of the standard dialog. Toggle this off in settings for chat or scene-control triggers only.
 
 ## Module settings
 
@@ -34,7 +34,7 @@ All settings are under **Game Settings > Module Settings > Ionrift Respite**.
 
 ### Quick Setup Profiles
 Three profiles for detail level:
-- **Simple**: Streamlined rest. Skips the event phase entirely and ignores comfort tracking.
+- **Simple**: Skips the event phase and ignores comfort tracking.
 - **Standard**: Full activities, events, and meals. No comfort tiers.
 - **Survival**: Comfort tiers, terrain penalties, and exhaustion saves.
 

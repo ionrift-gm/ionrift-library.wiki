@@ -24,11 +24,11 @@ Content packs are browser downloads unzipped into `ionrift-data/overlays/`. See 
 
 ## Creature Index Setup
 
-The Library indexes all creatures in your world to support features like Adaptive Sounds. It scans your installed content to build a local classification map.
+The Library indexes creatures in the world into a local classification map. Resonance and other modules use that map for creature-aware behaviour.
 
 1. Click **Initialize Database**
 2. **Ingest Core Data**: Click "Ingest SRD" to import standard creature definitions
-3. **Scan Expansion Modules**: Automatically detects installed compendiums with compatible entity definitions
+3. **Scan Expansion Modules**: Detects installed compendiums with compatible entity definitions
 4. **Integrity Verification (Spot Check)**: Verifies classifier logic and database integrity
 
 
@@ -38,7 +38,7 @@ Once all three steps show "Done" and you see "System Operational", click **Finis
 
 ### "I ran the Creature Index but I don't see the SFX Pack option"
 
-That's expected. The Library handles creature indexing only. Sound configuration is in the **Resonance** module under a separate settings section. See the [Resonance setup guide](2-Setup-Resonance).
+Sound packs live in Resonance, not Library. Indexing only classifies creatures. Sound configuration is in the **Resonance** module under a separate settings section. See the [Resonance setup guide](2-Setup-Resonance).
 
 ### "Ingest SRD button does nothing"
 

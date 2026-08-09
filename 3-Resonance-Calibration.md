@@ -1,6 +1,6 @@
 # Resonance Calibration UI
 
-After Audio Mode setup (see [Setup: Resonance](2-Setup-Resonance)), open **Resonance Calibration** to fine-tune what plays and when.
+After Audio Mode setup (see [Setup: Resonance](2-Setup-Resonance)), open **Resonance Calibration** to set what plays and when.
 
 ## Opening Calibration
 1. Navigate to **Game Settings** > **Module Settings** 
@@ -12,7 +12,7 @@ Tiers are listed on the left.
 ---
 
 ### Tier 1: Essentials
-This tier handles the core sounds of your game, including generic misses (when an attack fails to hit AC) and vocals (pain and death sounds for your Player Characters).
+Core misses and PC pain/death vocals.
 
 <img src="https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/resonance-calibration-essentials.png" alt="Calibration Essentials" width="700" />
 
@@ -23,13 +23,13 @@ You can expand the **Strike Missed** categories to define default whooshes for m
 
 To change a sound:
 1. Click the Pencil icon next to a category (e.g., "Strike Missed (Ranged)").
-2. Search the Ionrift SFX library or Syrinscape for your desired sound. 
+2. Search Ionrift SFX or Syrinscape for a sound. 
 3. Select it to bind it. Multiple sounds on one event: Resonance picks one at random.
 
 ---
 
 ### Tier 3: Monsters
-This tier allows you to quickly assign pain and attack sounds to entire families of creatures at once, using the [Ionrift Library's Creature Indexing](1-Setup-Core-Library). 
+Assign pain and attack sounds by creature family via [Library creature indexing](1-Setup-Core-Library). 
 
 <img src="https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/resonance-calibration-monsters.png" alt="Calibration Monsters" width="700" />
 
@@ -52,7 +52,7 @@ Mute a sound or event from Calibration (for example, a single weapon's critical 
 
 ## System Compatibility
 Supported systems:
-- D&D 5e (Full automation via Midi-QOL)
+- D&D 5e (Midi-QOL automation)
 - Pathfinder 2e
 - Starfinder RPG
 - D&D 3.5e

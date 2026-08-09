@@ -2,7 +2,7 @@
 
 Installation and first-run configuration for Ionrift Monstrous Feast.
 
-Monstrous Feast turns slain creatures into ingredients, tracks what the party has learned in a shared cookbook, and lets the camp cook prepare party meals with real mechanical buffs. It runs standalone or alongside [Ionrift Respite](6-Setup-Respite).
+Monstrous Feast turns slain creatures into ingredients, tracks what the party has learned in a shared cookbook, and lets the camp cook prepare party meals that apply ActiveEffect buffs. It runs standalone or alongside [Ionrift Respite](6-Setup-Respite).
 
 For the full hunt, butcher, and cook loop, see **[Monstrous Feast: Butchering and Cooking](14-Monstrous-Feast-Butchering-and-Cooking)**.
 
@@ -76,7 +76,7 @@ When Respite is installed and integration is active:
 - A completed Monstrous Feast cook counts as the character's cooking activity for that rest.
 - Monster ingredients gain spoilage metadata Respite can track.
 
-Set **Respite Integration** to **Always off** to keep Monstrous Feast fully standalone even with Respite enabled. Respite's own [Cooking and Meals](9-Cooking-and-Meals) guide covers rations, feasts, and Well Fed buffs for Respite-native recipes.
+Set **Respite Integration** to **Always off** to keep Monstrous Feast standalone even with Respite enabled. Respite's own [Cooking and Meals](9-Cooking-and-Meals) guide covers rations, feasts, and Well Fed buffs for Respite-native recipes.
 
 ## Starter compendium
 

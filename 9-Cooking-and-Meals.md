@@ -8,7 +8,7 @@ For butchering slain creatures and cooking monster recipes with the shared party
 
 ## Overview
 
-v2.0 adds a full cooking system. Characters with **Cook's Utensils** proficiency can prepare meals during the Activity phase. Meals can feed individual characters or the entire party, and certain recipes grant **Well Fed** buffs with mechanical benefits.
+v2.0 adds cooking during the Activity phase. Characters with **Cook's Utensils** proficiency can prepare meals. Meals can feed individual characters or the entire party, and certain recipes grant **Well Fed** buffs.
 
 ## Requirements
 
@@ -110,8 +110,8 @@ Characters with diet profiles that exempt them from food or water requirements s
 
 ### Conditions that raise needs
 
-To make a character eat or drink more (disease, curse, trait), add an Active Effect that writes Respite actor flags. Override `flags.ionrift-respite.foodMultiplier` or `flags.ionrift-respite.waterMultiplier` to `2` for double food or water. Flat bumps use `foodModifier` / `waterModifier` instead. Daily caps still apply (defaults: 3 food, 4 water). The meal phase just shows more slots; there is no separate UI for these flags.
+To make a character eat or drink more (disease, curse, trait), add an Active Effect that writes Respite actor flags. Override `flags.ionrift-respite.foodMultiplier` or `flags.ionrift-respite.waterMultiplier` to `2` for double food or water. Flat bumps use `foodModifier` / `waterModifier` instead. Daily caps still apply (defaults: 3 food, 4 water). The meal phase shows the extra slots. There is no separate UI for these flags.
 
 ## Item enrichment
 
-When Respite is active, relevant inventory items show enriched tooltips explaining their rest effects. Rations, waterskins, bedrolls, tents, mess kits, cook's utensils, tinderboxes, herbalism kits, healer's kits, and crafting tools all show their Respite-specific functions.
+When Respite is active, relevant inventory items show tooltips for their rest effects. Rations, waterskins, bedrolls, tents, mess kits, cook's utensils, tinderboxes, herbalism kits, healer's kits, and crafting tools all show their Respite-specific functions.
