@@ -15,7 +15,7 @@ After any edit, reload the registry from the GM console or run `game.ionrift.mon
 
 Homebrew entries load at the highest precedence: `bundled < overlay < homebrew`. An entry whose id matches a bundled or pack entry replaces it. Use a fresh id to add alongside the defaults; reuse an id to override.
 
-Copy from the bundled files when authoring:
+Easiest start: copy from the bundled files:
 
 - `scripts/data/creature-registry.json`
 - `scripts/data/recipes-core.json`
@@ -93,7 +93,7 @@ Yields key off the Ionrift Library classifier id, not the actor name. To find th
 game.ionrift.monstrousFeast.inspectButcher(token)
 ```
 
-The result includes the classifier id (for example `beast_ursine`). Lookup falls back from the exact id to its parent type, so `beast_ursine` resolves to `beast` when no ursine entry exists. Author against the most specific id you want to support.
+The result includes the classifier id (for example `beast_ursine`). Lookup falls back from the exact id to its parent type, so `beast_ursine` resolves to `beast` when no ursine entry exists. Use the most specific id you care about.
 
 ## Recipes
 
@@ -193,10 +193,10 @@ A recipe is one entry in the `recipes` array.
 Notes:
 
 - Temp HP never becomes an Active Effect; it is rolled at serve time.
-- A few buffs only fire on the ambitious tier (passive Perception, WIS save advantage, CON save bonus). Pair them with an `ambitiousOutput` so the upgrade reads clearly.
+- A few buffs only fire on the ambitious tier (passive Perception, WIS save advantage, CON save bonus). Pair those with an `ambitiousOutput` so the upgrade shows up on the card.
 - Only one shared meal buff occupies a character's cooking slot at a time. A new meal replaces the active one.
 
-Keep `description` for flavour: the codex builds buff summaries from `partyEffect` keys, not from that prose.
+`description` is flavour text. Buff lines on the card come from `partyEffect` keys, not that prose.
 
 ## Validation and gotchas
 
@@ -210,11 +210,11 @@ Keep `description` for flavour: the codex builds buff summaries from `partyEffec
 
 **Export JSON** from the GM console downloads `ionrift-monstrous-feast-homebrew.json`. Drop that into another world with **Import JSON**.
 
-Import overwrites the world's stored homebrew, so export a copy first if you need one. Bad entries are skipped; the GM console lists them under **Last validation notes**.
+Import overwrites the world's stored homebrew, so grab an export first if you want a backup. Bad entries are skipped; the GM console lists them under **Last validation notes**.
 
-File drop-in works the same way with plain `creatures.json` or `recipes.json`.
+File drop-in is the same idea with plain `creatures.json` or `recipes.json`.
 
-Want to pass it around? Post the export or drop-in files in **#community-packs** on the [Ionrift Discord](https://discord.gg/vFGXf7Fncj). A line on what is in the pack and which Monstrous Feast version you ran helps people pick it up.
+Feel free to share homebrew in **#community-packs** on the [Ionrift Discord](https://discord.gg/vFGXf7Fncj).
 
 ## Related guides
 
