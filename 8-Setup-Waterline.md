@@ -8,7 +8,7 @@ Ionrift Waterline adds animated water overlays and procedural border walls to Fo
 2. Install **Ionrift Waterline** via the Foundry module browser or manifest URL.
 3. Enable the module in your World Settings.
 
-*Note: Waterline is built for Foundry V12+ and is fully V14 ready.*
+*Note: Foundry V12+. Works on V14.*
 
 ## Water FX
 

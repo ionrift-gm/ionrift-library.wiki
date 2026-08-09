@@ -57,6 +57,6 @@ Open **Game Settings > Manage Modules**. Each module shows its version number. W
 - Ionrift Library version
 
 > [!TIP]
-> Use the **Bug Reporter** tool in the Ionrift Library settings to instantly capture your console errors, module state, and active versions.
+> **Bug Reporter** in Ionrift Library settings grabs console errors, module state, and active versions.
 
 <img src="images/library-bug-report.png" alt="Bug Reporter dialog" width="420" />

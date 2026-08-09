@@ -50,13 +50,13 @@ Every cursed item moves through three stages. Players only see what the current 
 
 **Stage 1: Unidentified.** The item appears completely mundane. A cursed longsword shows as "Longsword" with no magical indicators, no attunement badge, no special description. The player has no reason to suspect anything.
 
-**Stage 2: Lure.** After GM identification (wand click), the item reveals its *lure identity*, what it wants the player to believe it is. "Longsword" becomes "Fine Longsword +1" with a +1 magical bonus, attunement required, and an appealing description. The curse is still hidden.
+**Stage 2: Lure.** After GM identification (wand click), the item reveals its *lure identity*, what it wants the player to believe it is. "Longsword" becomes "Fine Longsword +1" with a +1 magical bonus, attunement required, and a lure description. The curse is still hidden.
 
 **Stage 3: Revealed.** After the curse activates, the item's true nature is exposed. The name changes, the item image shifts to a darker variant, and the curse description appears. The item becomes sticky: the player cannot delete, unattune, or unequip it without Remove Curse.
 
 ### Escalation
 
-Cursewright tracks how the player uses the cursed item. Each use (attack roll, spell cast, potion consumed) advances the escalation counter. As it climbs, the player receives atmospheric whispers in chat:
+Cursewright tracks how the player uses the cursed item. Each use (attack roll, spell cast, potion consumed) advances the escalation counter. As it climbs, the player gets short chat hints:
 
 > *"For a moment, the sword felt heavier than it should."*
 > *"A faint ringing in your ears. It fades, but slowly."*
@@ -71,7 +71,7 @@ When an item is ready to activate, the GM sees a dialog with three choices:
 
 <img src="images/cw-activation-dialog.png" alt="Activation dialog — Gauntlets of Ogre Power showing curse effects with Apply & Narrate, Silent Activate, and Cancel" width="500" />
 
-- **Apply & Narrate** - Activates the curse and sends a dramatic narration to the chat.
+- **Apply & Narrate** - Activates the curse and sends a chat narration.
 - **Silent Activate** - Activates the curse quietly (no chat message). Good for curses that should creep in unnoticed.
 - **Cancel** - Dismisses the dialog. The curse will prompt again after further use.
 
@@ -92,14 +92,14 @@ The GM sees the infection count in the item flags. Players see nothing.
 
 ## Curse Author & Archetypes
 
-Cursewright includes an authoring tool to let you homebrew your own cursed items quickly. From the Curse Registry Panel, you can use the **Curse Author** to attach one of four Archetypes to any standard Foundry item:
+**Curse Author** attaches an archetype to any Foundry item. From the Curse Registry Panel, pick one of four:
 
 1. **Slow-Burn Equipment**: Standard escalation. Tracks uses or rests until a threshold is reached, then prompts for activation.
 2. **Deceptive Consumable**: The poison potion logic. Stacks cleanly with mundane items until consumed.
 3. **Combat Trigger**: Activates when a specific combat condition is met (e.g., rolling a natural 1, taking a critical hit).
 4. **Devouring Container**: Specialized logic for items like the Maw Satchel that consume other inventory items or gold over time.
 
-Selecting an Archetype injects the correct tracking macros and escalation logic without you needing to write any code.
+Selecting an Archetype injects tracking and escalation for that archetype.
 
 ## Curse Registry Panel
 

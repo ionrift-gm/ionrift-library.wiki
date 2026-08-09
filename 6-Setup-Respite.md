@@ -33,14 +33,14 @@ All settings are under **Game Settings > Module Settings > Ionrift Respite**.
 <img src="images/respite-settings-profiles.png" alt="Respite Rest Setup Profiles" width="700" />
 
 ### Quick Setup Profiles
-Respite includes three core profiles that instantly configure the module's detail level:
+Three profiles for detail level:
 - **Simple**: Streamlined rest. Skips the event phase entirely and ignores comfort tracking.
-- **Standard**: The intended Respite experience. Full activities, events, and meals, but without granular comfort tracking.
-- **Survival**: For gritty campaigns. Activates comfort tiers, terrain penalties, and exhaustion saves.
+- **Standard**: Full activities, events, and meals. No comfort tiers.
+- **Survival**: Comfort tiers, terrain penalties, and exhaustion saves.
 
 ### Rest Interface Mode
 - **Camp stations (place on scene)**: Places a camp directly onto your scene with interactive station tokens. See [Camp and Stations](8-Camp-and-Stations) for details.
-- **One window**: A panel-only mode that doesn't rely on a map. All activities, the campfire ceremony, and cooking resolve fully inline. Ideal for theater of the mind campaigns.
+- **One window**: Panel-only; no map tokens. Campfire, workbench, and cooking stay in one panel.
 
 ### Gameplay
 

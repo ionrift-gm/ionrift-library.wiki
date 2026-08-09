@@ -1,13 +1,13 @@
 # Resonance Calibration UI
 
-Once you've completed the initial Audio Mode setup (see [Setup: Resonance](2-Setup-Resonance)), you can dive into the **Resonance Calibration** tool to fine-tune exactly what sounds play and when. 
+After Audio Mode setup (see [Setup: Resonance](2-Setup-Resonance)), open **Resonance Calibration** to fine-tune what plays and when.
 
 ## Opening Calibration
 1. Navigate to **Game Settings** > **Module Settings** 
 2. Scroll to the **Ionrift Resonance** section.
 3. Click the **Open Calibration** button.
 
-The Resonance Calibration interface is divided into functional Tiers on the left-hand side.
+Tiers are listed on the left.
 
 ---
 
@@ -24,7 +24,7 @@ You can expand the **Strike Missed** categories to define default whooshes for m
 To change a sound:
 1. Click the Pencil icon next to a category (e.g., "Strike Missed (Ranged)").
 2. Search the Ionrift SFX library or Syrinscape for your desired sound. 
-3. Select it to bind it. You can bind multiple sounds to a single event, and Resonance will play one at random!
+3. Select it to bind it. Multiple sounds on one event: Resonance picks one at random.
 
 ---
 
@@ -38,20 +38,20 @@ If your players are exploring a dungeon full of Undead, you can expand the **Und
 - **Default Attack**: A default attack sound (like a generic bite or claw) that plays if the specific weapon or attack they use doesn't have a sound mapped in Tier 2.
 
 ### Local vs Syrinscape Sounds
-When selecting sounds, the UI will clearly differentiate between `Local Audio` paths included in the SFX Pack and `Syrinscape` cloud elements. If you selected the *Ionrift Local SFX* audio mode, you'll see green Local Audio pills populating these menus.
+Local paths and Syrinscape elements are labelled separately. Local SFX mode shows green Local Audio pills.
 
 ---
 
 ### Volume Sliders & Sound Tuning
-Each category in the Calibration UI features a dedicated volume slider. You can lower the volume of all heavy armor hits while keeping spell sounds punchy, or reduce the UI notification volume without affecting combat elements.
+Each category has its own volume slider. Drop armor hits without touching spells, or quiet UI without touching combat.
 
 <img src="images/resonance-calibration-volume.png" alt="Calibration Volume Sliders — per-category volume with Attacks (Melee), Attacks (Ranged), Magic (Spells), and Spell Schools" width="700" />
 
 ### Per-Item and Event Mutes
-Sometimes a specific sound doesn't fit the moment. You can mute individual sounds or specific events (e.g., muting just the critical hit sound for a specific weapon) directly from the Calibration UI. Click the speaker icon next to any bound sound to toggle it off.
+Mute a sound or event from Calibration (for example, a single weapon's critical hit). Click the speaker icon next to any bound sound to toggle it off.
 
 ## System Compatibility
-Resonance integrates deeply with Foundry's data structure, allowing it to support multiple game systems automatically. Currently supported systems include:
+Supported systems:
 - D&D 5e (Full automation via Midi-QOL)
 - Pathfinder 2e
 - Starfinder RPG

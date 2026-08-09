@@ -44,4 +44,4 @@ Public Free URLs and folder names: [Content & Sound Packs](Content-Packs). Art d
 
 ---
 
-Need more help? Join our [Discord](https://discord.gg/vFGXf7Fncj).
+Questions: [Discord](https://discord.gg/vFGXf7Fncj).

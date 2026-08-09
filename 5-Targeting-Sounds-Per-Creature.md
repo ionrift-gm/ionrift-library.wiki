@@ -2,7 +2,7 @@
 
 Resonance works through a resolution chain when a creature attacks. If nothing specific is configured for a creature or its weapon, it falls back to a generic swing sound (`CORE_WHOOSH`). That's expected behaviour - a bone devil's Tail attack plays a sword swing because no Tail-specific mapping exists yet. This page shows how to scope sounds to a specific creature or attack.
 
-There are two approaches. The targeted way is almost always better.
+Two approaches. Prefer Option 1 when remapping one attack.
 
 ---
 
@@ -55,6 +55,6 @@ By default Resonance plays two sounds per attack:
 1. **Phase 1** (the attack moment) - swing, cast, or throw sound
 2. **Phase 2** (the result) - hit, miss, or spell impact - plus pain/death vocals if damage lands
 
-Phase 1 is the initial sound - the swing or cast at the moment of the attack action. That's by design - the swing fires at the attack moment, the impact fires when the roll resolves. Two separate beats rather than one. The timing between Phase 1 and Phase 2 is controlled by the **Vocal Delay (after impact)** offset in the Orchestration tab.
+Phase 1 fires on the attack action; Phase 2 fires when the roll resolves. Two beats, not one. Timing between them is the **Vocal Delay (after impact)** offset in the Orchestration tab.
 
 To skip Phase 1 entirely, either mute the relevant fallback sound (`CORE_WHOOSH` for melee) in the Calibration tab, or mute the Attack / Cast slot per-item (see Option 1). Item overrides and mutes replace sounds, Calibration controls whether the fallback plays at all.

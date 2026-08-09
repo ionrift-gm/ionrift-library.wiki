@@ -1,7 +1,5 @@
 # Ionrift Wiki
 
-Welcome to the Ionrift module documentation.
-
 ## Guides
 
 ### Core & Infrastructure

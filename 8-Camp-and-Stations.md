@@ -16,7 +16,7 @@ When the GM starts a long rest with **Camp Stations** selected, the module deplo
 Station tokens use art pack assets when an art pack is installed, and fall back to Foundry core icons otherwise.
 
 ### One Window (Theater of the Mind)
-In **One Window** mode, no tokens are placed on the canvas. Instead, all camp interactions — including the campfire ceremony, workbench activities, and cooking — happen directly inside a single centered UI panel. This is ideal for campaigns that rely on theater of the mind, region maps, or landing pages rather than tactical grids.
+In **One Window** mode, no tokens are placed on the canvas. Campfire, workbench, and cooking stay in one panel. Suits theater of the mind, region maps, or landing pages.
 
 ### Interacting with stations
 

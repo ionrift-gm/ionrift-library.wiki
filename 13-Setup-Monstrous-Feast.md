@@ -88,7 +88,7 @@ The **Monstrous Feast Starter** item compendium ships with:
 - **Recipe pages** for each bundled recipe (inscribe into the party book to unlock cooking)
 - **Pantry staples**: Salt, Pepper, Cinnamon, Egg, Flour, Cooking Oil
 
-Recipe pages are loot items. A character uses **Inscribe** on the page to add the recipe to the party cookbook and destroy the page. The book starts with no recipes inscribed by design.
+Recipe pages are loot items. A character uses **Inscribe** on the page to add the recipe to the party cookbook and destroy the page. The book starts empty; inscribe recipe pages to unlock cooking.
 
 ## Console helpers
 

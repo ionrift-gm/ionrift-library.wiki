@@ -106,7 +106,7 @@ The module can sync the campfire state to a token on the canvas. When the campfi
 
 Light configuration comes from a **template actor** in your world:
 
-1. Create a folder named **Ionrift** in your Actors tab (optional, but keeps things tidy).
+1. Create a folder named **Ionrift** in your Actors tab (optional).
 2. Create an Actor named **Campfire** inside that folder (or anywhere in the world).
 3. Open the actor, go to the **Prototype Token** tab, and configure the **Light** section however you want (radius, color, animation).
 4. Place a token from that actor onto your scene.
@@ -225,7 +225,7 @@ Some events present the GM with **decision trees**: choices that branch into dif
 
 <!-- 📸 SCREENSHOT: Disaster decision tree with per-character roll modifiers -->
 
-The GM can configure per-character roll modifiers (Normal, Advantage, Disadvantage, Force Pass, Force Fail) before dispatching the roll request. A GM Guidance flyout panel provides scene-setting notes and tactical guidance.
+The GM can configure per-character roll modifiers (Normal, Advantage, Disadvantage, Force Pass, Force Fail) before dispatching the roll request. A GM Guidance flyout has notes for the scene.
 
 ### Natural 1 and 20
 
@@ -274,7 +274,7 @@ Event effects (damage, conditions, resource loss) are factored into the final nu
 
 The Short Rest is a separate single-screen wizard. It features:
 - **Live HD Spending**: Click Hit Dice to roll and recover HP instantly, per-die.
-- **Arcane Recovery**: For classes that recover spell slots on a short rest (Wizards, Warlocks), a spell slot recovery interface is built right in.
+- **Arcane Recovery**: For classes that recover spell slots on a short rest (Wizards, Warlocks), includes Arcane Recovery.
 - **Song of Rest**: The Bard's bonus healing die is applied according to your timing setting (either injected into the final resolution, or applied immediately on the first Hit Die spent).
 - **Shelter Detection**: The short rest wizard automatically detects if the party is resting in a Tiny Hut or a purchased Tavern room.
 

@@ -28,7 +28,7 @@ Two buttons appear at the top of the **Items** sidebar tab when Quartermaster is
 
 ![Items sidebar buttons - Loot Cache and Quartermaster buttons in the Items tab header](images/qm-item-tab-buttons.png)
 
-- **Loot Cache** - Opens the Cache Generator. This is the primary loot creation tool.
+- **Loot Cache** - Opens the Cache Generator.
 - **Quartermaster** - Opens the Signature Ledger, a campaign-length item distribution planner.
 
 ### Generating your first cache
@@ -74,7 +74,7 @@ Generated caches include tagged spell scrolls with:
 
 If the **Cursed Item Pool** is enabled in settings, some cache items are secretly cursed. They're indistinguishable from ordinary loot: same names, same icons, same rarity badges. The GM sees a subtle indicator; players see nothing unusual.
 
-For the full cursed item lifecycle (escalation, activation, and narration), install the premium companion module **[Ionrift Cursewright](11-Setup-Cursewright)**.
+For the full cursed item lifecycle (escalation, activation, and narration), install **[Ionrift Cursewright](11-Setup-Cursewright)**.
 
 ## Module settings
 
@@ -112,8 +112,8 @@ The Signature Ledger is a campaign-length item distribution planner. Open it via
 Use it to:
 - Plan when each character receives their signature items
 - Track party-wide item fairness across the campaign
-- Monitor **Live Power Scores**: Quartermaster uses a heuristic grading system to dynamically score the relative power level of each awarded item, helping you maintain distribution balance.
-- Maintain a **Party Shelf**: A holding area for items waiting to be awarded. The shelf allows you to configure attunement bias and rarity spread, so generated caches naturally favor the types of items the party actually needs.
+- Monitor **Live Power Scores**: heuristic scores for relative power on each awarded item, so skew is easier to spot.
+- Maintain a **Party Shelf**: holding area for items waiting to be awarded. Attunement bias and rarity spread on the shelf bias generated caches toward that mix.
 
 ### Cursed Pool
 
@@ -151,5 +151,5 @@ Canvas placement requires **Item Piles**. Without it, items are created as sideb
 
 ## What's next
 
-- Learn about the full cursed item lifecycle with **[Ionrift Cursewright](11-Setup-Cursewright)** (premium companion)
+- Learn about the full cursed item lifecycle with **[Ionrift Cursewright](11-Setup-Cursewright)**
 - Browse the **[Ionrift Wiki home](Home)** for guides on other modules

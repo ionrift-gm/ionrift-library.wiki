@@ -45,7 +45,7 @@ Click **Configure Audio Mode** from the Resonance settings panel to configure yo
 <img src="images/resonance-audio-mode.png" alt="Resonance Audio Mode Dialog" width="500" />
 
 1. **Select Mode**: Choose your desired base configuration:
-   - **Ionrift Local SFX**: Activates 370+ built-in high-quality sounds. This is the recommended option for most users.
+   - **Ionrift Local SFX**: Local SFX pack with 370+ sounds.
    - **Syrinscape Web API**: Routes commands to your Syrinscape account.
    - **Custom / Manual**: A clean slate for configuring everything yourself.
 

@@ -1,12 +1,12 @@
 # Advanced Diagnostics
 
-The Ionrift Library includes built-in tools for Game Masters to inspect the health of their modules and verify how the Creature Indexer is classifying their actors.
+Built-in tools to check module status and how the Creature Indexer classifies actors.
 
 ## Opening the Tools
 1. Navigate to **Game Settings** > **Module Settings**.
 2. Locate the **Ionrift Library** section. 
 
-Here you will find two advanced options: **Run System Diagnostics** and **Inspect Logic**.
+Two options: **Run System Diagnostics** and **Inspect Logic**.
 
 <img src="https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/library-settings-advanced.png" alt="Advanced Settings" width="700" />
 
@@ -14,24 +14,22 @@ Here you will find two advanced options: **Run System Diagnostics** and **Inspec
 
 ### System Diagnostics
 
-Clicking **Run System Diagnostics** executes a suite of integration checks across all installed Ionrift modules.
-
-This is highly useful for troubleshooting. It verifies:
-- If modules can successfully write to the console.
-- If dependencies are communicating with each other.
-- If database entities (like roll tables or journal entries) can be read.
+**Run System Diagnostics** runs integration checks across installed Ionrift modules. It verifies:
+- Modules can write to the console.
+- Dependencies can talk to each other.
+- Database entities (roll tables, journal entries) can be read.
 
 <img src="https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/library-system-diagnostics.png" alt="System Diagnostics" width="700" />
 
-If you are experiencing unexpected behavior, running this diagnostic is the first step. If any tests show up as **Failed (Red)**, taking a screenshot of this window and posting it in the [Ionrift Discord](https://discord.gg/vFGXf7Fncj) will rapidly accelerate support.
+If something is acting up, run this first. **Failed (Red)** rows: screenshot the window and post it in the [Ionrift Discord](https://discord.gg/vFGXf7Fncj).
 
 ---
 
 ### Logic Inspector (Entity Manifest)
 
-Clicking **Inspect Logic** opens the **Entity Manifest**. 
+**Inspect Logic** opens the **Entity Manifest**.
 
-This powerful tool shows you exactly how the Library's AI has classified every creature in your world. It is the best way to verify why a specific sound is (or isn't) playing for a monster.
+Shows how the Library classified each creature in the world. Useful when a sound is wrong or missing.
 
 <img src="https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/library-manifest-inspector.png" alt="Manifest Inspector" width="700" />
 
