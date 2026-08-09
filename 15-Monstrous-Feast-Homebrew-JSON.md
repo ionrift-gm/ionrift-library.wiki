@@ -1,6 +1,6 @@
 # Monstrous Feast: Homebrew JSON
 
-Add custom creatures and recipes to Monstrous Feast by editing JSON. This is the free, technical path. Everything the bundled content does, homebrew can do.
+Add custom creatures and recipes to Monstrous Feast by editing JSON. Anything bundled content can do, homebrew can do.
 
 For the play loop, see **[Butchering and Cooking](14-Monstrous-Feast-Butchering-and-Cooking)**. For settings, see **[Setup](13-Setup-Monstrous-Feast)**.
 
@@ -8,14 +8,14 @@ For the play loop, see **[Butchering and Cooking](14-Monstrous-Feast-Butchering-
 
 Two ways to add custom content:
 
-1. **World homebrew (recommended).** Open the GM console (`/feast`), then **Setup and tools**. Use **Import JSON** and **Export JSON** to load or share content for this world. Imported entries survive module updates.
-2. **File drop-in (advanced).** Edit JSON under the module's `data/homebrew/` folder and click **Reload Registry**.
+1. **World homebrew (for this world).** Open the GM console (`/feast`), then **Setup and tools**. Use **Import JSON** and **Export JSON** to load or share content for this world. Imported entries survive module updates.
+2. **File drop-in (edit files on disk).** Edit JSON under the module's `data/homebrew/` folder and click **Reload Registry**.
 
 After any edit, reload the registry from the GM console or run `game.ionrift.monstrousFeast.reloadRegistries()`.
 
 Homebrew entries load at the highest precedence: `bundled < overlay < homebrew`. An entry whose id matches a bundled or pack entry replaces it. Use a fresh id to add alongside the defaults; reuse an id to override.
 
-The bundled files are the best reference while you author:
+Copy from the bundled files when authoring:
 
 - `scripts/data/creature-registry.json`
 - `scripts/data/recipes-core.json`
@@ -196,7 +196,7 @@ Notes:
 - A few buffs only fire on the ambitious tier (passive Perception, WIS save advantage, CON save bonus). Pair them with an `ambitiousOutput` so the upgrade reads clearly.
 - Only one shared meal buff occupies a character's cooking slot at a time. A new meal replaces the active one.
 
-Keep written descriptions honest: the codex pulls buff summaries from the handlers, so the mechanical lines you see come from these keys, not from the prose in `description`.
+Keep `description` for flavour: the codex builds buff summaries from `partyEffect` keys, not from that prose.
 
 ## Validation and gotchas
 
@@ -206,18 +206,18 @@ Keep written descriptions honest: the codex pulls buff summaries from the handle
 - **Icons:** Foundry core `icons/...` paths always resolve. Custom art belongs in a shareable pack (see below).
 - **Module updates replace bundled files but leave `data/homebrew/` in place.** Keep a copy of your homebrew elsewhere as a backup.
 
-## Sharing your content
+## Sharing homebrew
 
-Export world homebrew from the GM console (**Export JSON**) to download `ionrift-monstrous-feast-homebrew.json`. Another GM can import that file into their world with **Import JSON**.
+**Export JSON** from the GM console downloads `ionrift-monstrous-feast-homebrew.json`. Drop that into another world with **Import JSON**.
 
-Import replaces the world's stored homebrew. Export first if you want a backup. Invalid entries are skipped and listed in the GM console under **Last validation notes**.
+Import overwrites the world's stored homebrew, so export a copy first if you need one. Bad entries are skipped; the GM console lists them under **Last validation notes**.
 
-You can also share plain `creatures.json` or `recipes.json` files for the file drop-in folder.
+File drop-in works the same way with plain `creatures.json` or `recipes.json`.
 
-When you have homebrew worth sharing with other tables, post the export or drop-in files in **#community-packs** on the [Ionrift Discord](https://discord.gg/vFGXf7Fncj). Include a short note on what you added and which Monstrous Feast version you tested against.
+Want to pass it around? Post the export or drop-in files in **#community-packs** on the [Ionrift Discord](https://discord.gg/vFGXf7Fncj). A line on what is in the pack and which Monstrous Feast version you ran helps people pick it up.
 
 ## Related guides
 
 - [Setup: Monstrous Feast](13-Setup-Monstrous-Feast)
 - [Butchering and Cooking](14-Monstrous-Feast-Butchering-and-Cooking)
-- [Homebrew Recipes](12-Homebrew-Recipes) — the Respite cooking editor, for rest-phase meals
+- [Homebrew Recipes](12-Homebrew-Recipes): the Respite cooking editor, for rest-phase meals
