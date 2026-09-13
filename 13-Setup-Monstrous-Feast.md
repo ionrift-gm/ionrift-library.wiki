@@ -16,7 +16,7 @@ For the full hunt, butcher, and cook loop, see **[Monstrous Feast: Butchering an
 ## Installation
 
 1. In Foundry, go to **Add-on Modules > Install Module**.
-2. Paste the manifest URL: `https://github.com/ionriftgm/ionrift-monstrous-feast/releases/latest/download/module.json`
+2. Paste the manifest URL: `https://github.com/ionrift-gm/ionrift-monstrous-feast/releases/latest/download/module.json`
 3. Click **Install**. Enable **Monstrous Feast** and **Ionrift Library** in your world under **Game Settings > Manage Modules**.
 4. Reload the world so the starter compendium loads.
 
