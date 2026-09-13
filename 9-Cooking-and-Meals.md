@@ -27,6 +27,8 @@ During the Activities phase, the Workbench hub has a dedicated cooking interface
 
 Recipes are defined in the module's compendium. The starter set includes basic meals. Terrain-specific and content pack recipes expand the list.
 
+For a complete catalogue of all campfire recipes, craft DCs, ingredients, and mechanical benefits, see **[Cooking Recipes & Meal Buffs](Cooking-Recipes-and-Meal-Buffs)**.
+
 Each recipe specifies:
 - Required ingredient types and quantities
 - Output item (the cooked meal)
@@ -65,7 +67,10 @@ Certain cooked meals grant a **Well Fed** ActiveEffect when consumed. These are 
 Examples:
 - Advantage on Constitution saving throws
 - Bonus temporary hit points
-- Other recipe-specific effects
+- Elemental damage resistance (Fire, Cold, Poison)
+- Exhaustion removal saves
+
+For the full recipe-by-recipe breakdown of buffs and formulas, see **[Cooking Recipes & Meal Buffs](Cooking-Recipes-and-Meal-Buffs)**.
 
 Well Fed buffs persist until the next long rest. The duration is stamped after rest completion so the buff survives the current rest cycle and expires at the start of the next one.
 
@@ -115,3 +120,10 @@ To make a character eat or drink more (disease, curse, trait), add an Active Eff
 ## Item enrichment
 
 When Respite is active, relevant inventory items show tooltips for their rest effects. Rations, waterskins, bedrolls, tents, mess kits, cook's utensils, tinderboxes, herbalism kits, healer's kits, and crafting tools all show their Respite-specific functions.
+
+## Related guides
+
+- **[Cooking Recipes & Meal Buffs](Cooking-Recipes-and-Meal-Buffs)** - Complete reference of campfire recipes, ingredients, and Well Fed buffs
+- **[Homebrew Recipes](12-Homebrew-Recipes)** - GM custom recipe authoring and JSON schema
+- **[Camp and Stations](8-Camp-and-Stations)** - Campfire tiers, placement, and workbench stations
+- **[Monstrous Feast](14-Monstrous-Feast-Butchering-and-Cooking)** - Monster butchering and cookbook

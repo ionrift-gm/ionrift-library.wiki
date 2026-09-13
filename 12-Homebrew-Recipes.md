@@ -194,5 +194,6 @@ Recipe ingredients reference those items by name.
 ## Related guides
 
 - [Cooking and Meals](9-Cooking-and-Meals) - crafting during rest, feasts, rations, Well Fed
+- [Cooking Recipes & Meal Buffs](Cooking-Recipes-and-Meal-Buffs) - Complete reference of campfire recipes, ingredients, and Well Fed buffs
 - [Camp and Stations](8-Camp-and-Stations) - campfire and workbench placement
 - [Content Packs](Content-Packs) - official recipe and item overlays

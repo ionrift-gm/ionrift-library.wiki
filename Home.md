@@ -17,6 +17,7 @@
 - **[Respite Rest Flow](7-Respite-Rest-Flow)**: Walkthrough of each rest phase with screenshots
 - **[Camp and Stations](8-Camp-and-Stations)**: Scene placement, campfire interaction, and workbench stations
 - **[Cooking and Meals](9-Cooking-and-Meals)**: Recipes, feasts, Well Fed buffs, and the meal phase
+- **[Cooking Recipes & Meal Buffs](Cooking-Recipes-and-Meal-Buffs)**: Complete reference of campfire recipes, ingredients, and Well Fed buffs
 - **[Homebrew Recipes](12-Homebrew-Recipes)**: GM recipe editor, custom outputs, and JSON import
 - **[Art Packs](Art-Packs)**: Core Art and themed packs via download and unzip
 
