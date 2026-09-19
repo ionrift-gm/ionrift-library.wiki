@@ -28,6 +28,7 @@
 
 ### Quartermaster (Loot)
 - **[Setup: Quartermaster](10-Setup-Quartermaster)**: Installation, cache generation, and first-time configuration
+- **[Custom Terrains](18-Custom-Terrains)**: Import terrain JSON to add locations for loot generation and rest environments
 
 ### Cursewright (Cursed Items) ✦
 - **[Setup: Cursewright](11-Setup-Cursewright)**: Installation and cursed item lifecycle
