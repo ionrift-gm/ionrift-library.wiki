@@ -39,7 +39,7 @@ Free packs are available from their matching [Ionrift Patreon](https://patreon.c
 
 Paid overlays (for example Craft Professions, Cursewright archetype overlays) stay on their gated Patreon posts as zip attachments. Download from the post, then unzip into the folder named on that post.
 
-Premium **modules** (Cursewright and Monstrous Feast) are module zips. Install those with Foundry's **Add-on Modules** installer, not into `ionrift-data/overlays/`.
+Premium **modules** (Cursewright) are module zips. Install those with Foundry's **Add-on Modules** installer, not into `ionrift-data/overlays/`. Monstrous Feast installs from its public GitHub release.
 
 ## Updating a pack
 
