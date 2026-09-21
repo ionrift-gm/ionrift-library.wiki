@@ -16,13 +16,13 @@ Content packs (art, SFX, cooking overlays) are different: unzip them into `ionri
 
 ---
 
-## Step 1 - Download the module zip from Patreon
+## Step 1: Download the module zip from Patreon
 
-Open the module's Patreon post (for example Cursewright or Monstrous Feast) and download the release zip to your computer.
+Open the module's Patreon post (for example Cursewright or Quiz Night) and download the release zip to your computer.
 
 ---
 
-## Step 2 - Open The Forge Dashboard
+## Step 2: Open The Forge Dashboard
 
 Navigate to [The Forge](https://forge-vtt.com) and sign in. Go to **My Foundry**.
 
@@ -32,7 +32,7 @@ In **Table Tools**, click **Summon Import Wizard**.
 
 ---
 
-## Step 3 - Import the ZIP
+## Step 3: Import the ZIP
 
 1. Open the **ZIP File** tab.
 2. Browse to the downloaded module zip.
@@ -41,10 +41,10 @@ In **Table Tools**, click **Summon Import Wizard**.
 
 ---
 
-## Step 4 - Restart and enable
+## Step 4: Restart and enable
 
 1. Restart your Forge server so Foundry discovers the new module folder.
-2. Open the world → **Game Settings → Manage Modules**.
+2. Open the world > **Game Settings > Manage Modules**.
 3. Enable the new module and **Ionrift Library**.
 4. Save and reload.
 

@@ -51,7 +51,7 @@
 | [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) | Shared logic and infrastructure |
 | [Ionrift Resonance](https://github.com/ionrift-gm/ionrift-resonance) | Automated combat sound effects |
 | [Ionrift Respite](https://github.com/ionrift-gm/ionrift-respite) | Structured rest phases |
-| [Ionrift Monstrous Feast](https://github.com/ionriftgm/ionrift-monstrous-feast) | Butcher and cook slain creatures |
+| [Ionrift Monstrous Feast](https://github.com/ionrift-gm/ionrift-monstrous-feast) | Butcher and cook slain creatures |
 | [Ionrift Quartermaster](https://github.com/ionrift-gm/ionrift-quartermaster) | Terrain-aware loot generation |
 | [Ionrift Cursewright](https://patreon.com/collection/2221410) | Cursed items and homebrew author ✦ |
 | [Ionrift Quiz Night](https://ionrift.cloud/module-shelf/) | Live campaign quizzes ✦ |
