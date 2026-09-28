@@ -1,13 +1,13 @@
 # Setup: Respite
 
-Installation and first-run configuration for Ionrift Respite.
+Installation and configuration for Ionrift Respite.
 
 ## Requirements
 
 - Foundry VTT v12+
-- DnD 5e system **or** PF2e, SFRPG, OSE, DnD 3.5e
-- [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) (required)
-- [Simple Calendar](https://foundryvtt.com/packages/foundryvtt-simple-calendar) (optional, enables date tracking and "already rested today" checks)
+- DnD 5e system, PF2e, SFRPG, OSE, or DnD 3.5e
+- [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) (required kernel)
+- [Simple Calendar](https://foundryvtt.com/packages/foundryvtt-simple-calendar) (optional, date tracking and rest cooldown checks)
 
 ## Installation
 
@@ -19,71 +19,92 @@ Installation and first-run configuration for Ionrift Respite.
 
 Two ways to open the rest flow:
 
-- **Chat command** - Type `/respite` in the chat bar.
-- **Scene control** - Click the campground icon in the token controls toolbar (left side of the canvas).
+- **Chat command**: Type `/respite` in the chat bar.
+- **Scene control**: Click the campground icon in the token controls toolbar (left side of the canvas).
 
-![Scene control button — the campground icon in the token controls toolbar](images/scene-control-button.png)
+![Scene control button: the campground icon in the token controls toolbar](images/scene-control-button.png)
 
-By default, the module intercepts player long rests. When a player clicks "Long Rest" on their character sheet, Respite opens instead of the standard dialog. Toggle this off in settings for chat or scene-control triggers only.
+By default, the module intercepts player rest triggers. When a player clicks Long Rest or Short Rest on their sheet, Respite opens instead of the default dialog. Toggle this off in settings for chat or scene-control triggers only.
 
 ## Module settings
 
-All settings are under **Game Settings > Module Settings > Ionrift Respite**.
+Settings live under **Game Settings > Module Settings > Ionrift Respite**.
 
 <img src="images/respite-settings-profiles.png" alt="Respite Rest Setup Profiles" width="700" />
 
 ### Quick Setup Profiles
-Three profiles for detail level:
-- **Simple**: Skips the event phase and ignores comfort tracking.
-- **Standard**: Full activities, events, and meals. No comfort tiers.
-- **Survival**: Comfort tiers, terrain penalties, and exhaustion saves.
+
+- **Simple**: Skips the event phase and comfort tracking.
+- **Standard**: Activities, events, and campfire management.
+- **Survival**: Comfort tiers, terrain penalties, exhaustion saves, and meal tracking.
+- **Gritty Realism**: Automatically active when the DnD 5e Gritty Realism variant rule is selected. Long rests scale to the 7-day Downtime Ledger, and short rests use the overnight Bivouac HUD.
 
 ### Rest Interface Mode
-- **Camp stations (place on scene)**: Places a camp directly onto your scene with interactive station tokens. See [Camp and Stations](8-Camp-and-Stations) for details.
-- **One window**: Panel-only; no map tokens. Campfire, workbench, and cooking stay in one panel.
 
-### Gameplay
+- **Camp stations (place on scene)**: Places a camp directly onto your scene with interactive station tokens. See [Camp and Stations](8-Camp-and-Stations) for details.
+- **One window**: Panel-only; no map tokens. Campfire, workbench, and cooking stay in one panel. (7-day downtime always uses One Window).
+
+### Gameplay Settings
 
 | Setting | What it does | Default |
-|---------|-------------|---------|
-| Intercept Player Rests | Redirects "Long Rest" and "Short Rest" button clicks through Respite | On |
-| Armor Sleep Penalties | Characters sleeping in medium/heavy armor recover fewer Hit Dice and cannot reduce exhaustion (Xanathar's). Characters on watch are exempt. | On |
-| Spell Recovery Max Level | Maximum spell slot level recoverable via Arcane Recovery and Natural Recovery. Default matches 2014 rules cap of 5. | 5 |
-| Song of Rest Timing | When the Bard's bonus die is applied: end of short rest (strict) or with first Hit Die spend (immediate, per character). | End of rest |
-| Short Rest: Max Hit Dice | Homebrew rule. Each Hit Die heals for its maximum roll plus CON modifier instead of rolling. Not RAW. | Off |
-| Study Activity | Enables the Study activity during long rests. Requires Arcana or Investigation proficiency. | Off |
-| Training Activity | Enables the Training activity during long rests. Characters level 5 and below can train for XP. | On |
-| Track Food & Water | Shows the Meal phase during long rests. Characters consume rations and water, with advisories for starvation and dehydration. | On |
-| Partial Sustenance | In terrains requiring double rations or water, partial fulfilment grants a benefit instead of a hard fail. | On |
-| Lock Player Quantity Controls | Prevents players from adjusting item quantities on their character sheet. The GM can still modify quantities. | Off |
-| Lock Attunement to Rest | Players can only attune or de-attune items during an active rest. RAW: attunement requires a short rest. | On |
+|---|---|---|
+| Intercept Player Rests | Redirects Long Rest and Short Rest sheet buttons to Respite | On |
+| Armor Sleep Penalties | Characters sleeping in medium or heavy armor recover fewer Hit Dice and cannot reduce exhaustion (Xanathar's). Sentry on watch is exempt. | On |
+| Campfire Warmth | Overnight rests display a campfire stance ribbon. Warm Camp expends 1 firewood and grants warmth healing (+1 or +1d4 HP) per spent Hit Die. | Disabled |
+| Watch Alert | Benefit awarded for Keep Watch: Cannot be surprised, Advantage on rolls, or Flat bonus to rolls. | Cannot be surprised |
+| Watch Alert Bonus | Numerical bonus added to rolls when Watch Alert is set to Flat bonus. | +2 |
+| Identify and Potion Tasting | Enables Identify spell access, Focus examination, and Potion tasting during rest. | On |
+| Spell Recovery Max Level | Highest slot level recoverable via Arcane Recovery or Natural Recovery. | 5 |
+| Song of Rest Timing | When the Bard's bonus die applies: end of short rest or with first Hit Die spent. | End of rest |
+| Short Rest: Max Hit Dice | Homebrew rule: Hit Dice heal for maximum value plus CON modifier instead of rolling. | Off |
+| Track Food & Water | Enables meal phases. Characters consume food and water, tracking starvation and dehydration. | Off |
+| Partial Sustenance | Partial food and water fulfillment grants partial benefits instead of hard failure. | Off |
+| Max Food Needs Cap | Ceiling on required food units per character per day across conditions and terrain. | 3 |
+| Max Water Needs Cap | Ceiling on required water units per character per day across conditions and terrain. | 4 |
+| Lock Player Quantity Controls | Prevents players from manually adjusting item quantities on sheets. | Off |
+| Lock Attunement to Rest | Restricts attunement changes to active rests. | On |
 
-### Menus
+### Configuration Menus
 
 | Menu | What it does |
-|------|-------------|
-| Diet Profiles | Per-character dietary rules: what each character can eat and drink. Presets for Warforged, Herbivore, etc. |
-| Reset Rest State | Clears rest locks (including same-day cooldown), stuck rest flow, camp tokens on the active scene, and reloads all clients. |
+|---|---|
+| Food & Diet | Per-character dietary rules, house rules, and physiological presets (e.g. Warforged, Herbivore). |
+| Item Provisions | Centralized auditor to search, filter, and override food, water, shelf life, and dietary flags across world items. |
+| Travel & Activities | Toggles for travel phase and camp activities, including Training XP tiers and Fletching yield tiers. |
+| Custom Recipes | Homebrew recipe editor for cooking and brewing with ingredient alternates and ambitious outputs. |
+| Recovery Rules | Armor sleep rules, spell recovery limits, Song of Rest timing, and Hit Die rules. |
+| Player Restrictions | Rest interception toggles, quantity locks, and attunement restrictions. |
+| Reset Rest State | Clears rest locks, stuck sessions, same-day cooldowns, and orphaned camp tokens, then reloads clients. |
 
-### Terrain and content packs
-
-Download pack zips in a browser, unzip them into `ionrift-data/overlays/ionrift-respite/...`, then reload. See **[Content & Sound Packs](Content-Packs)** and **[Art Packs](Art-Packs)** for folders and public URLs.
-
-### Display
+### Display & Themes
 
 | Setting | What it does | Default |
-|---------|-------------|---------|
-| Ambient AFK HUD | Keeps the party AFK strip visible outside of rest. Toggle off to show it only during rest. | Off |
-| Debug Mode | Console diagnostics for troubleshooting. | Off |
+|---|---|---|
+| UI Theme | Select between Ionrift Glass (translucent frosted glass) and Gilded Slate (opaque cockpit). | Ionrift Glass |
+| Hide Terrain Banners | Omits the 120px terrain artwork banner at the top of rest windows for a compact layout. | Off |
+| Ambient AFK HUD | Keeps party AFK indicators visible outside of rest. | Off |
+| Debug Mode | Enables console diagnostics for troubleshooting. | Off |
+
+### Scene Token Integration
+
+| Setting | What it does | Default |
+|---|---|---|
+| Campfire Token Name | Canvas token name linked to campfire lighting state. | Campfire |
+| Perimeter Torch Token Name | Canvas token name for perimeter torches. All matches toggle with the campfire. | Perimeter Torch |
+| Auto-Link Torches | Perimeter torches ignite and extinguish with the campfire token. | On |
+
+### System Support
 
 | System | Status | What works |
-|--------|--------|------------|
-| DnD 5e | Full | All activities, recovery, events, campfire, cooking, short rest |
-| Pathfinder 2e | Full | Activities, recovery, events, campfire. |
-| SFRPG | Full | Activities, recovery, events, campfire. |
-| DnD 3.5e | Full | Activities, recovery, events, campfire. |
-| OSE | Full | Activities, recovery, events, campfire. |
+|---|---|---|
+| DnD 5e | Full | Activities, recovery, events, campfire, cooking, gritty realism downtime, short rest. |
+| Pathfinder 2e | Core | Core rest flow, campfire, events, activity grid, HP/Focus recovery. |
+| SFRPG | Core | Core rest flow, campfire, and Stamina-aware Hit Die recovery. |
+| DnD 3.5e | Core | Core rest flow, campfire, and HP recovery. |
+| OSE | Core | Core rest flow, campfire, HP/scores recovery, and spell slot refresh. |
 
-## What happens next
+## Related
 
-Once a rest starts, it moves through several phases in order. See the **[Respite Rest Flow](7-Respite-Rest-Flow)** guide for a walkthrough of each phase.
+- [Respite: Rest Flow](7-Respite-Rest-Flow): Walkthrough of standard rests, Gritty Realism 7-day downtime, and the Bivouac HUD.
+- [Camp and Stations](8-Camp-and-Stations): Canvas station deployment, campfire management, and logistics.
+- [Cooking and Meals](9-Cooking-and-Meals): Provisions auditor, recipe crafting, and cold storage.

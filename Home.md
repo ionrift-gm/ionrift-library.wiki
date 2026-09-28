@@ -14,10 +14,10 @@
 
 ### Respite (Structured Rests)
 - **[Setup: Respite](6-Setup-Respite)**: Installation, Settings, and Starting a Rest
-- **[Respite Rest Flow](7-Respite-Rest-Flow)**: Walkthrough of each rest phase with screenshots
-- **[Camp and Stations](8-Camp-and-Stations)**: Scene placement, campfire interaction, and workbench stations
-- **[Cooking and Meals](9-Cooking-and-Meals)**: Recipes, feasts, Well Fed buffs, and the meal phase
-- **[Cooking Recipes & Meal Buffs](Cooking-Recipes-and-Meal-Buffs)**: Complete reference of campfire recipes, ingredients, and Well Fed buffs
+- **[Respite Rest Flow](7-Respite-Rest-Flow)**: Standard rests, 7-day Gritty Realism downtime, and Bivouac HUD
+- **[Camp and Stations](8-Camp-and-Stations)**: Scene placement, campfire interaction, and logistics
+- **[Cooking and Meals](9-Cooking-and-Meals)**: Recipes, feasts, Well Fed buffs, provisions auditor, and cold storage
+- **[Cooking Recipes & Meal Buffs](Cooking-Recipes-and-Meal-Buffs)**: Reference catalogue of campfire recipes, ingredients, and Well Fed buffs
 - **[Homebrew Recipes](12-Homebrew-Recipes)**: GM recipe editor, custom outputs, and JSON import
 - **[Art Packs](Art-Packs)**: Core Art and themed packs via download and unzip
 
@@ -47,7 +47,7 @@
 ## Modules
 
 | Module | Description |
-|--------|-------------|
+|---|---|
 | [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) | Shared logic and infrastructure |
 | [Ionrift Resonance](https://github.com/ionrift-gm/ionrift-resonance) | Automated combat sound effects |
 | [Ionrift Respite](https://github.com/ionrift-gm/ionrift-respite) | Structured rest phases |

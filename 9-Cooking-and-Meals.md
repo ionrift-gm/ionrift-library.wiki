@@ -1,129 +1,156 @@
 # Cooking and Meals
 
-The cooking profession, recipe system, feast distribution, and meal tracking.
+Cooking, recipe crafting, feast distribution, provisions auditing, and meal tracking.
 
-For GM-authored recipes, custom compendium outputs, and JSON import/export, see **[Homebrew Recipes](12-Homebrew-Recipes)**.
+For GM recipe authoring and custom outputs, see [Homebrew Recipes](12-Homebrew-Recipes). For monster butchering and party cookbook integration, see [Monstrous Feast](13-Setup-Monstrous-Feast).
 
-For butchering slain creatures and cooking monster recipes with the shared party cookbook, see **[Monstrous Feast](13-Setup-Monstrous-Feast)**. When both modules are enabled, the rest Cooking activity can hand off to Monstrous Feast.
+---
 
 ## Overview
 
-v2.0 adds cooking during the Activity phase. Characters with **Cook's Utensils** proficiency can prepare meals. Meals can feed individual characters or the entire party, and certain recipes grant **Well Fed** buffs.
+Cooking takes place during the Activity phase. Characters proficient with **Cook's Utensils** can prepare individual meals or party-wide feasts. Completed recipes apply **Well Fed** ActiveEffect buffs upon consumption.
 
 ## Requirements
 
-To cook, a character needs:
-1. **Cook's Utensils** in their inventory (proficiency required)
+To cook at camp, a character needs:
+1. **Cook's Utensils** in inventory (proficiency required)
 2. A **lit campfire** (Campfire or Bonfire tier)
-3. **Ingredients** gathered through foraging, hunting, or carried in inventory
+3. **Ingredients** gathered through foraging, hunting, or held in inventory
 
-## The cooking tab
+---
 
-During the Activities phase, the Workbench hub has a dedicated cooking interface. The cook selects a recipe, assigns ingredients from inventory, and crafts the meal.
+## Workbench Cooking Tab
 
-![Cooking tab — Hearty Stew selected with recipe detail, DC, ingredients, and Standard/Ambitious approach visible](images/cooking-recipe-selection.png)
+During the Activities phase, the Workbench hub provides a dedicated cooking interface. Cooks select a recipe, allocate ingredients, and resolve the check.
 
-### Recipes
+![Cooking tab: Hearty Stew selected with recipe detail, DC, and ingredients](images/cooking-recipe-selection.png)
 
-Recipes are defined in the module's compendium. The starter set includes basic meals. Terrain-specific and content pack recipes expand the list.
+### Recipes & Output Types
 
-For a complete catalogue of all campfire recipes, craft DCs, ingredients, and mechanical benefits, see **[Cooking Recipes & Meal Buffs](Cooking-Recipes-and-Meal-Buffs)**.
+Recipes specify required ingredient types, output items, and whether the dish produces an individual portion or a party-wide feast. For a full list of recipes, craft DCs, and buffs, see [Cooking Recipes & Meal Buffs](Cooking-Recipes-and-Meal-Buffs).
 
-Each recipe specifies:
-- Required ingredient types and quantities
-- Output item (the cooked meal)
-- Whether the result is a **feast** (party-wide) or individual portion
-- Any **Well Fed** buff granted on consumption
+### Ingredients & Spoilage
 
-### Ingredient types
+Raw ingredients carry spoilage timers:
 
-Ingredients come from foraging, hunting, and travel activities. They have spoilage timers:
-
-| Ingredient | Spoils after | Source |
-|------------|-------------|--------|
+| Ingredient | Shelf life | Source |
+|---|---|---|
 | Fresh Meat | 1 rest | Hunting |
-| Fresh Fish | 1 rest | Hunting (coast/swamp) |
-| Choice Cut | 1 rest | Exceptional hunt roll |
+| Fresh Fish | 1 rest | Hunting (coastal / marsh) |
+| Choice Cut | 1 rest | High-tier hunting check |
 | Wild Berries | 3 rests | Foraging |
 | Edible Mushrooms | 3 rests | Foraging |
 | Wild Herbs | 3 rests | Foraging |
 | Healing Herbs | 3 rests | Foraging |
 | Bird Eggs | 1 rest | Foraging |
 
-Cooked outputs (Spiced Jerky, Smoked Fish) are **shelf-stable** and do not spoil.
+Cooked provisions like Spiced Jerky and Smoked Fish are **shelf-stable** and do not spoil.
 
-## Feasts
+---
 
-Meals flagged as feasts can be served to the entire party from a dedicated distribution screen. Each party member either eats immediately or receives the meal in their inventory.
+## Provisions, Spoilage & Cold Storage
 
-Feast ingredient costs scale with party size using an offset formula, so larger parties need proportionally more ingredients.
+### World Provisions Auditor
 
-![Feast serve — Hearty Stew crafted successfully with Keep in Inventory / Serve Now options and party member avatars](images/cooking-feast-serve-choice.png)
+<img src="images/setup-item-provisions-auditor.png" alt="Item Provisions Auditor showing world overrides and spoilage countdowns" width="700" />
 
-## Well Fed buffs
+Accessible under **Game Settings > Module Settings > Ionrift Respite > Configure Item Provisions**:
+- **Audit Tab**: Search and filter all items in the world compendiums and actor inventories to verify food, water, and perishable classifications.
+- **Editor Tab**: Inspect and override sustenance units, spoilage countdowns, and dietary tags on any Foundry item.
 
-Certain cooked meals grant a **Well Fed** ActiveEffect when consumed. These are real ActiveEffects on the character sheet with mechanical benefits.
+### Item Sheet Actions
 
-Examples:
+The GM can configure provisions directly from character and item sheets:
+- **Sheet Header Button**: Click the carrot icon in any 5e item header to open provisions settings.
+- **Inventory Context Menu**: Right-click an item in inventory and select **Respite Provisions...** to adjust settings.
+
+### Cold Storage Containers
+
+Containers (e.g. Bag of Holding, Ice Chest) can be designated as Cold Storage:
+- Right-click the container in inventory and toggle **Enable Cold Storage**.
+- Configure the **Preservation Multiplier** (e.g. 2x shelf life) or set to **Stasis** (0x spoilage) to stop spoilage completely.
+
+### Spoilage Name Suffixes
+
+When the **Spoilage Name Suffixes** setting is active, newly granted perishables append their remaining rests to their item name (e.g. `Bird Eggs (3d)`). This prevents automated Foundry inventory stacking from wiping individual expiration dates.
+
+---
+
+## Feasts & Well Fed Buffs
+
+### Feasts
+
+Dishes flagged as feasts can be served to the entire party. Each character consumes their portion immediately or receives the meal in their inventory. Ingredient requirements scale with party size.
+
+![Feast serve: Hearty Stew crafted with serve and inventory options](images/cooking-feast-serve-choice.png)
+
+### Well Fed Buffs
+
+Certain cooked meals apply a **Well Fed** ActiveEffect to the character sheet:
 - Advantage on Constitution saving throws
-- Bonus temporary hit points
+- Temporary hit points
 - Elemental damage resistance (Fire, Cold, Poison)
-- Exhaustion removal saves
+- Bonus recovery dice
 
-For the full recipe-by-recipe breakdown of buffs and formulas, see **[Cooking Recipes & Meal Buffs](Cooking-Recipes-and-Meal-Buffs)**.
+Buffs persist until the next long rest. In Gritty Realism downtime, departure meals apply their buffs upon rest resolution so they carry forward into subsequent travel.
 
-Well Fed buffs persist until the next long rest. The duration is stamped after rest completion so the buff survives the current rest cycle and expires at the start of the next one.
+---
 
-## Meal phase (rations)
+## Meal Phase (Daily Sustenance)
 
-When **Track Food & Water** is enabled in settings, characters must consume food and water during each rest. This is managed through the Meals tab in the Workbench.
+When **Track Food & Water** is enabled, characters consume provisions during rest. In standard rests, this occurs in the Workbench Meals tab; in Gritty Realism downtime, it is tracked via daily sustenance pips in the Downtime Ledger.
 
-![Rations tab — food and water drag slots with Randal's available inventory shown below](images/cooking-rations-tab.png)
+![Rations tab: food and water slots with character inventory](images/cooking-rations-tab.png)
 
-Players drag consumables from their inventory onto the food and water slots. Items are consumed automatically. Locked slots prevent double-spending.
+### Recognized Sustenance
 
-### What counts as food
+The module recognises food and water through:
+1. **DnD 5e consumable subtype**: Items flagged as `food`
+2. **Respite item flags**: Items with `ionrift-respite.foodType`
+3. **Name matching**: Items matching "Rations", "Waterskin", or entries in Custom Food / Water settings
 
-The module recognises food items by three methods:
-1. **DnD5e consumable subtype**: Items with the `food` subtype
-2. **Respite item flags**: Items with `ionrift-respite.foodType` flag
-3. **Name matching**: "Rations", plus any names in the Custom Food Items setting
-
-Water detection works the same way: Waterskins, Water Flasks, Canteens, and items in the Custom Water Items setting.
-
-### Starvation and dehydration
+### Starvation and Dehydration
 
 | Condition | Trigger | Effect |
-|-----------|---------|--------|
+|---|---|---|
 | Hunger | No food consumed | Grace period (CON modifier days), then CON save or +1 exhaustion |
-| Dehydration | No water consumed | CON save immediately, +1 exhaustion on failure |
-| Partial sustenance | Half rations in double-requirement terrain | +2 to CON save (water) or extended grace (food) |
+| Dehydration | No water consumed | Immediate CON save, +1 exhaustion on failure |
+| Partial sustenance | Half rations in harsh terrain | Bonus to CON save or extended grace period |
 
-Consecutive missed meals are tracked across rests and escalate penalties.
+### Diet Profiles
 
-### Diet profiles
+Configure per-character dietary rules via **Module Settings > Food & Diet**:
+- **Warforged**: No food or water required.
+- **Herbivore**: Only plant-based provisions accepted.
+- **Carnivore**: Only meat-based provisions accepted.
+- **Custom**: Per-character exemptions and requirements.
 
-The GM can configure per-character dietary rules through the **Diet Profiles** menu in module settings:
+### Condition Multipliers
 
-![Diet Profiles configuration: per-character dietary presets with Quillathe expanded showing Standard preset](images/setup-diet-configuration.png)
+Active effects and curses can increase dietary needs by writing actor flags:
+- `flags.ionrift-respite.foodMultiplier`: Multiplies daily food needs (e.g. 2 for double food).
+- `flags.ionrift-respite.waterMultiplier`: Multiplies daily water needs (e.g. 2 for double water).
+- Flat increases use `foodModifier` or `waterModifier`.
+- World caps (`maxFoodPerDayCap`, `maxWaterPerDayCap`) enforce safe limits.
 
-- **Warforged**: No food or water required
-- **Herbivore**: Only plant-based food accepted
-- **Custom**: Per-character overrides for specific dietary needs
+### Chef Feat Integration
 
-Characters with diet profiles that exempt them from food or water requirements skip the corresponding meal slots automatically.
+The module supports Chef feat mechanics:
+- **Chef Treats Only**: Restricts cooking strictly to Bolstering Treats.
+- **Chef Treats Provide Sustenance**: Allows replenishing meals and treats to fulfill daily food requirements.
 
-### Conditions that raise needs
+---
 
-To make a character eat or drink more (disease, curse, trait), add an Active Effect that writes Respite actor flags. Override `flags.ionrift-respite.foodMultiplier` or `flags.ionrift-respite.waterMultiplier` to `2` for double food or water. Flat bumps use `foodModifier` / `waterModifier` instead. Daily caps still apply (defaults: 3 food, 4 water). The meal phase shows the extra slots. There is no separate UI for these flags.
+## Brewing Profession
 
-## Item enrichment
+Characters proficient with **Brewer's Supplies** can craft beverages in the Workbench cooking tab:
+- Crafts include teas, ales, and medicinal draughts.
+- **Alcoholic Ferments**: Toggle in settings to display or hide alcohol-based recipes.
 
-When Respite is active, relevant inventory items show tooltips for their rest effects. Rations, waterskins, bedrolls, tents, mess kits, cook's utensils, tinderboxes, herbalism kits, healer's kits, and crafting tools all show their Respite-specific functions.
+---
 
-## Related guides
+## Related
 
-- **[Cooking Recipes & Meal Buffs](Cooking-Recipes-and-Meal-Buffs)** - Complete reference of campfire recipes, ingredients, and Well Fed buffs
-- **[Homebrew Recipes](12-Homebrew-Recipes)** - GM custom recipe authoring and JSON schema
-- **[Camp and Stations](8-Camp-and-Stations)** - Campfire tiers, placement, and workbench stations
-- **[Monstrous Feast](14-Monstrous-Feast-Butchering-and-Cooking)** - Monster butchering and cookbook
+- [Cooking Recipes & Meal Buffs](Cooking-Recipes-and-Meal-Buffs): Recipe ingredients, DCs, and buff durations.
+- [Homebrew Recipes](12-Homebrew-Recipes): Authoring custom recipes with alternates and ambitious outputs.
+- [Setup: Respite](6-Setup-Respite): Module configuration and diet settings.
