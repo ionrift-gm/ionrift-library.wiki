@@ -94,6 +94,5 @@ All settings are under **Game Settings > Module Settings > Ionrift Quiz Night**.
 - **No toolbar button:** Check **Token toolbar button** in settings, or use `/quiz`.
 - **Launcher opened twice:** The second click focuses the existing window.
 - **Old quiz with audio or wager rounds:** Those types load as text-answer rounds. The stored answer is kept.
-- **Install link fails:** Connect Patreon on the Module Shelf and mint again. The previous link is revoked.
 
 Questions: [Discord](https://discord.gg/vFGXf7Fncj).

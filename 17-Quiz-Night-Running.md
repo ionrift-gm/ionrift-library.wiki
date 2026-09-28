@@ -22,6 +22,7 @@ The GM advances one question at a time. Players answer on their own client:
 - **Multiple choice:** pick an option, then confirm.
 - **True/false:** pick one, then confirm.
 - **Picture:** see the image, type an answer.
+- **Nearest-number:** enter a numeric guess. The closest answer scores.
 
 Players can change a submitted answer until the GM locks the question. An optional countdown is a GM tool for closing a question, not a per-round setting.
 
