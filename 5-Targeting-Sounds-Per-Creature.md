@@ -1,60 +1,79 @@
 # Targeting Sounds Per Creature
 
-Resonance works through a resolution chain when a creature attacks. If nothing specific is configured for a creature or its weapon, it falls back to a generic swing sound (`CORE_WHOOSH`). With no Tail mapping, a bone devil Tail uses that generic swing. This page shows how to scope sounds to a specific creature or attack.
-
-Two approaches. Option 1 remaps a single attack.
+Scoping custom sound bindings to specific weapons, unique attacks, or individual actors in Ionrift Resonance.
 
 ---
 
-## Option 1: Item override (targeted)
+## The Sound Resolution Chain
 
-This scopes the binding to a single attack on a single creature. Nothing else changes.
+Resonance resolves audio triggers through a hierarchical priority chain:
 
-1. Open the bone devil's (or any creature's) actor sheet
-2. Find the attack item in the inventory (e.g. "Tail", "Sting", "Claws")
-3. Click the **three-dot overflow menu** on the item row
+1. **Per-Item Override:** Binding on the specific weapon or feature (highest priority).
+2. **Per-Actor Preset:** Custom sound profile defined on the character sheet.
+3. **Creature Taxonomy Family (Tier 3):** Default monster family sounds (e.g. `Undead`, `Dragon`).
+4. **Combat Action Category (Tier 2):** Weapon damage types (Slashing, Piercing) or Spell schools.
+5. **Core Fallback (Tier 1):** Generic swing (`CORE_WHOOSH`) or spell cue.
 
-![Actor sheet with item overflow menu open](https://raw.githubusercontent.com/ionrift-gm/ionrift-resonance/main/docs/img/item-overflow-menu.png)
-
-4. Select **Configure Sounds**
-
-![Configure Sounds option highlighted in the item header menu](https://raw.githubusercontent.com/ionrift-gm/ionrift-resonance/main/docs/img/item-configure-sounds-menu.png)
-
-5. In the **Attack / Cast** slot, click the edit icon to open the Sound Picker
-
-![Item Sound Configuration window - all slots empty](https://raw.githubusercontent.com/ionrift-gm/ionrift-resonance/main/docs/img/item-sound-config-empty.png)
-
-From here, search the Pack or Syrinscape tabs and select a sound for that attack. Click the + to add it to the slot. This overrides the fallback for that attack only.
-
-Click **Save**. The change applies only to that item on that actor. `NO BINDING` means "use the fallback chain" - leaving a slot empty doesn't silence it, it falls through to the default.
-
-Use item overrides when a creature is hitting the wrong fallback and a more fitting sound exists - when a Tail should sound like a slam rather than a sword swing, or when one attack needs its own specific binding.
-
-To silence a slot entirely rather than replace it, click the **speaker icon** on the row. It toggles to a red crossed-out speaker and the badge changes to "MUTED". The chain stops at the item binding but nothing plays. Click again to unmute.
-
-![Item Sound Configuration with Attack / Cast muted](https://raw.githubusercontent.com/ionrift-gm/ionrift-resonance/main/docs/img/item-sound-config-muted.png)
+When an attack or creature has no bespoke assignment, it falls through to the next level in the chain.
 
 ---
 
-## Option 2: Mute the fallback in Calibration (global)
+## Option 1: Item Overrides (Targeted)
 
-Open **Resonance Calibration** from Module Settings. Find `CORE_WHOOSH` in the Core Events tier. Click the speaker icon to mute it.
+Item overrides scope a sound binding to a single attack on a single actor sheet:
 
-This silences the generic swing for every creature and attack that falls through to the fallback - not just the bone devil. If most creatures have no specific mapping, this will silence a lot of initial sounds at once.
+1. Open the actor sheet for the character or creature.
+2. Locate the attack item in inventory (e.g. "Tail", "Bite", "Sunblade").
+3. Click the item's three-dot overflow menu or the Sounds header icon:
 
-Use this when no initial swing sounds are needed at all, or when you want the two-beat sequence to start on hit/miss instead of a swing.
+<img src="images/resonance/item-overflow-menu.png" alt="Actor sheet with item overflow menu open" width="500" />
 
-**Note**: Muting the fallback does not affect attacks that have a specific sound already mapped (via item override or creature classification). Those will continue to play their assigned sounds.
+4. Select **Configure Sounds**:
+
+<img src="images/resonance/item-configure-sounds-menu.png" alt="Configure Sounds option in item menu" width="500" />
+
+5. In the **Attack / Cast** slot, click the edit icon to open the Sound Picker:
+
+<img src="images/resonance/item-sound-config-empty.png" alt="Item Sound Configuration window" width="550" />
+
+6. Search and select a sound from your installed sound pack or Syrinscape elements.
+7. Click **Save**.
+
+Leaving a slot on `NO BINDING` preserves the normal fallback chain.
+
+### Muting an Item Slot
+To silence an attack completely, click the speaker icon on its row in the item sound configuration dialog. The icon switches to a crossed-out red speaker and displays "MUTED":
+
+<img src="images/resonance/item-sound-config-muted.png" alt="Item Sound Configuration with Attack slot muted" width="550" />
 
 ---
 
-## Understanding the two-beat sequence
+## Option 2: Fallback Mutes in Calibration (Global)
 
-By default Resonance plays two sounds per attack:
+To silence generic swing whooshes globally without affecting specific weapon bindings:
 
-1. **Phase 1** (the attack moment) - swing, cast, or throw sound
-2. **Phase 2** (the result) - hit, miss, or spell impact - plus pain/death vocals if damage lands
+1. Open **Resonance Calibration** from Module Settings.
+2. Locate `CORE_WHOOSH` under **Tier 1: Essentials > Strike Misses**.
+3. Click the speaker icon to mute the key.
 
-Phase 1 fires on the attack action; Phase 2 fires when the roll resolves. Two beats, not one. Timing between them is the **Vocal Delay (after impact)** offset in the Orchestration tab.
+This silences generic whooshes across all unassigned attacks while allowing items with specific bindings to continue playing normally.
 
-To skip Phase 1 entirely, either mute the relevant fallback sound (`CORE_WHOOSH` for melee) in the Calibration tab, or mute the Attack / Cast slot per-item (see Option 1). Item overrides and mutes replace sounds, Calibration controls whether the fallback plays at all.
+---
+
+## The Two-Beat Sequence
+
+Resonance structures combat audio into two distinct beats:
+
+1. **Beat 1 (Attack Action):** Weapon swing, bow draw, or spell casting vocalization.
+2. **Beat 2 (Resolution):** Impact, projectile strike, spell burst, and pain or death vocals upon damage.
+
+The interval between these beats is controlled by the **Vocal Delay** slider in the Orchestration tab of Resonance Calibration.
+
+---
+
+## Related
+
+- [Resonance Calibration](3-Resonance-Calibration): Fine-tuning tiers, Sound Auditor, and volume sliders.
+- [Setup: Resonance](2-Setup-Resonance): Audio mode configuration and sound packs.
+- [Advanced Diagnostics](4-Advanced-Diagnostics): Creature taxonomy and manifest inspection.
+- [Setup: Core Library](1-Setup-Core-Library): Core library configuration.

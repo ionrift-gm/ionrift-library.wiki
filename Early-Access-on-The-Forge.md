@@ -28,7 +28,7 @@ Navigate to [The Forge](https://forge-vtt.com) and sign in. Go to **My Foundry**
 
 In **Table Tools**, click **Summon Import Wizard**.
 
-![Step 3 - Forge dashboard](images/forge-ea-03-forge-dashboard.png)
+![Step 3 - Forge dashboard](images/forge/forge-ea-03-forge-dashboard.png)
 
 ---
 

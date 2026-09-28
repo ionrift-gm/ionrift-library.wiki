@@ -6,13 +6,13 @@ Camp scene layout, station interactions, campfire mechanics, and logistics.
 
 Respite supports two interface modes for managing camp. Select between them in the **Rest Interface** dropdown during Setup, or set a world default in **Module Settings > Ionrift Respite**.
 
-<img src="images/respite-interface-mode.png" alt="Rest Interface Mode dropdown showing One Window and Camp Stations" width="700" />
+<img src="images/respite/respite-interface-mode.png" alt="Rest Interface Mode dropdown showing One Window and Camp Stations" width="700" />
 
 ### Camp Stations (place on scene)
 
 When starting a rest with **Camp Stations** selected, the module deploys station tokens onto the active scene around the party: campfire pit, workbench, and medical bedding.
 
-<img src="images/camp-hero-canvas.png" alt="Deployed camp with station tokens on the canvas" width="700" />
+<img src="images/respite/camp-hero-canvas.png" alt="Deployed camp with station tokens on the canvas" width="700" />
 
 Station tokens use art pack assets when an art pack is installed, falling back to Foundry core icons otherwise.
 

@@ -1,62 +1,77 @@
 # Setup: Core Library
 
-Installation and first-time indexing for Ionrift Library.
+Installation, module settings, creature indexing, and party configuration for Ionrift Library.
+
+---
 
 ## Installation
 
-Install **Ionrift Library** from the Foundry VTT package manager. Library must be installed and active before any other Ionrift module will work. If Library is missing or disabled, dependent modules will fail silently during startup.
+Install **Ionrift Library** from the Foundry VTT package manager. Library is the foundational kernel for the Ionrift module suite. It must be enabled for dependent modules (Resonance, Respite, Quartermaster, Monstrous Feast, Waterline) to operate.
+
+---
 
 ## Module Settings
 
 Open **Game Settings > Module Settings** and scroll to **Ionrift Library**.
 
-<img src="images/library-settings-v2.png" alt="Library module settings" width="700" />
+<img src="images/library/library-settings-v2.png" alt="Ionrift Library module settings" width="700" />
 
-| Setting | Purpose |
-|---------|---------|
-| **Creature Database** | Build the local creature index. Required for Resonance and other monster-aware modules |
-| **Party Roster** | Choose which characters are in the active adventuring party. Used by Respite, Workshop, and other modules |
-| **Logic Inspector** | Debug tool: inspect how creatures are classified |
-| **Get Support** | Link to Ionrift Discord for bug reports and questions |
-| **Bug Report** | Capture console errors and module state directly from the game |
+| Control | Type | Purpose |
+|---|---|---|
+| **Party Roster** | Menu Button | Designate active player characters for resting, inventory checks, and camping. |
+| **Token Manifest** | Menu Button | Inspect token art coverage, curate population assets, and configure watch folders. |
+| **Entity Manifest** | Menu Button | Inspect creature classifications, taxonomy confidence ratings, and monster tags. |
+| **Custom Terrains** | Menu Button | Import, edit, or remove custom terrain biomes for loot generation and resting. |
+| **Token Art Directory** | Text Field | Set root folder path for Ionrift-managed resident and actor token art (default: `tokens/ionrift`). |
+| **Bug Report** | Footer Button | Capture console logs, active versions, and module state into a support ticket. |
 
-Content packs are browser downloads unzipped into `ionrift-data/overlays/`. See [Content & Sound Packs](Content-Packs).
+---
 
-## Creature Index Setup
+## Party Roster Setup
 
-The Library indexes creatures in the world into a local classification map. Resonance and other modules use that map for creature-aware behaviour.
+The Party Roster synchronizes the active party across all installed Ionrift modules.
 
-1. Click **Initialize Database**
-2. **Ingest Core Data**: Click "Ingest SRD" to import standard creature definitions
-3. **Scan Expansion Modules**: Detects installed compendiums with compatible entity definitions
-4. **Integrity Verification (Spot Check)**: Verifies classifier logic and database integrity
+1. Click **Party Roster** in Library module settings.
+2. Select the actors currently traveling together in the party.
+3. Save changes.
 
+Respite uses this roster to assign watch vigils, rations, and camp bedding. Monstrous Feast uses it to track feast portions and party hunger.
 
-Once all three steps show "Done" and you see "System Operational", click **Finish**.
+---
 
-## Troubleshooting
+## Creature Index & Taxonomy
 
-### "I ran the Creature Index but I don't see the SFX Pack option"
+The Library automatically indexes actors in your world into standardized taxonomy categories (`undead`, `construct`, `beast`, `dragon`, `humanoid`).
 
-Sound packs live in Resonance, not Library. Indexing only classifies creatures. Sound configuration is in the **Resonance** module under a separate settings section. See the [Resonance setup guide](2-Setup-Resonance).
+1. Open **Entity Manifest** from Library module settings.
+2. Review the classification table:
+   - **Entity Name:** Actor name as imported from the compendium or created in world.
+   - **Concept Identifier:** Standardized category used for sound triggers and mechanics.
+   - **Confidence Rating:** Classification certainty percentage.
+   - **Taxonomy Tags:** Specific traits (`skeleton`, `bone`, `undead`).
+3. Search and filter to verify any specific creature. Manual overrides can be configured directly in Resonance Calibration or per-actor flags.
 
-### "Ingest SRD button does nothing"
+<img src="images/library/library-manifest-inspector.png" alt="Entity Manifest Inspector showing creature classification and taxonomy confidence" width="700" />
 
-Make sure you have the DnD5e SRD module (or your game system equivalent) installed and enabled. The ingest process reads from installed compendium packs.
+---
 
-### "Integrity Verification shows failures"
+## In-Game Bug Reporter
 
-Run **System Diagnostics** from the Library settings panel. If specific creatures show classification mismatches, the classifier may need an update. Report the diagnostic output on [Discord](https://discord.gg/vFGXf7Fncj).
+When reporting an issue, use the integrated Bug Reporter to capture clean diagnostics:
 
-## Checking Versions
+1. Click **Bug Report** in the Library settings footer or call `game.ionrift.library.openBugReport()`.
+2. The tool captures:
+   - Active Foundry build and core version.
+   - Active game system identifier and version.
+   - Active Ionrift module versions.
+   - Recent browser console warning and error lines.
+3. Copy the reference string (e.g. `IR-A1B2C3D4`) and paste it in the **#bugs** channel on Discord.
 
-Open **Game Settings > Manage Modules**. Each module shows its version number. When reporting bugs, include:
+---
 
-- Foundry version and build number
-- Game system and version (e.g., DnD5e 5.2.5, PF2e 5.14.0, SFRPG, OSE)
-- Ionrift Library version
+## Related
 
-> [!TIP]
-> **Bug Reporter** in Ionrift Library settings grabs console errors, module state, and active versions.
-
-<img src="images/library-bug-report.png" alt="Bug Reporter dialog" width="420" />
+- [Setup: Resonance](2-Setup-Resonance): Sound configuration and Audio Mode.
+- [Advanced Diagnostics](4-Advanced-Diagnostics): System Diagnostics suite and logic inspection.
+- [Setup: Respite](6-Setup-Respite): Long rests, 7-day downtime, and campfire placement.
+- [Custom Terrains](18-Custom-Terrains): Importing custom terrain biomes.

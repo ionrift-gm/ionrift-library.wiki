@@ -22,7 +22,7 @@ Two ways to open the rest flow:
 - **Chat command**: Type `/respite` in the chat bar.
 - **Scene control**: Click the campground icon in the token controls toolbar (left side of the canvas).
 
-![Scene control button: the campground icon in the token controls toolbar](images/scene-control-button.png)
+![Scene control button: the campground icon in the token controls toolbar](images/respite/scene-control-button.png)
 
 By default, the module intercepts player rest triggers. When a player clicks Long Rest or Short Rest on their sheet, Respite opens instead of the default dialog. Toggle this off in settings for chat or scene-control triggers only.
 
@@ -30,7 +30,7 @@ By default, the module intercepts player rest triggers. When a player clicks Lon
 
 Settings live under **Game Settings > Module Settings > Ionrift Respite**.
 
-<img src="images/respite-settings-profiles.png" alt="Respite Rest Setup Profiles" width="700" />
+<img src="images/respite/respite-settings-profiles.png" alt="Respite Rest Setup Profiles" width="700" />
 
 ### Quick Setup Profiles
 

@@ -9,23 +9,22 @@ For the live table flow, see **[Running a quiz](17-Quiz-Night-Running)**.
 ## Requirements
 
 - Foundry VTT v12+ (verified on v14)
-- [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) v2.5.14+ (required)
+- [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) v3.0.0+ (required)
 - Any game system. Gold prizes use the system's currency when the sheet supports it.
 
 ## Installation
 
-Quiz Night is Acolyte+ early access.
+Install directly within Foundry VTT:
 
-1. Open the [Module Shelf](https://ionrift.cloud/module-shelf/).
-2. Connect Patreon.
-3. Copy the personal Foundry install link for Quiz Night.
-4. In Foundry, go to **Add-on Modules > Install Module** and paste the link.
-5. Enable **Ionrift Quiz Night** and **Ionrift Library** under **Game Settings > Manage Modules**.
-6. Reload the world.
+1. Open **Add-on Modules** and click **Install Module**.
+2. Search for **Ionrift Quiz Night** and click **Install**.
+3. Enable **Ionrift Quiz Night** and **Ionrift Library** under **Game Settings > Manage Modules**.
+4. Reload the world.
 
-The install link is a personal key. Copying it again replaces the previous one.
+Alternatively, install using the Manifest URL:
+`https://github.com/ionrift-gm/ionrift-quiz-night/releases/latest/download/module.json`
 
-Forge hosts: download or mint a zip, then import it through the Import Wizard. See **[Early Access on The Forge](Early-Access-on-The-Forge)**.
+Forge hosts: install from the Forge Bazaar or import the release zip directly.
 
 ## Opening Quiz Night
 
@@ -40,15 +39,15 @@ Forge hosts: download or mint a zip, then import it through the Import Wizard. S
 
 Only one launcher window stays open. A second open request focuses the existing one.
 
-<img src="images/qn-scene-control.png" alt="Token toolbar Quiz Night button, the question mark among the token tools" width="220" />
+<img src="images/quiz-night/qn-scene-control.png" alt="Token toolbar Quiz Night button, the question mark among the token tools" width="220" />
 
-<img src="images/qn-launcher.png" alt="Quiz Night launcher listing saved quizzes" width="400" />
+<img src="images/quiz-night/qn-launcher.png" alt="Quiz Night launcher listing saved quizzes" width="400" />
 
 ## First quiz
 
 1. Open the launcher and click **New Quiz**.
 2. Name it. Add a round from the round tabs.
-3. Add a question. Text, multiple choice, true/false, or picture.
+3. Add a question. Text, multiple choice, true/false, picture, or nearest-number.
 4. Open **Prizes**. Drop items from the sidebar or a compendium onto 1st, 2nd, or Everyone. Set gold if needed. Tick mystery on gold or on a single item to hide that piece until the reveal.
 5. Save.
 6. From the launcher, press Start. The quizmaster panel opens.
@@ -64,7 +63,7 @@ Picture questions take an image path or drop. Players see the image and type an 
 
 JSON **Import** / **Export** live on the editor. Export first if you need the previous version.
 
-<img src="images/qn-editor.png" alt="Quiz editor with Campaign Recall round and a text question selected" width="700" />
+<img src="images/quiz-night/qn-editor.png" alt="Quiz editor with Campaign Recall round and a text question selected" width="700" />
 
 Feel free to share quiz JSON in **#community-packs** on the [Ionrift Discord](https://discord.gg/vFGXf7Fncj).
 
@@ -76,13 +75,13 @@ Three placings: 1st, 2nd, and Everyone.
 - Mystery hides that piece (gold amount or one item), not the whole placing.
 - Everyone items mint a copy for each player below 2nd. Unique items still copy.
 
-<img src="images/qn-prizes.png" alt="Prizes window with gold, dropped items, and mystery toggles on 1st, 2nd, and Everyone" width="520" />
+<img src="images/quiz-night/qn-prizes.png" alt="Prizes window with gold, dropped items, and mystery toggles on 1st, 2nd, and Everyone" width="520" />
 
 ## Module settings
 
 All settings are under **Game Settings > Module Settings > Ionrift Quiz Night**.
 
-<img src="images/qn-settings.png" alt="Quiz Night module settings with Open, token toolbar button, and Debug Mode" width="700" />
+<img src="images/quiz-night/qn-settings.png" alt="Quiz Night module settings with Open, token toolbar button, and Debug Mode" width="700" />
 
 | Setting | What it does | Default |
 |---------|-------------|---------|

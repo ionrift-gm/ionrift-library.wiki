@@ -6,11 +6,11 @@ Live table flow for Ionrift Quiz Night. Install and editor steps are on **[Setup
 
 From the launcher, pick a saved quiz and press Start. The quizmaster panel opens. Press **Start Quiz**. Chat announces the night. Players get an answer app.
 
-<img src="images/qn-master-idle.png" alt="Quizmaster panel on Ready, showing stakes and Start Quiz" width="480" />
+<img src="images/quiz-night/qn-master-idle.png" alt="Quizmaster panel on Ready, showing stakes and Start Quiz" width="480" />
 
-<img src="images/qn-chat-announce.png" alt="Chat card announcing the quiz and listing stakes" width="420" />
+<img src="images/quiz-night/qn-chat-announce.png" alt="Chat card announcing the quiz and listing stakes" width="420" />
 
-<img src="images/qn-player-lobby.png" alt="Player app waiting for the quiz to begin, with prize stakes visible" width="360" />
+<img src="images/quiz-night/qn-player-lobby.png" alt="Player app waiting for the quiz to begin, with prize stakes visible" width="360" />
 
 A player who joins mid-quiz receives the current phase. After a Foundry reload, the GM session recovers if a night was in progress.
 
@@ -25,9 +25,9 @@ The GM advances one question at a time. Players answer on their own client:
 
 Players can change a submitted answer until the GM locks the question. An optional countdown is a GM tool for closing a question, not a per-round setting.
 
-<img src="images/qn-master-question.png" alt="Quizmaster panel on a live question with Next Question and Pens Down" width="520" />
+<img src="images/quiz-night/qn-master-question.png" alt="Quizmaster panel on a live question with Next Question and Pens Down" width="520" />
 
-<img src="images/qn-player-answer.png" alt="Player app with a text answer field and countdown" width="360" />
+<img src="images/quiz-night/qn-player-answer.png" alt="Player app with a text answer field and countdown" width="360" />
 
 ## Marking
 
@@ -35,7 +35,7 @@ After a lock, the GM marks. Exact text matches score automatically. Fuzzy matche
 
 Players see their own result. They do not see the full ranking.
 
-<img src="images/qn-master-marking.png" alt="Quizmaster marking panel showing the correct answer and Reveal Next Answer" width="480" />
+<img src="images/quiz-night/qn-master-marking.png" alt="Quizmaster marking panel showing the correct answer and Reveal Next Answer" width="480" />
 
 ## Between rounds
 

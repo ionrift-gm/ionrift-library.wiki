@@ -26,19 +26,19 @@ If the GM console shows "Starter compendium not loaded", reload the world once m
 
 1. Open the GM console from the token toolbar drumstick icon, or type `/feast` in chat.
 
-![Token toolbar drumstick icon in the scene controls](images/mf-scene-control-drumstick.png)
+![Token toolbar drumstick icon in the scene controls](images/monstrous-feast/mf-scene-control-drumstick.png)
 
 2. Click **Grant Monster Cooking Book** and give the book to a party member (one shared cookbook per party).
 3. Open the **Monstrous Feast Starter** compendium from the console header and drag pantry staples or recipe pages into a character sheet as needed for testing.
 4. On the character sheet, open the **Monster Cooking** item and click **Open Cookbook**.
 
-<img src="images/mf-monster-cooking-item-sheet.png" alt="Monster Cooking item sheet with Open Cookbook button" width="500" />
+<img src="images/monstrous-feast/mf-monster-cooking-item-sheet.png" alt="Monster Cooking item sheet with Open Cookbook button" width="500" />
 
 5. Defeat a registry creature, select its token, and use **Test Butcher** from the GM console to verify yields.
 
 The module also creates a **Party Cookbook** journal entry on each player's shelf. Anyone can open it read-only to review logged creatures and inscribed recipes.
 
-<img src="images/mf-party-cookbook-journal.png" alt="Party Cookbook journal entry with Open the cookbook link" width="600" />
+<img src="images/monstrous-feast/mf-party-cookbook-journal.png" alt="Party Cookbook journal entry with Open the cookbook link" width="600" />
 
 ## Opening the module
 
@@ -53,7 +53,7 @@ The module also creates a **Party Cookbook** journal entry on each player's shel
 
 All settings are under **Game Settings > Module Settings > Ionrift Monstrous Feast**.
 
-<img src="images/mf-module-settings.png" alt="Monstrous Feast module settings panel" width="700" />
+<img src="images/monstrous-feast/mf-module-settings.png" alt="Monstrous Feast module settings panel" width="700" />
 
 | Setting | What it does | Default |
 |---------|-------------|---------|
@@ -82,7 +82,7 @@ Set **Respite Integration** to **Always off** to keep Monstrous Feast standalone
 
 The **Monstrous Feast Starter** item compendium ships with:
 
-<img src="images/mf-starter-compendium.png" alt="Monstrous Feast Starter compendium with recipe pages and Monster Cooking book" width="500" />
+<img src="images/monstrous-feast/mf-starter-compendium.png" alt="Monstrous Feast Starter compendium with recipe pages and Monster Cooking book" width="500" />
 
 - **Monster Cooking** book item
 - **Recipe pages** for each bundled recipe (inscribe into the party book to unlock cooking)

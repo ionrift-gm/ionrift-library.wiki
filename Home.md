@@ -48,8 +48,8 @@
 
 | Module | Description |
 |---|---|
-| [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) | Shared logic and infrastructure |
-| [Ionrift Resonance](https://github.com/ionrift-gm/ionrift-resonance) | Automated combat sound effects |
+| [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) | Core infrastructure, multi-system adapters, and creature taxonomy |
+| [Ionrift Resonance](https://github.com/ionrift-gm/ionrift-resonance) | Automated combat sound effects and weapon choreography |
 | [Ionrift Respite](https://github.com/ionrift-gm/ionrift-respite) | Structured rest phases |
 | [Ionrift Monstrous Feast](https://github.com/ionrift-gm/ionrift-monstrous-feast) | Butcher and cook slain creatures |
 | [Ionrift Quartermaster](https://github.com/ionrift-gm/ionrift-quartermaster) | Terrain-aware loot generation |

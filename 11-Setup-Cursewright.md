@@ -61,7 +61,7 @@ Cursewright tracks how the player uses the cursed item. Each use (attack roll, s
 > *"For a moment, the sword felt heavier than it should."*
 > *"A faint ringing in your ears. It fades, but slowly."*
 
-<img src="images/cw-escalation-hint.png" alt="Escalation notification — Oathcleaver at Stage 15 of 60 with GM narrative text" width="480" />
+<img src="images/cursewright/cw-escalation-hint.png" alt="Escalation notification — Oathcleaver at Stage 15 of 60 with GM narrative text" width="480" />
 
 The GM receives private notifications tracking the escalation progress. When the threshold is reached, the activation dialog appears.
 
@@ -69,7 +69,7 @@ The GM receives private notifications tracking the escalation progress. When the
 
 When an item is ready to activate, the GM sees a dialog with three choices:
 
-<img src="images/cw-activation-dialog.png" alt="Activation dialog — Gauntlets of Ogre Power showing curse effects with Apply & Narrate, Silent Activate, and Cancel" width="500" />
+<img src="images/cursewright/cw-activation-dialog.png" alt="Activation dialog — Gauntlets of Ogre Power showing curse effects with Apply & Narrate, Silent Activate, and Cancel" width="500" />
 
 - **Apply & Narrate** - Activates the curse and sends a chat narration.
 - **Silent Activate** - Activates the curse with no chat message.
@@ -110,11 +110,11 @@ The Curse Registry Panel gives the GM a campaign-wide view of all active curses.
 1. From Quartermaster's **Cursed Pool** tab, click the **Curse Tracker** button (top-right).
 2. From **Module Settings → Ionrift Cursewright**, click **Manage Curses**.
 
-<img src="images/cw-curse-registry-access.png" alt="Curse Tracker button in the Cursed Pool tab of Quartermaster" width="420" />
+<img src="images/cursewright/cw-curse-registry-access.png" alt="Curse Tracker button in the Cursed Pool tab of Quartermaster" width="420" />
 
 The panel shows tracked curses with full detail: item name, curse type, current exposure, phase progression, and escalation narrative.
 
-<img src="images/cw-curse-registry-panel.png" alt="Tracked Curses panel — Gauntlets of Ogre Power and Oathcleaver with exposure meters and action buttons" width="700" />
+<img src="images/cursewright/cw-curse-registry-panel.png" alt="Tracked Curses panel — Gauntlets of Ogre Power and Oathcleaver with exposure meters and action buttons" width="700" />
 
 For each tracked curse, you can:
 - **Activate** - trigger the curse immediately
@@ -126,7 +126,7 @@ For each tracked curse, you can:
 
 Cursewright settings are under **Game Settings > Module Settings > Ionrift Cursewright** (GM only).
 
-<img src="images/cw-settings-v2.png" alt="Cursewright module settings — Manage Curses, Author Curse, curse badge toggle, Compulsion Automation, and Get Support" width="700" />
+<img src="images/cursewright/cw-settings-v2.png" alt="Cursewright module settings — Manage Curses, Author Curse, curse badge toggle, Compulsion Automation, and Get Support" width="700" />
 
 | Setting | What it does |
 |---------|-------------|

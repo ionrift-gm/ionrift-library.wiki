@@ -26,7 +26,7 @@ EA builds are available to [Ionrift Patreon](https://patreon.com/ionrift) subscr
 
 Two buttons appear at the top of the **Items** sidebar tab when Quartermaster is active:
 
-![Items sidebar buttons - Loot Cache and Quartermaster buttons in the Items tab header](images/qm-item-tab-buttons.png)
+![Items sidebar buttons - Loot Cache and Quartermaster buttons in the Items tab header](images/quartermaster/qm-item-tab-buttons.png)
 
 - **Loot Cache** - Opens the Cache Generator.
 - **Quartermaster** - Opens the Signature Ledger, a campaign-length item distribution planner.
@@ -38,19 +38,19 @@ Two buttons appear at the top of the **Items** sidebar tab when Quartermaster is
 3. Select an **owner profile** (bandits, merchant, dragon hoard, etc.) to set the contents mix.
 4. Click **Generate**. The preview panel populates with items.
 
-![Cache Generator - terrain, tier, and owner selection with a populated preview](images/qm-cache-generator.png)
+![Cache Generator - terrain, tier, and owner selection with a populated preview](images/quartermaster/qm-cache-generator.png)
 
 5. Review the preview. You can **re-roll** individual slots, adjust quantities, or swap items before committing.
 
 6. **Place on canvas**: If Item Piles is installed, drag the container card onto the scene. A loot token appears that players can interact with. The narrative hook text appears alongside the container.
 
-![Placed loot pile - the container card and its canvas token with narrative text](images/qm-placed-pile.png)
+![Placed loot pile - the container card and its canvas token with narrative text](images/quartermaster/qm-placed-pile.png)
 
 ### Masked items and identification
 
 Some items in the cache are **masked**: they appear as mundane objects to players ("Unidentified Scroll", "Weapon") even though the GM can see their true identity. Compare the generator preview (left) with the placed pile contents (right):
 
-![Generator preview vs placed pile - real names on the left, masked names on the right](images/qm-masked-vs-identified.png)
+![Generator preview vs placed pile - real names on the left, masked names on the right](images/quartermaster/qm-masked-vs-identified.png)
 
 
 
@@ -80,13 +80,13 @@ For curse escalation, activation, and narration, install **[Ionrift Cursewright]
 
 All settings are under **Game Settings > Module Settings > Ionrift Quartermaster**.
 
-<img src="images/quartermaster-settings.png" alt="Quartermaster module settings" width="700" />
+<img src="images/quartermaster/quartermaster-settings.png" alt="Quartermaster module settings" width="700" />
 
 ## Compendium Forge
 
 The **Compendium Forge** compiles loot from selected SRD and custom compendiums into generation tables.
 
-<img src="images/qm-compendium-forge.png" alt="Compendium Forge" width="700" />
+<img src="images/quartermaster/qm-compendium-forge.png" alt="Compendium Forge" width="700" />
 
 ### Loot Generation
 
@@ -107,7 +107,7 @@ The **Compendium Forge** compiles loot from selected SRD and custom compendiums 
 
 The Signature Ledger is a campaign-length item distribution planner. Open it via the **Quartermaster** button in the Items sidebar.
 
-![Signature Ledger - per-character milestone grid with item icons, power scores, and fairness tracking](images/qm-signature-ledger.png)
+![Signature Ledger - per-character milestone grid with item icons, power scores, and fairness tracking](images/quartermaster/qm-signature-ledger.png)
 
 Use it to:
 - Plan when each character receives their signature items
@@ -119,7 +119,7 @@ Use it to:
 
 The **Cursed Pool** tab in the Quartermaster shows all cursed items available to the generator, organised by tier. You can also pin specific curses to milestone levels via the **Planned Curses** timeline.
 
-![Cursed Pool - tiered pool items, planned curse timeline, and SRD cursed item loader](images/qm-cursed-pool.png)
+![Cursed Pool - tiered pool items, planned curse timeline, and SRD cursed item loader](images/quartermaster/qm-cursed-pool.png)
 
 The **Curse Tracker** button (top-right) opens the Cursewright Tracked Curses panel if Cursewright is installed.
 

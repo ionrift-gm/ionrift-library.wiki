@@ -1,41 +1,50 @@
 # Advanced Diagnostics
 
-Check module status and how the Creature Indexer classifies actors.
-
-## Opening the Tools
-1. Navigate to **Game Settings** > **Module Settings**.
-2. Locate the **Ionrift Library** section. 
-
-Two options: **Run System Diagnostics** and **Inspect Logic**.
-
-<img src="https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/library-settings-advanced.png" alt="Advanced Settings" width="700" />
+System diagnostics, dependency health checks, and creature taxonomy inspection for Ionrift Library.
 
 ---
 
-### System Diagnostics
+## Overview
 
-**Run System Diagnostics** runs integration checks across installed Ionrift modules. It verifies:
-- Modules can write to the console.
-- Dependencies can talk to each other.
-- Database entities (roll tables, journal entries) can be read.
+The Library includes automated self-checks and inspectable entity manifests to troubleshoot module interoperability and taxonomy matching.
 
-<img src="https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/library-system-diagnostics.png" alt="System Diagnostics" width="700" />
+Access these tools under **Game Settings > Module Settings > Ionrift Library**.
 
-If something is acting up, run this first. **Failed (Red)** rows: screenshot the window and post it in the [Ionrift Discord](https://discord.gg/vFGXf7Fncj).
+<img src="images/library/library-settings-v2.png" alt="Library Settings Panel" width="700" />
 
 ---
 
-### Logic Inspector (Entity Manifest)
+## System Diagnostics
 
-**Inspect Logic** opens the **Entity Manifest**.
+The Library runs runtime validation across installed Ionrift modules. It verifies:
+- Cross-module socket communication (`ModuleSocket`).
+- Compendium entity health and migration states.
+- System adapter bindings for the active game system (DnD 5e, PF2e, Daggerheart, Starfinder 2e).
+- Shared database entities (roll tables, journal entries, active effects).
 
-Shows how the Library classified each creature in the world. Use when a sound is wrong or missing.
+Run diagnostics whenever a dependent module fails to initialize or expected buttons are missing from character sheets. If critical errors appear in red in the console, copy the report reference via the in-game Bug Reporter.
 
-<img src="https://raw.githubusercontent.com/ionrift-gm/ionrift-library/main/wiki-images/library-manifest-inspector.png" alt="Manifest Inspector" width="700" />
+---
 
-#### Using the Inspector
-- **Search**: Find an actor by name to see its classification.
-- **Confidence Rating**: The percentage on the right shows how confident the Library is in its classification.
-- **Tags**: Shows the underlying tags assigned to the creature (e.g., `DRAGON`, `MONSTER DRAGON`).
+## Entity Manifest (Logic Inspector)
 
-If a creature is marked as `UNKNOWN`, it means the Library couldn't determine what it is based on its name and traits. You can manually assign the sound mapping for such units in the [Resonance Calibration UI](3-Resonance-Calibration).
+The **Entity Manifest** displays real-time classification data for all creatures in your world and active compendiums.
+
+<img src="images/library/library-manifest-inspector.png" alt="Entity Manifest Inspector showing creature classification and taxonomy confidence" width="700" />
+
+### Using the Manifest
+- **Search & Filter:** Locate actors by name to view resolved classification IDs (`undead`, `construct`, `beast`, `dragon`).
+- **Confidence Rating:** Displays certainty score. Scores above 80% indicate exact keyword and trait matches.
+- **Taxonomy Tags:** Inspect the assigned trait tags (e.g. `DRAGON`, `MONSTER_DRAGON`, `BREATH_FIRE`).
+- **Packs Drawer:** Toggle compendium packs to scan or isolate world-only actors.
+
+If an actor resolves to `UNKNOWN`, you can configure specific sound mappings or custom traits in the [Resonance Calibration UI](3-Resonance-Calibration) or through item overrides.
+
+---
+
+## Related
+
+- [Setup: Core Library](1-Setup-Core-Library): Installation and settings table.
+- [Setup: Resonance](2-Setup-Resonance): Audio mode configuration and sound packs.
+- [Resonance Calibration](3-Resonance-Calibration): Fine-tuning sound bindings and event tiers.
+- [Targeting Sounds Per Creature](5-Targeting-Sounds-Per-Creature): Scoping sounds to specific attacks.

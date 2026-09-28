@@ -23,7 +23,7 @@ To cook at camp, a character needs:
 
 During the Activities phase, the Workbench hub provides a dedicated cooking interface. Cooks select a recipe, allocate ingredients, and resolve the check.
 
-![Cooking tab: Hearty Stew selected with recipe detail, DC, and ingredients](images/cooking-recipe-selection.png)
+![Cooking tab: Hearty Stew selected with recipe detail, DC, and ingredients](images/respite/cooking-recipe-selection.png)
 
 ### Recipes & Output Types
 
@@ -52,7 +52,7 @@ Cooked provisions like Spiced Jerky and Smoked Fish are **shelf-stable** and do 
 
 ### World Provisions Auditor
 
-<img src="images/setup-item-provisions-auditor.png" alt="Item Provisions Auditor showing world overrides and spoilage countdowns" width="700" />
+<img src="images/respite/setup-item-provisions-auditor.png" alt="Item Provisions Auditor showing world overrides and spoilage countdowns" width="700" />
 
 Accessible under **Game Settings > Module Settings > Ionrift Respite > Configure Item Provisions**:
 - **Audit Tab**: Search and filter all items in the world compendiums and actor inventories to verify food, water, and perishable classifications.
@@ -82,7 +82,7 @@ When the **Spoilage Name Suffixes** setting is active, newly granted perishables
 
 Dishes flagged as feasts can be served to the entire party. Each character consumes their portion immediately or receives the meal in their inventory. Ingredient requirements scale with party size.
 
-![Feast serve: Hearty Stew crafted with serve and inventory options](images/cooking-feast-serve-choice.png)
+![Feast serve: Hearty Stew crafted with serve and inventory options](images/respite/cooking-feast-serve-choice.png)
 
 ### Well Fed Buffs
 
@@ -100,7 +100,7 @@ Buffs persist until the next long rest. In Gritty Realism downtime, departure me
 
 When **Track Food & Water** is enabled, characters consume provisions during rest. In standard rests, this occurs in the Workbench Meals tab; in Gritty Realism downtime, it is tracked via daily sustenance pips in the Downtime Ledger.
 
-![Rations tab: food and water slots with character inventory](images/cooking-rations-tab.png)
+![Rations tab: food and water slots with character inventory](images/respite/cooking-rations-tab.png)
 
 ### Recognized Sustenance
 

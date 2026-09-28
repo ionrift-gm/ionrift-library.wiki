@@ -27,23 +27,23 @@ Players can know that owlbear flank drops from an owlbear before anyone finds th
 
 A mirrored **Party Cookbook** journal lets everyone review progress without carrying the book.
 
-<img src="images/mf-living-cookbook-header.png" alt="Living Cookbook header showing creatures logged and recipes inscribed" width="700" />
+<img src="images/monstrous-feast/mf-living-cookbook-header.png" alt="Living Cookbook header showing creatures logged and recipes inscribed" width="700" />
 
 Open the help flyout from the question icon for the in-app three-step summary.
 
-<img src="images/mf-living-cookbook-howto-flyout.png" alt="How to use flyout in the Living Cookbook" width="500" />
+<img src="images/monstrous-feast/mf-living-cookbook-howto-flyout.png" alt="How to use flyout in the Living Cookbook" width="500" />
 
 ### Creatures tab
 
 Logged creatures show ingredient yields. Unknown quarry stays locked until butchered.
 
-<img src="images/mf-living-cookbook-creatures-tab.png" alt="Living Cookbook Creatures tab with Owlbear logged and unknown silhouettes" width="700" />
+<img src="images/monstrous-feast/mf-living-cookbook-creatures-tab.png" alt="Living Cookbook Creatures tab with Owlbear logged and unknown silhouettes" width="700" />
 
 ### Recipes tab
 
 Method meals and signature dishes appear once inscribed. The **Cookable now** filter highlights recipes the keeper can make from current inventory.
 
-<img src="images/mf-living-cookbook-recipes-tab.png" alt="Living Cookbook Recipes tab with method and signature dish cards" width="700" />
+<img src="images/monstrous-feast/mf-living-cookbook-recipes-tab.png" alt="Living Cookbook Recipes tab with method and signature dish cards" width="700" />
 
 ## Butchering
 
@@ -55,7 +55,7 @@ When **Offer Butchering After Combat** is enabled:
 - Chat butcher cards post when combat ends (up to three corpses) or when a creature dies outside combat.
 - Harvested corpses show a dim check marker; passed corpses show none.
 
-<img src="images/mf-butcher-chat-prompt.png" alt="Corpse marker on canvas with Owlbear butcher chat card showing DC, CR, and Butcher button" width="700" />
+<img src="images/monstrous-feast/mf-butcher-chat-prompt.png" alt="Corpse marker on canvas with Owlbear butcher chat card showing DC, CR, and Butcher button" width="700" />
 
 ### Who can butcher
 
@@ -78,7 +78,7 @@ Butchering uses a Survival check against a DC derived from the creature's challe
 
 Each creature type defines **basic**, **standard**, and **exceptional** yield tables. Higher tiers grant named cuts (Bear Haunch, Owlbear Flank) instead of generic Monster Meat, plus optional loot trophies.
 
-<img src="images/mf-butcher-result-card.png" alt="Butcher result chat card showing exceptional yield from an Owlbear" width="500" />
+<img src="images/monstrous-feast/mf-butcher-result-card.png" alt="Butcher result chat card showing exceptional yield from an Owlbear" width="500" />
 
 ### Mishaps
 
@@ -108,18 +108,18 @@ Creatures outside the registry are ignored silently. Classification uses Ionrift
 
 Recipe pages are loot items found in the starter compendium or granted by the GM. Each page names one dish and lists its ingredients.
 
-<img src="images/mf-recipe-page-item.png" alt="Recipe Page Bear Roast item sheet with Inscribe to Cookbook button" width="500" />
+<img src="images/monstrous-feast/mf-recipe-page-item.png" alt="Recipe Page Bear Roast item sheet with Inscribe to Cookbook button" width="500" />
 
 To inscribe:
 
 1. Carry a recipe page in inventory.
 2. Open the Living Cookbook **Recipes** tab. Pending pages appear at the top, or use **Inscribe** on the item sheet.
 
-<img src="images/mf-lc-pending-pages.png" alt="Recipes tab showing a Bear Roast page ready to inscribe" width="500" />
+<img src="images/monstrous-feast/mf-lc-pending-pages.png" alt="Recipes tab showing a Bear Roast page ready to inscribe" width="500" />
 
 3. Confirm the inscription ceremony. The page is consumed and the recipe is added to the party book.
 
-<img src="images/mf-inscribe-ceremony.png" alt="Inscribe Recipe ceremony modal for Bear Roast" width="500" />
+<img src="images/monstrous-feast/mf-inscribe-ceremony.png" alt="Inscribe Recipe ceremony modal for Bear Roast" width="500" />
 
 Duplicate pages for already-inscribed recipes are removed automatically.
 
@@ -145,7 +145,7 @@ Base DC comes from the recipe. Modifiers apply automatically:
 | Cook's Utensils proficiency | -2 |
 | No cook's utensils or mess kit | +2 Improvised |
 
-<img src="images/mf-cook-session.png" alt="Cook session for Crispy Beast Tempura showing ingredients, Survival DC, standard and ambitious outcomes, and party served" width="700" />
+<img src="images/monstrous-feast/mf-cook-session.png" alt="Cook session for Crispy Beast Tempura showing ingredients, Survival DC, standard and ambitious outcomes, and party served" width="700" />
 
 ### Survival check and outcomes
 
@@ -164,15 +164,15 @@ On success:
 
 After a successful cook in the Living Cookbook, the cook clicks **Serve to the party** from the success screen.
 
-<img src="images/mf-cook-success-serve.png" alt="Cook success screen with Golden Camp Loaf and Serve to the party button" width="500" />
+<img src="images/monstrous-feast/mf-cook-success-serve.png" alt="Cook success screen with Golden Camp Loaf and Serve to the party button" width="500" />
 
 The GM may see a **Serve the Feast** panel to roll temporary HP for each party member. Players can roll for themselves, or the GM can roll on their behalf.
 
-<img src="images/mf-feast-serving-panel.png" alt="Serve the Feast panel listing party members and temp HP rolls" width="500" />
+<img src="images/monstrous-feast/mf-feast-serving-panel.png" alt="Serve the Feast panel listing party members and temp HP rolls" width="500" />
 
 The meal buff applies through the shared cooking slot (one active meal buff per character, typically until the next long rest).
 
-<img src="images/mf-meal-buff-sheet.png" alt="Owlbear Stew meal buff on a character sheet showing darkvision and Perception advantage" width="500" />
+<img src="images/monstrous-feast/mf-meal-buff-sheet.png" alt="Owlbear Stew meal buff on a character sheet showing darkvision and Perception advantage" width="500" />
 
 Monstrous Feast meals are not inventory items. To stockpile food for later rests, use Respite's native cooking instead.
 
@@ -227,7 +227,7 @@ The GM console (drumstick toolbar icon or `/feast`) exposes:
 - **Grant book / recipe pages:** Setup shortcuts
 - **Reset tools:** Clear discoveries, inscribed recipes, or full book progress
 
-<img src="images/mf-gm-console-registry.png" alt="GM console Registry tab with cooking methods and creature cuts codex" width="700" />
+<img src="images/monstrous-feast/mf-gm-console-registry.png" alt="GM console Registry tab with cooking methods and creature cuts codex" width="700" />
 
 ## Quick test loop
 

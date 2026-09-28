@@ -13,7 +13,7 @@ GM only.
 
 The editor lists saved recipes on the left and shows the selected recipe on the right. Switch profession between **Cooking** and **Brewing** from the dropdown at the top.
 
-<img src="images/homebrew-recipe-editor-list.png" alt="Custom Recipes editor with a populated cooking recipe list" width="700" />
+<img src="images/respite/homebrew-recipe-editor-list.png" alt="Custom Recipes editor with a populated cooking recipe list" width="700" />
 
 ## What you can author
 
@@ -35,7 +35,7 @@ Drinks and water crafts belong under **Brewing** when Craft Professions Pack (or
 
 Saving a recipe creates or updates a real item in the world compendium **Respite Custom Items**, under **Cooking Outputs** or **Brewing Outputs**. Use **Open compendium item** after saving to review the generated entry.
 
-<img src="images/homebrew-recipe-editor-edit.png" alt="Recipe editor showing ingredients, output art, and meal effect options" width="700" />
+<img src="images/respite/homebrew-recipe-editor-edit.png" alt="Recipe editor showing ingredients, output art, and meal effect options" width="700" />
 
 ### Meal effects
 

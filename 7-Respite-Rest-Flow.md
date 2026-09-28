@@ -12,7 +12,7 @@ Standard long rests move through sequential phases: **Setup -> Travel (optional)
 
 The GM selects terrain, shelter, and weather. The encounter DC updates live as factors change.
 
-<img src="images/flow-setup-phase.png" alt="Respite Setup Phase showing terrain and encounter DC breakdown" width="700" />
+<img src="images/respite/flow-setup-phase.png" alt="Respite Setup Phase showing terrain and encounter DC breakdown" width="700" />
 
 **Terrain** sets the event pool and baseline encounter difficulty:
 
@@ -46,7 +46,7 @@ The GM selects terrain, shelter, and weather. The encounter DC updates live as f
 
 When travel is enabled, the GM sets travel duration in days. Players assign daily travel activities.
 
-![Travel phase: Forest travel resolution with Forage and Hunt DCs](images/flow-travel-phase.png)
+![Travel phase: Forest travel resolution with Forage and Hunt DCs](images/respite/flow-travel-phase.png)
 
 | Travel Activity | What it does |
 |---|---|
@@ -61,7 +61,7 @@ When travel is enabled, the GM sets travel duration in days. Players assign dail
 
 Starting a long rest deploys a camp directly onto the canvas. A campfire pit, workbench, and medical bedding appear around the party.
 
-![Camp on canvas: campfire station panel overlaid on scene with station tokens](images/camp-campfire-on-canvas.png)
+![Camp on canvas: campfire station panel overlaid on scene with station tokens](images/respite/camp-campfire-on-canvas.png)
 
 #### Campfire
 
@@ -96,7 +96,7 @@ The module syncs campfire lighting with canvas tokens named `Campfire`. Lights t
 
 Players pick camp activities from the Workbench hub across three tabs: **Activity**, **Identify**, and **Meals**.
 
-<img src="images/workbench-hub.png" alt="Workbench hub showing Activities and Identify tabs" width="700" />
+<img src="images/respite/workbench-hub.png" alt="Workbench hub showing Activities and Identify tabs" width="700" />
 
 #### Camp duties
 
@@ -150,7 +150,7 @@ The GM can override rolls with **Force Pass** and **Force Fail** buttons. Natura
 
 HP, Hit Dice, spell slots, and exhaustion resolve from comfort and meal status. Each player receives a private rest breakdown. The GM sees party totals.
 
-![Resolution panel: resolution breakdown with activity summary and recovery chips](images/flow-resolution-panel.png)
+![Resolution panel: resolution breakdown with activity summary and recovery chips](images/respite/flow-resolution-panel.png)
 
 ---
 
@@ -160,7 +160,7 @@ When the campaign uses the DnD 5e Gritty Realism variant rule, long rests automa
 
 ### The 7-Day Downtime Ledger
 
-<img src="images/downtime-ledger-planning.png" alt="7-Day Downtime Ledger showing activity allocation and sustenance pips" width="700" />
+<img src="images/respite/downtime-ledger-planning.png" alt="7-Day Downtime Ledger showing activity allocation and sustenance pips" width="700" />
 
 The ledger organizes downtime planning into three workflow steps:
 
@@ -201,11 +201,11 @@ The standard short rest wizard provides:
 - **Class Recovery**: Integrated Arcane Recovery and Natural Recovery selectors.
 - **Feat & Song of Rest Support**: Handles Bard Song of Rest timing and Chef treat distribution.
 
-<img src="images/short-rest-wizard.png" alt="Short Rest wizard with Hit Die spending and class features" width="700" />
+<img src="images/respite/short-rest-wizard.png" alt="Short Rest wizard with Hit Die spending and class features" width="700" />
 
 ### Bivouac HUD (Gritty Realism Short Rest)
 
-<img src="images/bivouac-hud-overnight.png" alt="Bivouac HUD showing overnight rest with Camp Stances and Hit Die spending" width="700" />
+<img src="images/respite/bivouac-hud-overnight.png" alt="Bivouac HUD showing overnight rest with Camp Stances and Hit Die spending" width="700" />
 
 In Gritty Realism campaigns, an 8-hour short rest uses the single-screen Bivouac HUD instead of the full camp deployment:
 
