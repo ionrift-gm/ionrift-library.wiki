@@ -69,5 +69,4 @@ Under **Tools > Orchestration**, adjust timing offsets and independent volume sl
 
 - [Setup: Resonance](2-Setup-Resonance): Audio mode configuration and sound packs.
 - [Targeting Sounds Per Creature](5-Targeting-Sounds-Per-Creature): Scoping sounds to specific items or actors.
-- [Advanced Diagnostics](4-Advanced-Diagnostics): Troubleshooting audio triggers and taxonomy tags.
-- [Setup: Core Library](1-Setup-Core-Library): Core library configuration.
+- [Setup: Core Library](1-Setup-Core-Library): Core library configuration and creature taxonomy manifest.

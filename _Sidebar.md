@@ -1,7 +1,6 @@
 ### Core & Infrastructure
 * **[Home](Home)**
 * **[Setup: Core Library](1-Setup-Core-Library)**
-* **[Advanced Diagnostics](4-Advanced-Diagnostics)**
 * **[Content & Sound Packs](Content-Packs)**
 * **[Custom Terrains](18-Custom-Terrains)**
 

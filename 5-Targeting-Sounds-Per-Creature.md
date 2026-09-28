@@ -75,5 +75,4 @@ The interval between these beats is controlled by the **Vocal Delay** slider in 
 
 - [Resonance Calibration](3-Resonance-Calibration): Fine-tuning tiers, Sound Auditor, and volume sliders.
 - [Setup: Resonance](2-Setup-Resonance): Audio mode configuration and sound packs.
-- [Advanced Diagnostics](4-Advanced-Diagnostics): Creature taxonomy and manifest inspection.
-- [Setup: Core Library](1-Setup-Core-Library): Core library configuration.
+- [Setup: Core Library](1-Setup-Core-Library): Core library configuration and creature taxonomy manifest.

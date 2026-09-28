@@ -9,7 +9,6 @@
 ### Resonance (Combat Sounds)
 - **[Setup: Resonance](2-Setup-Resonance)**: Sound Configuration and Audio Mode
 - **[Resonance Calibration](3-Resonance-Calibration)**: Tuning, Customizing, and Binding specific Sounds
-- **[Advanced Diagnostics](4-Advanced-Diagnostics)**: Manifest Inspection and Troubleshooting Tools
 - **[Targeting Sounds Per Creature](5-Targeting-Sounds-Per-Creature)**: Scoping specific sounds to a creature or attack
 
 ### Respite (Structured Rests)

@@ -72,6 +72,5 @@ When reporting an issue, use the integrated Bug Reporter to capture clean diagno
 ## Related
 
 - [Setup: Resonance](2-Setup-Resonance): Sound configuration and Audio Mode.
-- [Advanced Diagnostics](4-Advanced-Diagnostics): System Diagnostics suite and logic inspection.
 - [Setup: Respite](6-Setup-Respite): Long rests, 7-day downtime, and campfire placement.
 - [Custom Terrains](18-Custom-Terrains): Importing custom terrain biomes.

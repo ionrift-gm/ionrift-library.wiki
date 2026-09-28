@@ -75,5 +75,4 @@ Integrations can be previewed or fine-tuned under the Integrations tab in **Reso
 
 - [Resonance Calibration](3-Resonance-Calibration): Tuning event tiers, Sound Auditor, and volume sliders.
 - [Targeting Sounds Per Creature](5-Targeting-Sounds-Per-Creature): Scoping sounds to specific items or actors.
-- [Advanced Diagnostics](4-Advanced-Diagnostics): Troubleshooting audio triggers and taxonomy tags.
-- [Setup: Core Library](1-Setup-Core-Library): Core library configuration.
+- [Setup: Core Library](1-Setup-Core-Library): Core library configuration and creature taxonomy manifest.
