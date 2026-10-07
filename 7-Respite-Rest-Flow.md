@@ -8,13 +8,26 @@ Walkthrough of standard rests, Gritty Realism 7-day downtime, and the Bivouac HU
 
 Standard long rests move through sequential phases: **Setup -> Travel (optional) -> Camp -> Activities -> Events -> Resolution**.
 
+### Player Quick Reference
+
+When a rest begins, each player manages their character's rest from the Workbench:
+
+1. **Check Camp Conditions**: Review terrain, weather, and camp comfort. Ensure the campfire is lit if cooking or using mess kit benefits.
+2. **Select One Activity**: Pick a single camp task from the Workbench hub:
+   - **Shared Duties**: Keep Watch (+3 initiative, +1 party initiative), Set Up Defenses (reduces encounter DC, +1 party initiative), Tend Wounds (restores HP to an ally before morning), or Cook a meal.
+   - **Personal Focus**: Rest Fully (boosts comfort and restores +1 bonus Hit Die; causes deep sleep), Training (XP drills), Fletch Arrows, Pray / Meditate, Study, or Copy Spell.
+3. **Examine Items**: Casters can cast Identify rituals from unmemorized spellbooks or scan the party for magical auras. Any character may physically focus on an item to attune or taste an unknown potion.
+4. **Resolve**: Roll any required checks, consume rations and water if tracked, and receive the rest summary.
+
+---
+
 ### Phase 1: Setup
 
 The GM selects terrain, shelter, and weather. The encounter DC updates live as factors change.
 
 <img src="images/respite/flow-setup-phase.png" alt="Respite Setup Phase showing terrain and encounter DC breakdown" width="700" />
 
-**Terrain** sets the event pool and baseline encounter difficulty:
+**Terrain** sets the baseline encounter difficulty and available survival options:
 
 | Terrain | Base comfort | Notes |
 |---|---|---|
@@ -31,10 +44,12 @@ The GM selects terrain, shelter, and weather. The encounter DC updates live as f
 
 | Level | HP | Hit Dice | Exhaustion |
 |---|---|---|---|
-| Safe | Full | Half (round up) | -1 |
-| Sheltered | Full | Half (round up) | -1 |
-| Rough | Full | Half - 1 (min 1) | CON DC 10 or +1 |
-| Hostile | 3/4 | Half - 2 (min 1) | CON DC 15 or +1 |
+| Safe | Full | Standard recovery | -1 level |
+| Sheltered | Full | Standard recovery | -1 level |
+| Rough | Full | 1 fewer HD back (min 1) | CON DC 10 or +1 level |
+| Hostile | 75% max HP | 2 fewer HD back (min 1) | Existing exhaustion sticks; CON DC 15 or +1 level |
+
+Standard 5e long rests recover half of a character's maximum Hit Dice (rounded up). In Rough or Hostile terrain, this recovery is reduced by 1 or 2 dice respectively.
 
 **Weather** modifies encounter difficulty and fire lighting checks. Available weather changes per terrain.
 
@@ -52,8 +67,20 @@ When travel is enabled, the GM sets travel duration in days. Players assign dail
 |---|---|
 | Forage | Search for edible plants and fungi. Survival check against terrain DC. |
 | Hunt | Track and bring down game. Higher DC than foraging with higher yield. |
-| Scout | Survey terrain on arrival. Improves camp comfort and lowers encounter DC. Only available on final travel day. |
+| Scout | Survey terrain on arrival. Evaluates arrival vantage on the final travel day. |
 | Nothing | Travel without a specific task. Tend wounds, keep watch, or rest. |
+
+#### Travel Scouting Result Tiers
+
+When characters scout on the final travel day, the highest check among all scouting characters sets the arrival vantage (suppressed at safe rest spots):
+
+| Result | Outcome | Effect |
+|---|---|---|
+| Natural 1 | Hidden complication | Negative scouting complication event injected into the night |
+| Poor (2-9) | Unfavourable ground | No mechanical modifier |
+| Average (10-14) | Favourable camp | Camp comfort boosted by +1 tier |
+| Good (15+) | Defensible position | Camp comfort boosted by +1 tier, encounter DC reduced by 1 |
+| Natural 20 | Perfect vantage | Camp comfort boosted by +2 tiers, positive scouting discovery injected |
 
 ---
 
@@ -102,7 +129,7 @@ Players pick camp activities from the Workbench hub across three tabs: **Activit
 
 | Activity | What it does | Combat readiness |
 |---|---|---|
-| Keep Watch | Stand guard. Watch Alert setting controls benefit (immune to surprise, advantage, or flat bonus). | Configured alert benefit |
+| Keep Watch | Stand guard. Boosts initiative for character and party if camp is attacked. | +3 personal initiative, +1 party initiative |
 | Scout Perimeter | Stealth or Perception DC 14. Identifies approaching threats. | Advantage on initiative and surprise checks |
 | Set Up Defenses | Stealth or Survival DC 12, group. Lowers encounter chance by 2. | Success: +1 party initiative |
 | Tend Wounds | Medicine DC 12. Heals target and boosts their recovery tier. Kit: advantage. | Normal readiness |
@@ -111,13 +138,26 @@ Players pick camp activities from the Workbench hub across three tabs: **Activit
 
 | Activity | What it does | Combat readiness |
 |---|---|---|
-| Rest Fully | Comfort +1 tier, +1 bonus HD. | Disadvantage on initiative and surprise |
-| Training | Best ability DC 15 for XP scaled by training XP tier setting. Level 5 cap. | +2 initiative |
+| Rest Fully | Comfort +1 tier, +1 bonus Hit Die. Sleeper enters deep slumber. | Disadvantage on initiative (deep sleep) |
+| Training | Three physical or mental drills (DC 13, best ability modifier). Grants XP scaled to training tier. | Normal readiness |
 | Fletch Arrows | Sleight of Hand or Nature DC 12. Yields arrows or bolts scaled by yield tier. | Normal readiness |
 | Pray / Meditate | Religion or Insight DC 10. Success grants temp HP equal to proficiency bonus. | Disadvantage on initiative |
 | Study | Arcana, History, Investigation, Nature, or Religion DC 12. Clue on success. | Disadvantage on initiative |
 | Tell Tales | Performance DC 10. Inspiration for one ally (all on 18+). | Normal readiness |
 | Other | Untracked roleplay, journaling, or conversation. | Normal readiness |
+
+#### Training Details
+
+Training provides small XP gains to close out remaining thresholds towards low-tier leveling (effective through level 5).
+
+- **Drills**: Resolving Training rolls 3 sequential drills against DC 13 (using the character's best ability modifier, adjusted by camp comfort: Rough +2, Hostile +5).
+- **Rewards**: XP is awarded per drill set for both successful checks and missed attempts:
+  - **Tier 1 (Light)**: 3 XP on fail, 10 XP on pass (up to 30 XP)
+  - **Tier 2 (Moderate)**: 5 XP on fail, 20 XP on pass (up to 60 XP)
+  - **Tier 3 (Standard)**: 7 XP on fail, 30 XP on pass (up to 90 XP)
+  - **Tier 4 (Heavy)**: 8 XP on fail, 40 XP on pass (up to 120 XP)
+  - **Tier 5 (Intense)**: 10 XP on fail, 50 XP on pass (up to 150 XP)
+- **Diminishing Returns**: Consecutive training rests incur escalating penalties to prevent endless rest farming. One prior training rest withholds 15 XP; two consecutive rests withhold 45 XP. Alternating training with any other camp activity (Keep Watch, Crafting, Resting Fully) resets the streak. The activity card indicates when remaining returns reach zero.
 
 #### Identify & Examination
 
@@ -133,7 +173,11 @@ Detect Magic casts an animated visual scan across the canvas, highlighting magic
 
 ### Phase 4: Events
 
-The GM rolls against the encounter DC. Events resolve on a 4-tier scale based on margin of success:
+Respite ships without pre-bundled narrative event tables. Events are discovered dynamically from installed event overlays or custom event files added by the GM:
+
+- **Custom & Installed Events**: The module loads event files matching the current terrain from installed packages or local data folders.
+- **Opt-In Curation**: Events must be enabled in the active terrain pool to trigger. If no events are installed or curated for the terrain, this phase passes quietly without rolls, allowing the GM to improvise or resolve native system encounters.
+- **Outcome Tiers**: When events are rolled, they resolve on a 4-tier scale based on margin of success:
 
 | Outcome | Margin |
 |---|---|
@@ -193,15 +237,15 @@ At the end of the seven days, the rest advances to dawn resolution:
 
 ## Part 3: Short Rest & Bivouac HUD
 
-### Standard Short Rest Wizard
+### Standard Short Rest Panel
 
-The standard short rest wizard provides:
+The standard short rest panel provides:
 - **Live Hit Die Spending**: Rolling Hit Dice updates HP immediately.
 - **Campfire Warmth**: When Campfire Warmth is enabled, an overnight fire grants bonus healing (+1 or +1d4 HP) per spent Hit Die.
 - **Class Recovery**: Integrated Arcane Recovery and Natural Recovery selectors.
 - **Feat & Song of Rest Support**: Handles Bard Song of Rest timing and Chef treat distribution.
 
-<img src="images/respite/short-rest-wizard.png" alt="Short Rest wizard with Hit Die spending and class features" width="700" />
+<img src="images/respite/short-rest-wizard.png" alt="Short Rest panel with Hit Die spending and class features" width="700" />
 
 ### Bivouac HUD (Gritty Realism Short Rest)
 

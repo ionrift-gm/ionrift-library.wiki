@@ -32,13 +32,13 @@ Select any station token on the canvas to open its panel:
 
 ### Player Gear Placement
 
-Players can place gear tokens (bedrolls, tents, mess kits) onto the scene from the campfire menu. Placement is cosmetic. Mechanical benefits resolve from inventory ownership:
+Players can place gear tokens (bedrolls, tents, mess kits) onto the scene from the campfire menu. Placement is cosmetic. Mechanical benefits resolve from inventory ownership when **Comfort Rules** are enabled in module settings:
 
 | Gear | Detection | Effect |
 |---|---|---|
 | Bedroll | Any item with "bedroll" in the name | +1 Hit Die recovery during rest |
 | Tent | Any item with "tent" in the name | Encounter threshold -2, weather protection |
-| Mess Kit | "Mess Kit" or "Cook's Utensils" | Advantage on exhaustion save when campfire is lit |
+| Mess Kit | "Mess Kit" or "Cook's Utensils" | Advantage on exhaustion save (requires lit campfire) |
 
 ---
 
@@ -46,7 +46,7 @@ Players can place gear tokens (bedrolls, tents, mess kits) onto the scene from t
 
 ### Lighting the Fire
 
-Starting the fire requires one of the following:
+Starting the fire requires one of the following (one tool per group suffices):
 - A character carrying a **Tinderbox** or **Flint and Steel**
 - A character with a fire cantrip: **Produce Flame**, **Fire Bolt**, **Prestidigitation** (DnD 5e) or **Produce Flame**, **Ignition**, **Prestidigitation** (PF2e)
 
@@ -56,12 +56,17 @@ When the campfire minigame setting is enabled, players resolve a brief interacti
 
 | Tier | Firewood cost | Comfort modifier | Encounter modifier | Cooking |
 |---|---|---|---|---|
+| Cold Camp | 0 | -1 step | -3 (stealth rest) | No |
 | Unlit | 0 | -1 step | None | No |
 | Embers | 0 | None | None | No |
 | Campfire | 1 | None | -1 | Yes |
 | Bonfire | 2 | +1 step | -2 | Yes |
 
 Firewood is pledged directly from player inventories. The GM can adjust firewood totals without consuming inventory items.
+
+**Detection & Comfort Trade-off**:
+- **Cold Camp**: Dousing the fire lowers comfort by -1 tier, but conceals the camp, reducing the encounter DC by 3.
+- **Bonfire**: Burning extra fuel warms the camp (+1 comfort tier) and enables cooking, but the light is visible from far off.
 
 ### Campfire Warmth & Stances
 

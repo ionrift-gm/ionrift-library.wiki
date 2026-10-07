@@ -40,6 +40,9 @@
 - **[Installing on The Forge](Installing-on-The-Forge)**: Module zips and overlay folders on Forge
 - **[Early Access on The Forge](Early-Access-on-The-Forge)**: Patreon module zip through the Forge Import Wizard
 
+### Voice (Proximity Audio) ✦
+- **[Setup: Voice](19-Setup-Voice)**: Installation, Discord bridge, shouting, whispers, and acoustics
+
 ### Waterline (Water FX)
 - **[Setup: Waterline](8-Setup-Waterline)**: Installation, detection, and FX configuration
 
@@ -49,6 +52,7 @@
 |---|---|
 | [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) | Core infrastructure, multi-system adapters, and creature taxonomy |
 | [Ionrift Resonance](https://github.com/ionrift-gm/ionrift-resonance) | Automated combat sound effects and weapon choreography |
+| [Ionrift Voice](https://ionrift.cloud/module-shelf/) | Proximity voice chat, subterranean acoustics, and whispers ✦ |
 | [Ionrift Respite](https://github.com/ionrift-gm/ionrift-respite) | Structured rest phases |
 | [Ionrift Monstrous Feast](https://github.com/ionrift-gm/ionrift-monstrous-feast) | Butcher and cook slain creatures |
 | [Ionrift Quartermaster](https://github.com/ionrift-gm/ionrift-quartermaster) | Terrain-aware loot generation |

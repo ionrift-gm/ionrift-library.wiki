@@ -21,7 +21,7 @@ To cook at camp, a character needs:
 
 ## Workbench Cooking Tab
 
-During the Activities phase, the Workbench hub provides a dedicated cooking interface. Cooks select a recipe, allocate ingredients, and resolve the check.
+During the Activities phase, the Workbench hub provides a dedicated cooking interface. Cooks select a recipe, allocate ingredients, and resolve the check. Ingredients are consumed on both success and failure. For party feasts, ingredient requirements automatically scale to the current party size and are displayed prior to rolling.
 
 ![Cooking tab: Hearty Stew selected with recipe detail, DC, and ingredients](images/respite/cooking-recipe-selection.png)
 

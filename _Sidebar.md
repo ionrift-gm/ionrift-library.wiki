@@ -32,6 +32,9 @@
 * **[Setup: Quiz Night](16-Setup-Quiz-Night)**
 * **[Running a Quiz](17-Quiz-Night-Running)**
 
+### Voice (Proximity Audio) ✦
+* **[Setup: Voice](19-Setup-Voice)**
+
 ### Platforms
 * **[Installing on The Forge](Installing-on-The-Forge)**
 * **[Early Access on The Forge](Early-Access-on-The-Forge)**

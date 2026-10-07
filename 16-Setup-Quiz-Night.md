@@ -2,7 +2,7 @@
 
 Installation and first-run configuration for Ionrift Quiz Night.
 
-Quiz Night runs campaign quizzes live in Foundry. The GM writes rounds, sets prizes, and marks. Players answer on their own screens. Standings stay fogged until the ceremony.
+Quiz Night runs campaign quizzes live in Foundry. The GM writes rounds, sets prizes, and marks. Players answer on their own screens. Standings stay hidden until the ceremony.
 
 For the live table flow, see **[Running a quiz](17-Quiz-Night-Running)**.
 

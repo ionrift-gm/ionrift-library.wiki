@@ -51,8 +51,6 @@ Settings live under **Game Settings > Module Settings > Ionrift Respite**.
 | Intercept Player Rests | Redirects Long Rest and Short Rest sheet buttons to Respite | On |
 | Armor Sleep Penalties | Characters sleeping in medium or heavy armor recover fewer Hit Dice and cannot reduce exhaustion (Xanathar's). Sentry on watch is exempt. | On |
 | Campfire Warmth | Overnight rests display a campfire stance ribbon. Warm Camp expends 1 firewood and grants warmth healing (+1 or +1d4 HP) per spent Hit Die. | Disabled |
-| Watch Alert | Benefit awarded for Keep Watch: Cannot be surprised, Advantage on rolls, or Flat bonus to rolls. | Cannot be surprised |
-| Watch Alert Bonus | Numerical bonus added to rolls when Watch Alert is set to Flat bonus. | +2 |
 | Identify and Potion Tasting | Enables Identify spell access, Focus examination, and Potion tasting during rest. | On |
 | Spell Recovery Max Level | Highest slot level recoverable via Arcane Recovery or Natural Recovery. | 5 |
 | Song of Rest Timing | When the Bard's bonus die applies: end of short rest or with first Hit Die spent. | End of rest |
@@ -80,7 +78,7 @@ Settings live under **Game Settings > Module Settings > Ionrift Respite**.
 
 | Setting | What it does | Default |
 |---|---|---|
-| UI Theme | Select between Ionrift Glass (translucent frosted glass) and Gilded Slate (opaque cockpit). | Ionrift Glass |
+| UI Theme | Select between Ionrift Glass (translucent frosted glass) and Gilded Slate (opaque panel). | Ionrift Glass |
 | Hide Terrain Banners | Omits the 120px terrain artwork banner at the top of rest windows for a compact layout. | Off |
 | Ambient AFK HUD | Keeps party AFK indicators visible outside of rest. | Off |
 | Debug Mode | Enables console diagnostics for troubleshooting. | Off |
