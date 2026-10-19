@@ -16,10 +16,10 @@ Premium and Early Access modules (Cursewright, Voice) install with a personal li
 
 1. Go to the [Module Shelf](https://ionrift.cloud/module-shelf/) and click **Connect Patreon**.
 2. Next to the module you want, click **Copy Foundry install link**.
-3. Paste the link into The Forge's manifest install and install the module.
-4. Enable the module and **Ionrift Library** in your world under **Game Settings > Manage Modules**.
-
-<!-- VERIFY: whether The Forge accepts a personal Module Shelf manifest link through its manifest install (Bazaar "Install via Manifest" or Foundry's own Setup screen on The Forge), and the exact menu names. Unconfirmed; replace step 3 with the real path, and add screenshots, once tested. -->
+3. On The Forge, open the **Bazaar** and click **Install From Manifest** in the Toolbox on the left.
+4. Paste the link into **Enter the Manifest URL of the package to install**, turn off **Install from the Bazaar if the package is found**, then click **Install Module**.
+<!-- VERIFY: turning the Bazaar toggle off is a precaution so The Forge uses the personal link rather than any public Bazaar copy; not tested either way. -->
+5. Enable the module and **Ionrift Library** in your world under **Game Settings > Manage Modules**.
 
 Updates need an active membership.
 <!-- VERIFY: lapse behaviour of the personal manifest (cleanup-checklist F1) is not tested yet. -->
