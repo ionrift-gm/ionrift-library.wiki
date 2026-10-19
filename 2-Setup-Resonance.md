@@ -16,17 +16,13 @@ Install **Ionrift Resonance** from the Foundry VTT package manager.
 
 ---
 
-## Core SFX Pack
+## Sound sources
 
-Combat audio ships as a separate free **Core SFX Pack** download:
+Resonance does not include any sound files. Choose where sounds come from in **Audio Mode** (see below):
 
-1. Download the Core SFX Pack from the public post on the [Ionrift Patreon](https://patreon.com/ionrift).
-2. Unpack the archive so `overlay-manifest.json` resides in:
-   ```text
-   ionrift-data/overlays/ionrift-resonance/core/
-   ```
-3. Reload your Foundry world.
-4. Open **Audio Mode**, select **Ionrift Local SFX**, and apply the preset to link bindings to local audio files.
+- **Syrinscape**: streams from your own Syrinscape account, using your personal auth token.
+- **Local sound pack**: place a sound pack on disk under `ionrift-data/overlays/ionrift-resonance/`, reload the world, then select **Ionrift Local SFX** and apply the preset. Folder rules: [Content Packs](Content-Packs).
+- **Custom / Manual**: start from a blank configuration and set up your own sound sources. Bindings are tuned in [Resonance Calibration](3-Resonance-Calibration).
 
 ---
 

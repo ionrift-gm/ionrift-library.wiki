@@ -2,7 +2,7 @@
 
 Installation and configuration for Ionrift Cursewright.
 
-> **Cursewright is a Patreon module** available to [Ionrift Patreon](https://patreon.com/collection/2221410) subscribers. Download the module zip from the Patreon post, then install it with Foundry's Add-on Modules installer.
+> **Cursewright is a premium module** for [Ionrift Patreon](https://patreon.com/ionrift) members at Acolyte tier and above. It installs through Foundry's Add-on Modules with a personal link from the [Module Shelf](https://ionrift.cloud/module-shelf/). It is not in the public Foundry package browser.
 
 ## What Cursewright adds
 
@@ -33,12 +33,19 @@ Cursewright adds escalation, activation, and narration:
 
 ## Installation
 
-1. Download the Cursewright module zip from the [Patreon collection](https://patreon.com/collection/2221410).
-2. In Foundry Setup (or the host dashboard), open **Add-on Modules > Install Module**.
-3. Choose **Install from file** / import the zip (on The Forge, use the Import Wizard).
-4. Enable **Ionrift Cursewright** and **Ionrift Library** under **Game Settings > Manage Modules**.
+1. Install the free **Ionrift Library** module from Foundry's package browser if you don't have it.
+2. Go to the [Module Shelf](https://ionrift.cloud/module-shelf/) and click **Connect Patreon**.
+3. Next to Cursewright, click **Copy Foundry install link**.
+4. In Foundry Setup, open **Add-on Modules > Install Module**, paste the link into the **Manifest URL** field at the bottom and click **Install**.
+5. Enable **Ionrift Cursewright** and **Ionrift Library** under **Game Settings > Manage Modules**.
 
-Optional curse archetype overlays unzip into `ionrift-data/overlays/ionrift-cursewright/...` after you download them from their Patreon post. See [Content & Sound Packs](Content-Packs).
+After that, updates show up through Foundry's normal update check. Updates need an active membership.
+<!-- VERIFY: lapse behaviour of the personal manifest (cleanup-checklist F1) is not tested yet. -->
+
+The install link is personal to you, so please keep it to yourself. Copying a fresh link replaces the previous one for that module.
+<!-- VERIFY: does the previous link stop working as soon as a new one is copied? If so, add "update the link in Foundry if you copy a new one". (install-guide-draft verify item 1) -->
+
+Optional curse archetype overlays unzip into `ionrift-data/overlays/ionrift-cursewright/...`. See [Content Packs](Content-Packs).
 
 Forge walkthrough: [Installing on The Forge](Installing-on-The-Forge).
 
@@ -155,5 +162,6 @@ Cursewright adds its own recipe compendium, but cache generation is handled by *
 ## Support
 
 - [Discord](https://discord.gg/vFGXf7Fncj) - Bug reports, questions, feature requests
-- [Patreon](https://patreon.com/collection/2221410) - Dev updates and EA builds
+- [Patreon](https://patreon.com/ionrift) - Dev updates
+- [Module Shelf](https://ionrift.cloud/module-shelf/) - Install link for Cursewright
 - [Ionrift Wiki home](Home) - Guides for all Ionrift modules

@@ -127,5 +127,5 @@ Feel free to share terrain JSON in **#community-packs** on the [Ionrift Discord]
 
 - [Setup: Quartermaster](10-Setup-Quartermaster)
 - [Setup: Respite](6-Setup-Respite)
-- [Content & Sound Packs](Content-Packs)
+- [Content Packs](Content-Packs)
 - [Homebrew Recipes](12-Homebrew-Recipes)

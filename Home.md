@@ -4,7 +4,7 @@
 
 ### Core & Infrastructure
 - **[Setup: Core Library](1-Setup-Core-Library)**: Installation, Settings, and Tooling
-- **[Content & Sound Packs](Content-Packs)**: Browser download, unzip paths, and public pack URLs
+- **[Content Packs](Content-Packs)**: Pack folder layout, updates, and removal
 
 ### Resonance (Combat Sounds)
 - **[Setup: Resonance](2-Setup-Resonance)**: Sound Configuration and Audio Mode
@@ -18,7 +18,7 @@
 - **[Cooking and Meals](9-Cooking-and-Meals)**: Recipes, feasts, Well Fed buffs, provisions auditor, and cold storage
 - **[Cooking Recipes & Meal Buffs](Cooking-Recipes-and-Meal-Buffs)**: Reference catalogue of campfire recipes, ingredients, and Well Fed buffs
 - **[Homebrew Recipes](12-Homebrew-Recipes)**: GM recipe editor, custom outputs, and JSON import
-- **[Art Packs](Art-Packs)**: Core Art and themed packs via download and unzip
+- **[Art Packs](Art-Packs)**: Folder layout and image specs for your own terrain and station art
 
 ### Monstrous Feast (Monster Cooking)
 - **[Setup: Monstrous Feast](13-Setup-Monstrous-Feast)**: Installation, settings, and first run
@@ -32,13 +32,12 @@
 ### Cursewright (Cursed Items) ✦
 - **[Setup: Cursewright](11-Setup-Cursewright)**: Installation and cursed item lifecycle
 
-### Quiz Night (Live Quizzes) ✦
+### Quiz Night (Live Quizzes)
 - **[Setup: Quiz Night](16-Setup-Quiz-Night)**: Installation, editor, prizes, and settings
 - **[Running a quiz](17-Quiz-Night-Running)**: Live flow, marking, and ceremony
 
-### Patreon & The Forge
-- **[Installing on The Forge](Installing-on-The-Forge)**: Module zips and overlay folders on Forge
-- **[Early Access on The Forge](Early-Access-on-The-Forge)**: Patreon module zip through the Forge Import Wizard
+### Patreon Modules & The Forge
+- **[Installing on The Forge](Installing-on-The-Forge)**: Module Shelf install links and pack folders on The Forge
 
 ### Voice (Proximity Audio) ✦
 - **[Setup: Voice](19-Setup-Voice)**: Installation, Discord bridge, shouting, whispers, and acoustics
@@ -56,12 +55,12 @@
 | [Ionrift Respite](https://github.com/ionrift-gm/ionrift-respite) | Structured rest phases |
 | [Ionrift Monstrous Feast](https://github.com/ionrift-gm/ionrift-monstrous-feast) | Butcher and cook slain creatures |
 | [Ionrift Quartermaster](https://github.com/ionrift-gm/ionrift-quartermaster) | Terrain-aware loot generation |
-| [Ionrift Cursewright](https://patreon.com/collection/2221410) | Cursed items and homebrew author ✦ |
-| [Ionrift Quiz Night](https://ionrift.cloud/module-shelf/) | Live campaign quizzes ✦ |
+| [Ionrift Cursewright](https://ionrift.cloud/module-shelf/) | Cursed items and homebrew author ✦ |
+| [Ionrift Quiz Night](https://github.com/ionrift-gm/ionrift-quiz-night) | Live campaign quizzes |
 | [Ionrift Animator](https://github.com/ionrift-gm/ionrift-daggerheart-animator) | Daggerheart attack animations |
 | [Ionrift Waterline](https://github.com/ionrift-gm/ionrift-waterline) | Animated water and region FX |
 
-✦ Patreon Early Access
+✦ Premium or Early Access for Patreon members: installs from the [Module Shelf](https://ionrift.cloud/module-shelf/)
 
 ## Support
 

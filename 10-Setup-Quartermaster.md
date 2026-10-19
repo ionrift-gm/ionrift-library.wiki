@@ -20,7 +20,8 @@ Installation and first-run configuration for Ionrift Quartermaster: loot generat
 
 ### Early Access
 
-EA builds are available to [Ionrift Patreon](https://patreon.com/ionrift) subscribers. See **[Early Access on The Forge](Early-Access-on-The-Forge)** for Forge-specific instructions, or use the manifest URL provided in the Patreon EA channel.
+Quartermaster is a free module, so most tables only need the public release above. Early Access builds of Ionrift modules, when there are any, install with a personal link from the [Module Shelf](https://ionrift.cloud/module-shelf/). On The Forge, see **[Installing on The Forge](Installing-on-The-Forge)**.
+<!-- VERIFY: whether Quartermaster has any current Early Access build on the Module Shelf. The Shelf only lists Cursewright and Voice as premium today. If not, this section can go. -->
 
 ## Getting started
 

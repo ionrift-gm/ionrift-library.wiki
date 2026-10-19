@@ -1,14 +1,16 @@
 # Art Packs
 
-Replace Respite's placeholder terrain banners and station tokens with custom artwork. This page covers the ZIP structure, supported formats, and how to install or create your own art pack.
+Replace Respite's placeholder terrain banners and station tokens with your own artwork. This page covers the folder structure, supported formats, and how to install an art pack you have made or been given.
 
 ## Overview
 
-Art packs are ZIP files containing terrain images and station token art organized by environment. When unzipped into the Respite overlay folder, these images replace the default placeholder banners shown during each phase of the rest flow and the default station tokens deployed during camp setup.
+Art packs are folders (often shared as ZIP files) containing terrain images and station token art organized by environment. When placed in the Respite overlay folder, these images replace the default placeholder banners shown during each phase of the rest flow and the default station tokens deployed during camp setup.
 
-A free **Core Art Pack** is available from the [Ionrift Patreon](https://patreon.com/ionrift) (public post, no subscription required). Download the zip, unzip it into the Respite overlay folder, then reload the world.
+Respite itself ships no art. Without an art pack it uses placeholder banners and Foundry core icons.
 
 ## File structure
+
+<!-- VERIFY: check this layout against Respite's ArtOverlayCatalog.js before publishing. The code probes `data/terrains` or `art/terrains` for banners, `art/tokens` or `assets/tokens` for station tokens, and reads an optional `art-manifest.json`. It does not look in `stations/`. -->
 
 ```
 my-art-pack.zip
@@ -65,22 +67,22 @@ You do not need to include every terrain. The module falls back to the default p
 | File size | Keep individual files under 500KB for fast loading. |
 | Station tokens | Square, 200×200px minimum. `.webp` works well. |
 
-## Installing the free Core Art Pack
+## Installing an art pack
 
-1. Download the zip from the [Ionrift Patreon](https://patreon.com/ionrift) Core Art post.
-2. Unzip it so `overlay-manifest.json` sits in:
+1. Give the pack its own folder under the Respite overlay folder, for example:
 
 ```text
-ionrift-data/overlays/ionrift-respite/core/
+ionrift-data/overlays/ionrift-respite/my-art/
 ```
 
+2. Unzip or copy the pack into that folder.
 3. Reload the world.
 
-Themed art packs (Frost & Stone, Dust & Bone, Cooking Art) use the same steps with their own folder. Full list: [Content & Sound Packs](Content-Packs).
+General folder rules for all packs: [Content Packs](Content-Packs).
 
 ## Replacing an existing pack
 
-Download the newer zip, replace the files in the same overlay folder, then reload. Only one Core art overlay belongs in the `core/` slot.
+Replace the files in the same overlay folder, then reload.
 
 ## Uninstalling
 

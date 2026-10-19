@@ -1,23 +1,36 @@
 # Installing Ionrift Modules on The Forge
 
-The Forge does not allow modules to self-install from inside a running world. Module zips go through The Forge **Import Wizard**. Content packs are unzipped into the Foundry Data tree (`ionrift-data/overlays/...`), not installed as modules.
+On The Forge, modules and content packs take different routes. Modules install through Foundry with a manifest link. Content packs are folders you place in the Data tree (`ionrift-data/overlays/...`); they are not installed as modules.
 
 ---
 
-## Installing premium / early-access modules
+## Free modules
 
-1. Download the module zip from its Patreon post.
-2. On [forge-vtt.com](https://forge-vtt.com), open **My Foundry → Summon Import Wizard**.
-3. Select the **ZIP File** tab, browse to the download, click **Analyze**.
-4. Restart your Forge server, then enable the module in **Manage Modules**.
-
-Step-by-step screenshots: [Early Access on The Forge](Early-Access-on-The-Forge).
+Install free Ionrift modules from the Forge Bazaar, or with the manifest URL from the module's setup page, the same as any other Foundry module.
 
 ---
 
-## Installing content packs (art, SFX, cooking, loot overlays)
+## Premium and Early Access modules
 
-Content packs are not Foundry modules. Place them under Data:
+Premium and Early Access modules (Cursewright, Voice) install with a personal link from the [Module Shelf](https://ionrift.cloud/module-shelf/), for Patreon members at Acolyte tier and above.
+
+1. Go to the [Module Shelf](https://ionrift.cloud/module-shelf/) and click **Connect Patreon**.
+2. Next to the module you want, click **Copy Foundry install link**.
+3. Paste the link into The Forge's manifest install and install the module.
+4. Enable the module and **Ionrift Library** in your world under **Game Settings > Manage Modules**.
+
+<!-- VERIFY: whether The Forge accepts a personal Module Shelf manifest link through its manifest install (Bazaar "Install via Manifest" or Foundry's own Setup screen on The Forge), and the exact menu names. Unconfirmed; replace step 3 with the real path, and add screenshots, once tested. -->
+
+Updates need an active membership.
+<!-- VERIFY: lapse behaviour of the personal manifest (cleanup-checklist F1) is not tested yet. -->
+
+Module zips from Patreon posts and the Forge Import Wizard are no longer the install route for Ionrift modules.
+
+---
+
+## Installing content packs
+
+Content packs are not Foundry modules. They are folders you place under Data:
 
 ```text
 ionrift-data/overlays/{moduleId}/{sublayer}/
@@ -25,12 +38,13 @@ ionrift-data/overlays/{moduleId}/{sublayer}/
 
 On The Forge:
 
-1. Download the pack zip (public URL or Patreon attachment).
-2. Extract it locally so you can see `overlay-manifest.json` at the pack root.
-3. Upload that folder tree into your Forge Data / Assets path under `ionrift-data/overlays/...`.
-4. Reload the world (restart the server if the files do not appear yet).
+1. Extract the pack on your computer so you can see `overlay-manifest.json` at the pack root.
+2. Upload that folder tree into your Forge **Assets Library** under `ionrift-data/overlays/...`.
+3. Reload the world (restart the server if the files do not appear yet).
 
-Public Free URLs and folder names: [Content & Sound Packs](Content-Packs). Art details: [Art Packs](Art-Packs). Resonance SFX: [Setup: Resonance](2-Setup-Resonance).
+<!-- VERIFY: whether the Forge Assets Library can take a whole folder tree in one upload, or folders have to be created by hand first. -->
+
+Folder names and general pack rules: [Content Packs](Content-Packs).
 
 ---
 
@@ -38,7 +52,7 @@ Public Free URLs and folder names: [Content & Sound Packs](Content-Packs). Art d
 
 | Issue | Solution |
 |---|---|
-| Module not appearing after import | **Restart your Forge server.** Foundry only discovers new modules on startup |
+| Module not appearing after install | **Restart your Forge server.** Foundry only discovers new modules on startup |
 | Overlay pack not loading | Confirm `overlay-manifest.json` is directly inside the sublayer folder, then reload |
 | Sound pack shows 0 bindings | Update Resonance, then re-apply the Ionrift SFX preset in Audio Mode |
 

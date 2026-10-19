@@ -1,53 +1,39 @@
-# Content & Sound Packs
+# Content Packs
 
-Ionrift content packs are zip files. Download them in a browser, unzip them into the Foundry Data folder, then reload the world. There is no in-Foundry pack installer and no Patreon connection panel in Library.
+Content packs are folders of extra data that Ionrift modules read from your Foundry Data folder. Nothing installs them from inside Foundry, and Ionrift Library no longer fetches packs when you connect Patreon in its settings. That stopped in July 2026.
 
-## How it works
+Packs add to the modules you already run, so the matching module needs to be installed and enabled.
 
-1. Download the pack zip from its Patreon post.
-2. Unzip it so `overlay-manifest.json` sits directly in the target folder below.
-3. Reload the world.
+## Where packs go
 
-Target folders live under your Foundry **Data** directory:
+Every pack lives under your Foundry **Data** directory, next to `modules` and `worlds`:
 
 ```text
 ionrift-data/overlays/{moduleId}/{sublayer}/
 ```
 
-Examples:
+Each pack goes into its own sublayer folder, so that `overlay-manifest.json` sits directly inside it.
 
-| Pack | Folder |
-|------|--------|
-| Respite Core Art | `ionrift-data/overlays/ionrift-respite/core/` |
-| Wanderer's | `ionrift-data/overlays/ionrift-respite/wanderers/` |
-| Frost & Stone (Respite) | `ionrift-data/overlays/ionrift-respite/frost-stone/` |
-| Cooking | `ionrift-data/overlays/ionrift-respite/cooking/` |
-| Cooking Art | `ionrift-data/overlays/ionrift-respite/cooking-art/` |
-| Dust & Bone (Respite) | `ionrift-data/overlays/ionrift-respite/bone-dust/` |
-| Resonance Core SFX | `ionrift-data/overlays/ionrift-resonance/core/` |
-| Quartermaster Core | `ionrift-data/overlays/ionrift-quartermaster/core/` |
-| QM Frost & Stone | `ionrift-data/overlays/ionrift-quartermaster/frost-stone/` |
-| QM Bone & Dust | `ionrift-data/overlays/ionrift-quartermaster/bone-dust/` |
+| Module | Pack folder |
+|--------|-------------|
+| Respite | `ionrift-data/overlays/ionrift-respite/` |
+| Quartermaster | `ionrift-data/overlays/ionrift-quartermaster/` |
+| Resonance | `ionrift-data/overlays/ionrift-resonance/` |
+| Cursewright | `ionrift-data/overlays/ionrift-cursewright/` |
 
-Self-hosted: unzip into the same `Data` folder Foundry uses for worlds and modules. On The Forge, place the same folder tree through the Assets Library / file browser, then restart or reload the world. See [Installing on The Forge](Installing-on-The-Forge).
-
-## Getting packs
-
-Free packs are available from their matching [Ionrift Patreon](https://patreon.com/ionrift) posts. Download the zip from the post, use the folder table above, then reload the world.
-
-## Patreon-gated packs
-
-Paid overlays (for example Craft Professions, Cursewright archetype overlays) stay on their gated Patreon posts as zip attachments. Download from the post, then unzip into the folder named on that post.
-
-Premium **modules** (Cursewright) are module zips. Install those with Foundry's **Add-on Modules** installer, not into `ionrift-data/overlays/`. Monstrous Feast installs from its public GitHub release.
+Self-hosted: unzip into the same `Data` folder Foundry uses for worlds and modules. Hosted servers: place the same folder tree through your host's file manager. On The Forge, see [Installing on The Forge](Installing-on-The-Forge).
 
 ## Updating a pack
 
-Download the newer zip, replace the files in the same overlay folder, then reload the world.
+Unzip the newer version over the same folder, then reload the world.
 
 ## Removing a pack
 
-Delete that overlay folder under `ionrift-data/overlays/`, then reload. Art and data from that pack stop loading.
+Delete that pack's folder under `ionrift-data/overlays/`, then reload. Data and art from that pack stop loading.
+
+## Modules are separate
+
+Premium and Early Access **modules** (Cursewright, Voice) are not packs. They install through Foundry's **Add-on Modules** with a personal link from the [Module Shelf](https://ionrift.cloud/module-shelf/). See [Setup: Cursewright](11-Setup-Cursewright) and [Setup: Voice](19-Setup-Voice). Free modules install from Foundry's package browser or their GitHub manifest.
 
 ## Custom Event Imports (Respite)
 
@@ -63,9 +49,10 @@ Custom terrains created from event imports are **rest events only**. Travel, for
 
 ### Authoring Kit (free)
 
-The **Respite Authoring Kit** on Patreon includes the event schema reference, a step-by-step authoring guide, and two importable example JSON packs (skill check and ambient). It covers standard rest events; disaster events and full terrain overlay authoring are documented separately.
+The **Respite Authoring Kit** includes the event schema reference, a step-by-step authoring guide, and two importable example JSON packs (skill check and ambient). It covers standard rest events; disaster events and full terrain overlay authoring are documented separately.
 
 Get the [Respite Authoring Kit on Patreon](https://www.patreon.com/posts/respite-kit-your-154855569).
+<!-- VERIFY: where the Authoring Kit lives now. It is not in the Overlay Shelf catalogue, and its old direct download link returns 404 (outdated-posts-audit #11). Replace this link once that is settled. -->
 
 Feel free to share event packs in **#community-packs** on the [Ionrift Discord](https://discord.gg/vFGXf7Fncj).
 
@@ -76,3 +63,5 @@ Many features expand from installed packs:
 - **Respite Terrains**: A terrain overlay (for example Ruins, Catacombs, Arctic) registers environments in the rest setup dropdown.
 - **Quartermaster Loot**: Gemstones, treasure, and terrain-specific containers feed the Loot Cache generator.
 - **Resonance Sounds**: Sound packs on disk merge bindings with the active sound set after you apply the SFX preset in Resonance.
+
+Questions: [Discord](https://discord.gg/vFGXf7Fncj).

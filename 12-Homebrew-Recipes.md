@@ -178,7 +178,7 @@ Invalid entries are dropped on import. Each profession is capped at 20 recipes.
 
 ## Content packs and homebrew
 
-Homebrew authoring is separate from Patreon content packs:
+Homebrew authoring is separate from content packs:
 
 - **Homebrew editor**: included with Respite, stored in world settings
 - **Core Cooking Pack and Profession packs**: optional overlays that add official recipes and items

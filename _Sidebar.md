@@ -1,7 +1,7 @@
 ### Core & Infrastructure
 * **[Home](Home)**
 * **[Setup: Core Library](1-Setup-Core-Library)**
-* **[Content & Sound Packs](Content-Packs)**
+* **[Content Packs](Content-Packs)**
 * **[Custom Terrains](18-Custom-Terrains)**
 
 ### Resonance (Audio)
@@ -37,4 +37,3 @@
 
 ### Platforms
 * **[Installing on The Forge](Installing-on-The-Forge)**
-* **[Early Access on The Forge](Early-Access-on-The-Forge)**
