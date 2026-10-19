@@ -11,17 +11,10 @@ Installation and first-run configuration for Ionrift Quartermaster: loot generat
 
 ## Installation
 
-### Public Release
-
 1. In Foundry, go to **Add-on Modules > Install Module**.
 2. Search for **Ionrift Quartermaster**, or paste the manifest URL:
    `https://github.com/ionrift-gm/ionrift-quartermaster/releases/latest/download/module.json`
 3. Click **Install**. Enable the module in your world under **Game Settings > Manage Modules**.
-
-### Early Access
-
-Quartermaster is a free module, so most tables only need the public release above. Early Access builds of Ionrift modules, when there are any, install with a personal link from the [Module Shelf](https://ionrift.cloud/module-shelf/). On The Forge, see **[Installing on The Forge](Installing-on-The-Forge)**.
-<!-- VERIFY: whether Quartermaster has any current Early Access build on the Module Shelf. The Shelf only lists Cursewright and Voice as premium today. If not, this section can go. -->
 
 ## Getting started
 
