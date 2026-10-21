@@ -29,7 +29,7 @@ The editor lists saved recipes on the left and shows the selected recipe on the 
 
 Each profession supports up to **20 custom recipes**.
 
-Drinks and water crafts belong under **Brewing** when Craft Professions Pack (or another pack that registers brewing) is enabled. Cooking stays for meals.
+Drinks and water crafts belong under **Brewing** when a pack that registers brewing is enabled. Cooking stays for meals.
 
 ## Standard and ambitious outputs
 
@@ -181,7 +181,7 @@ Invalid entries are dropped on import. Each profession is capped at 20 recipes.
 Homebrew authoring is separate from content packs:
 
 - **Homebrew editor**: included with Respite, stored in world settings
-- **Core Cooking Pack and Profession packs**: optional overlays that add official recipes and items
+- **Content packs**: optional overlays on disk that add recipes and items
 
 When a content pack is installed, its recipes and your custom recipes share the same crafting UI. Reuse a pack recipe id to override it. Use a new id to add alongside.
 
@@ -191,9 +191,9 @@ There is no separate resource editor. Place items in the **Respite Custom Items*
 
 Recipe ingredients reference those items by name.
 
-## Related guides
+## Related
 
-- [Cooking and Meals](9-Cooking-and-Meals) - crafting during rest, feasts, rations, Well Fed
-- [Cooking Recipes & Meal Buffs](Cooking-Recipes-and-Meal-Buffs) - Complete reference of campfire recipes, ingredients, and Well Fed buffs
-- [Camp and Stations](8-Camp-and-Stations) - campfire and workbench placement
-- [Content Packs](Content-Packs) - official recipe and item overlays
+- [Cooking and Meals](9-Cooking-and-Meals): crafting during rest, feasts, rations, Well Fed
+- [Cooking Recipes & Meal Buffs](Cooking-Recipes-and-Meal-Buffs): complete reference of campfire recipes, ingredients, and Well Fed buffs
+- [Camp and Stations](8-Camp-and-Stations): campfire and workbench placement
+- [Content Packs](Content-Packs): recipe and item overlays

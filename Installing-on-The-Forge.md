@@ -14,17 +14,14 @@ Install free Ionrift modules from the Forge Bazaar, or with the manifest URL fro
 
 Premium and Early Access modules (Cursewright, Voice) install with a personal link from the [Module Shelf](https://ionrift.cloud/module-shelf/), for Patreon members at Acolyte tier and above.
 
-1. Go to the [Module Shelf](https://ionrift.cloud/module-shelf/) and click **Connect Patreon**.
-2. Next to the module you want, click **Copy Foundry install link**.
-3. On The Forge, open the **Bazaar** and click **Install From Manifest** in the Toolbox on the left.
-4. Paste the link into **Enter the Manifest URL of the package to install**, turn off **Install from the Bazaar if the package is found**, then click **Install Module**.
-<!-- VERIFY: turning the Bazaar toggle off is a precaution so The Forge uses the personal link rather than any public Bazaar copy; not tested either way. -->
-5. Enable the module and **Ionrift Library** in your world under **Game Settings > Manage Modules**.
+1. Install **Ionrift Library** from the Forge **Bazaar** if you do not have it yet.
+2. Go to the [Module Shelf](https://ionrift.cloud/module-shelf/) and click **Connect Patreon**.
+3. Next to the module you want, click **Copy Foundry install link**.
+4. On The Forge, open the **Bazaar** and click **Install From Manifest** in the Toolbox on the left.
+5. Paste the link into **Enter the Manifest URL of the package to install**, turn off **Install from the Bazaar if the package is found**, then click **Install Module**.
+6. Launch your world on The Forge and enable the module and **Ionrift Library** under **Game Settings > Manage Modules**.
 
 Updates need an active membership.
-<!-- VERIFY: lapse behaviour of the personal manifest (cleanup-checklist F1) is not tested yet. -->
-
-Module zips from Patreon posts and the Forge Import Wizard are no longer the install route for Ionrift modules.
 
 ---
 
@@ -33,16 +30,14 @@ Module zips from Patreon posts and the Forge Import Wizard are no longer the ins
 Content packs are not Foundry modules. They are folders you place under Data:
 
 ```text
-ionrift-data/overlays/{moduleId}/{sublayer}/
+ionrift-data/overlays/{moduleId}/{pack-folder}/
 ```
 
 On The Forge:
 
 1. Extract the pack on your computer so you can see `overlay-manifest.json` at the pack root.
-2. Upload that folder tree into your Forge **Assets Library** under `ionrift-data/overlays/...`.
+2. In **My Foundry > Assets Library**, create `ionrift-data/overlays/{moduleId}/` (if it does not exist yet) and upload the extracted `{pack-folder}` subfolder into it.
 3. Reload the world (restart the server if the files do not appear yet).
-
-<!-- VERIFY: whether the Forge Assets Library can take a whole folder tree in one upload, or folders have to be created by hand first. -->
 
 Folder names and general pack rules: [Content Packs](Content-Packs).
 
@@ -53,7 +48,7 @@ Folder names and general pack rules: [Content Packs](Content-Packs).
 | Issue | Solution |
 |---|---|
 | Module not appearing after install | **Restart your Forge server.** Foundry only discovers new modules on startup |
-| Overlay pack not loading | Confirm `overlay-manifest.json` is directly inside the sublayer folder, then reload |
+| Overlay pack not loading | Confirm `overlay-manifest.json` is directly inside the pack subfolder, then reload |
 | Sound pack shows 0 bindings | Update Resonance, then re-apply the Ionrift SFX preset in Audio Mode |
 
 ---

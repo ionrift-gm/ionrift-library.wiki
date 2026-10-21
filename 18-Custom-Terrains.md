@@ -1,12 +1,12 @@
 # Custom Terrains
 
-Import terrain JSON to add locations for Quartermaster, Respite, and other Ionrift modules. A custom terrain appears in every module's environment picker after one import.
+Import terrain JSON to add custom locations and environments. A custom terrain appears in Quartermaster and Respite pickers after one import.
 
 For cache generation and loot pools, see **[Setup: Quartermaster](10-Setup-Quartermaster)**. For rest environments, see **[Setup: Respite](6-Setup-Respite)**.
 
 ## How it works
 
-Open **Game Settings > Ionrift Library** and click **Manage Terrains**. The panel shows any imported terrains and an **Import Terrain** button.
+Open **Game Settings > Module Settings > Ionrift Library** and click **Manage Terrains**. The panel shows any imported terrains and an **Import Terrain** button.
 
 1. Click **Import Terrain**.
 2. Select a `.json` file.
@@ -123,7 +123,7 @@ Export your JSON by copying the file. Import by selecting it in another world's 
 
 Feel free to share terrain JSON in **#community-packs** on the [Ionrift Discord](https://discord.gg/vFGXf7Fncj).
 
-## Related guides
+## Related
 
 - [Setup: Quartermaster](10-Setup-Quartermaster)
 - [Setup: Respite](6-Setup-Respite)

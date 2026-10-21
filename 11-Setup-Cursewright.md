@@ -29,21 +29,19 @@ Cursewright adds escalation, activation, and narration:
 - Foundry VTT v12+
 - DnD 5e system
 - [Ionrift Library](https://github.com/ionrift-gm/ionrift-library) v2.0.0+ (required)
-- [Ionrift Quartermaster](https://github.com/ionrift-gm/ionrift-quartermaster) v1.3.0+ (recommended, provides cache generation and the masking infrastructure)
+- [Ionrift Quartermaster](https://github.com/ionrift-gm/ionrift-quartermaster) v1.3.0+ (optional; provides cache generation and item masking)
 
 ## Installation
 
-1. Install the free **Ionrift Library** module from Foundry's package browser if you don't have it.
+1. In Foundry Setup, open **Add-on Modules > Install Module** and install **Ionrift Library** if you do not have it yet.
 2. Go to the [Module Shelf](https://ionrift.cloud/module-shelf/) and click **Connect Patreon**.
 3. Next to Cursewright, click **Copy Foundry install link**.
 4. In Foundry Setup, open **Add-on Modules > Install Module**, paste the link into the **Manifest URL** field at the bottom and click **Install**.
-5. Enable **Ionrift Cursewright** and **Ionrift Library** under **Game Settings > Manage Modules**.
+5. Launch your world and enable **Ionrift Cursewright** and **Ionrift Library** under **Game Settings > Manage Modules**.
 
 After that, updates show up through Foundry's normal update check. Updates need an active membership.
-<!-- VERIFY: lapse behaviour of the personal manifest (cleanup-checklist F1) is not tested yet. -->
 
-The install link is personal to you, so please keep it to yourself. Copying a fresh link replaces the previous one for that module.
-<!-- VERIFY: does the previous link stop working as soon as a new one is copied? If so, add "update the link in Foundry if you copy a new one". (install-guide-draft verify item 1) -->
+The install link is personal to you, so please keep it to yourself. Copying a fresh link replaces the previous one for that module. Update the link in Foundry if you copy a new one.
 
 Optional curse archetype overlays unzip into `ionrift-data/overlays/ionrift-cursewright/...`. See [Content Packs](Content-Packs).
 
@@ -68,7 +66,7 @@ Cursewright tracks how the player uses the cursed item. Each use (attack roll, s
 > *"For a moment, the sword felt heavier than it should."*
 > *"A faint ringing in your ears. It fades, but slowly."*
 
-<img src="images/cursewright/cw-escalation-hint.png" alt="Escalation notification — Oathcleaver at Stage 15 of 60 with GM narrative text" width="480" />
+<img src="images/cursewright/cw-escalation-hint.png" alt="Escalation notification: Oathcleaver at Stage 15 of 60 with GM narrative text" width="480" />
 
 The GM receives private notifications tracking the escalation progress. When the threshold is reached, the activation dialog appears.
 
@@ -76,11 +74,11 @@ The GM receives private notifications tracking the escalation progress. When the
 
 When an item is ready to activate, the GM sees a dialog with three choices:
 
-<img src="images/cursewright/cw-activation-dialog.png" alt="Activation dialog — Gauntlets of Ogre Power showing curse effects with Apply & Narrate, Silent Activate, and Cancel" width="500" />
+<img src="images/cursewright/cw-activation-dialog.png" alt="Activation dialog: Gauntlets of Ogre Power showing curse effects with Apply & Narrate, Silent Activate, and Cancel" width="500" />
 
-- **Apply & Narrate** - Activates the curse and sends a chat narration.
-- **Silent Activate** - Activates the curse with no chat message.
-- **Cancel** - Dismisses the dialog. The curse will prompt again after further use.
+- **Apply & Narrate**: Activates the curse and sends a chat narration.
+- **Silent Activate**: Activates the curse with no chat message.
+- **Cancel**: Dismisses the dialog. The curse will prompt again after further use.
 
 ### Sticky guards
 
@@ -115,33 +113,33 @@ Feel free to share cursed-item homebrew in **#community-packs** on the [Ionrift 
 The Curse Registry Panel gives the GM a campaign-wide view of all active curses. There are two ways to open it:
 
 1. From Quartermaster's **Cursed Pool** tab, click the **Curse Tracker** button (top-right).
-2. From **Module Settings → Ionrift Cursewright**, click **Manage Curses**.
+2. From **Game Settings > Module Settings > Ionrift Cursewright**, click **Manage Curses**.
 
 <img src="images/cursewright/cw-curse-registry-access.png" alt="Curse Tracker button in the Cursed Pool tab of Quartermaster" width="420" />
 
 The panel shows tracked curses with full detail: item name, curse type, current exposure, phase progression, and escalation narrative.
 
-<img src="images/cursewright/cw-curse-registry-panel.png" alt="Tracked Curses panel — Gauntlets of Ogre Power and Oathcleaver with exposure meters and action buttons" width="700" />
+<img src="images/cursewright/cw-curse-registry-panel.png" alt="Tracked Curses panel: Gauntlets of Ogre Power and Oathcleaver with exposure meters and action buttons" width="700" />
 
 For each tracked curse, you can:
-- **Activate** - trigger the curse immediately
-- **Whisper** - send an escalation hint to the player
-- **Reference** - open the GM reference journal entry
+- **Activate**: trigger the curse immediately
+- **Whisper**: send an escalation hint to the player
+- **Reference**: open the GM reference journal entry
 - Browse the **Infected Stacks** tab to see poisoned item counts across inventories
 
 ## Module settings
 
 Cursewright settings are under **Game Settings > Module Settings > Ionrift Cursewright** (GM only).
 
-<img src="images/cursewright/cw-settings-v2.png" alt="Cursewright module settings — Manage Curses, Author Curse, curse badge toggle, Compulsion Automation, and Get Support" width="700" />
+<img src="images/cursewright/cw-settings-v2.png" alt="Cursewright module settings: Manage Curses, Author Curse, curse badge toggle, Compulsion Automation, and Get Support" width="700" />
 
 | Setting | What it does |
 |---------|-------------|
-| Cursed Items → Manage Curses | Opens the Curse Registry Panel |
+| Cursed Items > Manage Curses | Opens the Curse Registry Panel |
 | Author Curse | Opens the Curse Author tool to homebrew cursed items from archetype templates |
 | Show Curse Badge on Inventory Items | Displays a small GM-only skull badge on cursed item icons. Players never see this. |
-| Compulsion Automation Default | Controls how far Oathcleaver and similar compulsion curses automate rolls. **Ask**: GM confirms each strike with sticky auto-confirm. **GM Confirm**: prompts before each forced action. **Auto**: full automation (legacy). |
-| Get Support → Join Discord | Direct link to the Ionrift Discord |
+| Compulsion Automation Default | Controls how far Oathcleaver and similar compulsion curses automate rolls. **Ask**: GM confirms each strike with sticky auto-confirm. **GM Confirm**: prompts before each forced action. **Auto**: rolls automatically without prompting (legacy). |
+| Get Support > Join Discord | Direct link to the Ionrift Discord |
 
 ## Troubleshooting
 
@@ -156,12 +154,12 @@ Cursewright settings are under **Game Settings > Module Settings > Ionrift Curse
 Cursewright adds its own recipe compendium, but cache generation is handled by **Quartermaster**. Make sure:
 1. Quartermaster v1.3.0+ is installed and enabled.
 2. The **Cursed Item Pool** is turned on in Quartermaster's settings.
-3. CurseForge has been compiled (recipes must be compiled before they appear in the pool).
+3. Compendium Forge has been compiled (recipes must be compiled before they appear in the pool).
 
 
 ## Support
 
-- [Discord](https://discord.gg/vFGXf7Fncj) - Bug reports, questions, feature requests
-- [Patreon](https://patreon.com/ionrift) - Dev updates
-- [Module Shelf](https://ionrift.cloud/module-shelf/) - Install link for Cursewright
-- [Ionrift Wiki home](Home) - Guides for all Ionrift modules
+- [Discord](https://discord.gg/vFGXf7Fncj): Bug reports, questions, feature requests
+- [Patreon](https://patreon.com/ionrift): Dev updates
+- [Module Shelf](https://ionrift.cloud/module-shelf/): Install link for Cursewright
+- [Ionrift Wiki home](Home): Guides for all Ionrift modules

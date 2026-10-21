@@ -14,7 +14,7 @@
 * **[Respite Rest Flow](7-Respite-Rest-Flow)**
 * **[Camp and Stations](8-Camp-and-Stations)**
 * **[Cooking and Meals](9-Cooking-and-Meals)**
-* **[Cooking Recipes & Buffs](Cooking-Recipes-and-Meal-Buffs)**
+* **[Cooking Recipes & Meal Buffs](Cooking-Recipes-and-Meal-Buffs)**
 * **[Homebrew Recipes](12-Homebrew-Recipes)**
 * **[Art Packs](Art-Packs)**
 

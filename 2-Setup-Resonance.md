@@ -18,15 +18,15 @@ Install **Ionrift Resonance** from the Foundry VTT package manager.
 
 ## Sound sources
 
-Resonance does not include any sound files. Choose where sounds come from in **Audio Mode** (see below):
+Resonance does not include sound files. After enabling the module, open **Game Settings > Module Settings > Ionrift Resonance > Configure Audio Mode** to choose where sounds come from:
 
-- **Syrinscape**: streams from your own Syrinscape account, using your personal auth token.
-- **Local sound pack**: place a sound pack on disk under `ionrift-data/overlays/ionrift-resonance/`, reload the world, then select **Ionrift Local SFX** and apply the preset. Folder rules: [Content Packs](Content-Packs).
+- **Ionrift Local SFX**: reads a local sound pack placed under `ionrift-data/overlays/ionrift-resonance/{pack-folder}/`. After placing the pack, reload the world, select **Ionrift Local SFX**, and apply the preset. Folder rules: [Content Packs](Content-Packs).
+- **Syrinscape Web API**: streams from your own Syrinscape account using your personal auth token.
 - **Custom / Manual**: start from a blank configuration and set up your own sound sources. Bindings are tuned in [Resonance Calibration](3-Resonance-Calibration).
 
 ---
 
-## Module Settings
+## Module settings
 
 Access settings via **Game Settings > Module Settings > Ionrift Resonance**:
 
@@ -34,7 +34,7 @@ Access settings via **Game Settings > Module Settings > Ionrift Resonance**:
 
 | Setting | Purpose |
 |---|---|
-| **Audio Mode** | Select audio provider: Ionrift Local SFX, Syrinscape, or Custom / Manual. |
+| **Audio Mode** | Select audio provider: Ionrift Local SFX, Syrinscape Web API, or Custom / Manual. |
 | **Resonance Calibration** | Fine-tune sound bindings across combat events, weapon types, spells, and monsters. |
 | **Sound Preset Completeness** | Toggle between Core essentials or Full library bindings. |
 | **Enable Debug Logging** | Diagnostic console output for audio playback events. |
@@ -42,7 +42,7 @@ Access settings via **Game Settings > Module Settings > Ionrift Resonance**:
 
 ---
 
-## Audio Mode Configuration
+## Audio Mode configuration
 
 Click **Configure Audio Mode** from the Resonance settings header:
 
@@ -56,7 +56,7 @@ Click **Save Mode** to apply your selection.
 
 ---
 
-## Cross-Module Audio Integrations
+## Cross-module audio integrations
 
 Resonance automatically hooks into companion Ionrift modules when active:
 

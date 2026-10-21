@@ -42,8 +42,6 @@ ionrift-data/overlays/ionrift-respite/my-art/
 - Tokens go in `art/tokens/` (Respite also checks `assets/tokens/`).
 - You can include only banners, only tokens, or both.
 
-<!-- VERIFY: a hand-made pack with an empty `{}` overlay-manifest.json has not been tested in a live world. The code (ionrift-library 3.2.0 OverlayService.listInstalledSublayers) only needs the file to exist. -->
-
 ### Terrain banners
 
 Each terrain folder holds up to four images, one per rest phase. Names are fixed, lowercase, and `.png`:
@@ -103,14 +101,14 @@ To use your own folder names, add `art-manifest.json` next to `overlay-manifest.
 ```
 
 - `terrainBanners` and `stationTokens` point at the banner and token folders. File names inside them are the same as above.
-- `itemIcons` swaps the icons of Respite items. Removing the pack restores the originals. Keys are `recipe:<recipe id>`, `item:<item ref>` or `name:<item name>`.
+- `itemIcons` swaps the icons of Respite items. Removing the pack restores the originals. Keys are `recipe:<recipe id>`, `item:<item uuid or id>`, or `name:<item name>`.
 - `priority` decides which pack wins when two packs cover the same terrain or token. Higher wins. Packs without `art-manifest.json` rank below packs with one.
 
 ## Image specs
 
 | Property | Recommendation |
 |----------|---------------|
-| Banners | `.png`. Shown as a 120px-high strip across the window, cropped from the centre, so wide images work best. |
+| Banners | `.png`. Shown as a 120px-high strip across the window, cropped from the center, so wide images work best. |
 | Station tokens | `.webp`, square, 200×200px minimum. |
 | File size | Keep individual files under 500KB for fast loading. |
 

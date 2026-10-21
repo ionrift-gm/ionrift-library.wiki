@@ -16,7 +16,7 @@
 - **[Respite Rest Flow](7-Respite-Rest-Flow)**: Standard rests, 7-day Gritty Realism downtime, and Bivouac HUD
 - **[Camp and Stations](8-Camp-and-Stations)**: Scene placement, campfire interaction, and logistics
 - **[Cooking and Meals](9-Cooking-and-Meals)**: Recipes, feasts, Well Fed buffs, provisions auditor, and cold storage
-- **[Cooking Recipes & Meal Buffs](Cooking-Recipes-and-Meal-Buffs)**: Reference catalogue of campfire recipes, ingredients, and Well Fed buffs
+- **[Cooking Recipes & Meal Buffs](Cooking-Recipes-and-Meal-Buffs)**: Reference catalog of campfire recipes, ingredients, and Well Fed buffs
 - **[Homebrew Recipes](12-Homebrew-Recipes)**: GM recipe editor, custom outputs, and JSON import
 - **[Art Packs](Art-Packs)**: Folder layout and image specs for your own terrain and station art
 
@@ -34,7 +34,7 @@
 
 ### Quiz Night (Live Quizzes)
 - **[Setup: Quiz Night](16-Setup-Quiz-Night)**: Installation, editor, prizes, and settings
-- **[Running a quiz](17-Quiz-Night-Running)**: Live flow, marking, and ceremony
+- **[Running a Quiz](17-Quiz-Night-Running)**: Live flow, marking, and ceremony
 
 ### Patreon Modules & The Forge
 - **[Installing on The Forge](Installing-on-The-Forge)**: Module Shelf install links and pack folders on The Forge

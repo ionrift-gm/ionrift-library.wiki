@@ -1,6 +1,6 @@
 # Content Packs
 
-Content packs are folders of extra data that Ionrift modules read from your Foundry Data folder. Nothing installs them from inside Foundry, and Ionrift Library no longer fetches packs when you connect Patreon in its settings. That stopped in July 2026.
+Content packs are folders of extra data that Ionrift modules read from your Foundry **Data** folder. Unzip a pack into the overlay folder on disk, then reload the world.
 
 Packs add to the modules you already run, so the matching module needs to be installed and enabled.
 
@@ -9,19 +9,19 @@ Packs add to the modules you already run, so the matching module needs to be ins
 Every pack lives under your Foundry **Data** directory, next to `modules` and `worlds`:
 
 ```text
-ionrift-data/overlays/{moduleId}/{sublayer}/
+ionrift-data/overlays/{moduleId}/{pack-folder}/
 ```
 
-Each pack goes into its own sublayer folder, so that `overlay-manifest.json` sits directly inside it.
+Give each pack its own subfolder inside the module's overlay folder so that `overlay-manifest.json` sits directly inside `{pack-folder}/`:
 
 | Module | Pack folder |
 |--------|-------------|
-| Respite | `ionrift-data/overlays/ionrift-respite/` |
-| Quartermaster | `ionrift-data/overlays/ionrift-quartermaster/` |
-| Resonance | `ionrift-data/overlays/ionrift-resonance/` |
-| Cursewright | `ionrift-data/overlays/ionrift-cursewright/` |
+| Respite | `ionrift-data/overlays/ionrift-respite/{pack-folder}/` |
+| Quartermaster | `ionrift-data/overlays/ionrift-quartermaster/{pack-folder}/` |
+| Resonance | `ionrift-data/overlays/ionrift-resonance/{pack-folder}/` |
+| Cursewright | `ionrift-data/overlays/ionrift-cursewright/{pack-folder}/` |
 
-Self-hosted: unzip into the same `Data` folder Foundry uses for worlds and modules. Hosted servers: place the same folder tree through your host's file manager. On The Forge, see [Installing on The Forge](Installing-on-The-Forge).
+Self-hosted: unzip into the same Foundry **Data** folder that holds your `worlds` and `modules` folders. Hosted servers: upload the extracted pack folder through your host's file manager. On The Forge, see [Installing on The Forge](Installing-on-The-Forge).
 
 ## Updating a pack
 
@@ -35,7 +35,7 @@ Delete that pack's folder under `ionrift-data/overlays/`, then reload. Data and 
 
 Premium and Early Access **modules** (Cursewright, Voice) are not packs. They install through Foundry's **Add-on Modules** with a personal link from the [Module Shelf](https://ionrift.cloud/module-shelf/). See [Setup: Cursewright](11-Setup-Cursewright) and [Setup: Voice](19-Setup-Voice). Free modules install from Foundry's package browser or their GitHub manifest.
 
-## Custom Event Imports (Respite)
+## Custom event imports (Respite)
 
 GMs can import custom `.json` event packs directly into Respite:
 
@@ -47,16 +47,15 @@ Each event uses `terrainTags` to say where it can fire. If a tag is not in the s
 
 Custom terrains created from event imports are **rest events only**. Travel, forage, and hunt stay off for that tag. Those mechanics come from terrain overlay packs on disk, not from the event JSON import. For travel today, pick the closest built-in or installed terrain (for example **Dungeon** or **Catacombs** for underground travel-off rests).
 
-### Authoring Kit (free)
+### Authoring Kit
 
 The **Respite Authoring Kit** includes the event schema reference, a step-by-step authoring guide, and two importable example JSON packs (skill check and ambient). It covers standard rest events; disaster events and full terrain overlay authoring are documented separately.
 
 Get the [Respite Authoring Kit on Patreon](https://www.patreon.com/posts/respite-kit-your-154855569).
-<!-- VERIFY: where the Authoring Kit lives now. It is not in the Overlay Shelf catalogue, and its old direct download link returns 404 (outdated-posts-audit #11). Replace this link once that is settled. -->
 
 Feel free to share event packs in **#community-packs** on the [Ionrift Discord](https://discord.gg/vFGXf7Fncj).
 
-## Pack Dependencies & Terrain Plugins
+## What packs add
 
 Many features expand from installed packs:
 
