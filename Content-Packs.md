@@ -47,12 +47,6 @@ Each event uses `terrainTags` to say where it can fire. If a tag is not in the s
 
 Custom terrains created from event imports are **rest events only**. Travel, forage, and hunt stay off for that tag. Those mechanics come from terrain overlay packs on disk, not from the event JSON import. For travel today, pick the closest built-in or installed terrain (for example **Dungeon** or **Catacombs** for underground travel-off rests).
 
-### Authoring Kit
-
-The **Respite Authoring Kit** includes the event schema reference, a step-by-step authoring guide, and two importable example JSON packs (skill check and ambient). It covers standard rest events; disaster events and full terrain overlay authoring are documented separately.
-
-Get the [Respite Authoring Kit on Patreon](https://www.patreon.com/posts/respite-kit-your-154855569).
-
 Feel free to share event packs in **#community-packs** on the [Ionrift Discord](https://discord.gg/vFGXf7Fncj).
 
 ## What packs add
@@ -61,6 +55,6 @@ Many features expand from installed packs:
 
 - **Respite Terrains**: A terrain overlay (for example Ruins, Catacombs, Arctic) registers environments in the rest setup dropdown.
 - **Quartermaster Loot**: Gemstones, treasure, and terrain-specific containers feed the Loot Cache generator.
-- **Resonance Sounds**: Sound packs on disk merge bindings with the active sound set after you apply the SFX preset in Resonance.
+- **Resonance Sounds**: Sound packs on disk merge bindings with the active sound set after you apply your Resonance sound preset.
 
 Questions: [Discord](https://discord.gg/vFGXf7Fncj).

@@ -49,7 +49,7 @@ Folder names and general pack rules: [Content Packs](Content-Packs).
 |---|---|
 | Module not appearing after install | **Restart your Forge server.** Foundry only discovers new modules on startup |
 | Overlay pack not loading | Confirm `overlay-manifest.json` is directly inside the pack subfolder, then reload |
-| Sound pack shows 0 bindings | Update Resonance, then re-apply the Ionrift SFX preset in Audio Mode |
+| Sound pack shows 0 bindings | Update Resonance, then re-apply your Resonance sound preset in Audio Mode |
 
 ---
 
