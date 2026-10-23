@@ -43,7 +43,7 @@ GMs can import custom `.json` event packs directly into Respite:
 2. Open **Curate Event Pool** (or **Import Custom Events** where shown).
 3. Select your JSON file. Review the validation report, then save the event pool.
 
-Each event uses `terrainTags` to say where it can fire. If a tag is not in the shipped or installed overlay set (for example `underdark`), Respite registers it as a **custom terrain** in the environment dropdown. Rest events for that tag work normally.
+Each event uses `terrainTags` to say where it can fire. If a tag is not in the shipped or installed overlay set (for example `crystal-cavern`), Respite registers it as a **custom terrain** in the environment dropdown. Rest events for that tag work normally.
 
 Custom terrains created from event imports are **rest events only**. Travel, forage, and hunt stay off for that tag. Those mechanics come from terrain overlay packs on disk, not from the event JSON import. For travel today, pick the closest built-in or installed terrain (for example **Dungeon** or **Catacombs** for underground travel-off rests).
 

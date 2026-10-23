@@ -46,7 +46,7 @@ Meals flagged with **Well Fed** apply real ActiveEffects to the character sheet 
 | **Alpine Broth** | DC 11 SUR | Mountain, Arctic | 1x Fresh Meat, 1x Alpine Herbs, 2x Water | **Alpine Broth**: Advantage on next CON save. | **Fortified Alpine Broth**: Advantage on next CON save + `+@prof` Temp HP until Long Rest. | Food & Water.<br>Spoils in 3 rests. |
 | **Snowberry Jam** | DC 11 SUR | Arctic | 3x Snow Berries | **Snowberry Jam**: Resistance to **Cold** damage until Short Rest. | **Concentrated Snowberry Jam**: Resistance to **Cold** damage until Long Rest. | Food.<br>**Preserved** (shelf-stable). |
 | **Honey Cakes** | DC 11 SUR | Forest | 1x Wild Honeycomb, 1x Rations | **Honey Cakes**: `+@prof` Temp HP until Long Rest. | **Glazed Honey Cakes**: `+@prof + 1d4` Temp HP until Long Rest. | Food.<br>Spoils in 3 rests. |
-| **Glowcap Skillet** | DC 11 SUR | Swamp, Underdark | 1x Glowcap Mushroom, 2x Edible Mushrooms | **Glowcap Skillet**: Resistance to **Poison** damage until Short Rest. | **Luminous Mushroom Medley**: Resistance to **Poison** damage until Long Rest. | Food.<br>Spoils in 3 rests. |
+| **Glowcap Skillet** | DC 11 SUR | Swamp | 1x Glowcap Mushroom, 2x Edible Mushrooms | **Glowcap Skillet**: Resistance to **Poison** damage until Short Rest. | **Luminous Mushroom Medley**: Resistance to **Poison** damage until Long Rest. | Food.<br>Spoils in 3 rests. |
 | **Hearty Stew** *(Party Feast)* | DC 12 SUR | Any | 1x Rations, 1x Fresh Meat, 2x Water | **Hearty Stew**: `+@prof` Temp HP to the **whole party** until Long Rest. | **Rich Hunter's Stew**: `+@prof + 1d4` Temp HP to the **whole party** until Long Rest. | Feeds Whole Party.<br>Food & Water.<br>Spoils in 3 rests. |
 | **Forager's Feast** *(Party Feast)* | DC 15 SUR | Any | 1x Fresh Meat, 2x Wild Herbs *(or Alpine)*, 1x Rations, 2x Water | **Forager's Feast**: `+@prof + 1d4` Temp HP *(Party)* + Advantage on next CON save *(Party)*. | **Grand Feast**: `+@prof + 2d4` Temp HP *(Party)* + Advantage on next CON save *(Party)* + DC 12 check to remove 1 Exhaustion *(Party)*. | Feeds Whole Party.<br>Food & Water.<br>Spoils in 3 rests. |
 
@@ -163,7 +163,7 @@ These recipes require foraged provisions native to specific biomes and provide t
 
 #### Glowcap Skillet *(Poison Resistance)*
 *Bioluminescent swamp caps seared with forest mushrooms.*
-- **DC:** 11 Survival (Swamp, Underdark)
+- **DC:** 11 Survival (Swamp)
 - **Ingredients:** 1x Glowcap Mushroom, 2x Edible Mushrooms
 - **Standard:** Resistance to **Poison** damage until the end of the next **Short Rest**.
 - **Ambitious:** Resistance to **Poison** damage until the next **Long Rest**.
