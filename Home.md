@@ -57,7 +57,6 @@
 | [Ionrift Quartermaster](https://github.com/ionrift-gm/ionrift-quartermaster) | Terrain-aware loot generation |
 | [Ionrift Cursewright](https://ionrift.cloud/module-shelf/) | Cursed items and homebrew author ✦ |
 | [Ionrift Quiz Night](https://github.com/ionrift-gm/ionrift-quiz-night) | Live campaign quizzes |
-| [Ionrift Animator](https://github.com/ionrift-gm/ionrift-daggerheart-animator) | Daggerheart attack animations |
 | [Ionrift Waterline](https://github.com/ionrift-gm/ionrift-waterline) | Animated water and region FX |
 
 ✦ Premium or Early Access for Patreon members: installs from the [Module Shelf](https://ionrift.cloud/module-shelf/)
