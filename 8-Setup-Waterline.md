@@ -62,27 +62,30 @@ Select any water region from the Waterline Panel to tune its live shader paramet
 
 ## Token Wakes & Ripples
 
-Tokens moving across water emit dynamic expanding wake ripples with fluid displacement.
+Tokens moving across water emit expanding wake ripples with fluid displacement. Configure them on the **Ripples** tab in the Waterline Panel.
 
-<img src="images/waterline/waterline-wake-tuning.png" alt="Wake and ripples tuning panel with token motion dampening and wave decay" width="700" />
+<img src="images/waterline/waterline-wake-tuning.png" alt="Waterline Ripples tab showing display mode, wave shape, and lifetime sliders" width="700" />
 
 ### Wake Controls
 
-- **Wake Strength**: Peak amplitude of expanding bow and stern waves.
-- **Ripple Frequency**: Spacing between concentric wave rings shed during movement.
-- **Wave Decay**: How rapidly ripples dissipate after a token comes to a stop.
-- **Vertical Elevation Bounds**: Flying tokens with elevation above water level automatically suppress wakes.
-- **Per-Token Suppression**: The Token Config sheet provides a **No water ripples** toggle under the Identity tab for levitating, ethereal, or ghostly creatures.
+- **Token ripples**: Turns token ripples on or off for everyone in the world.
+- **Display Mode**: Selects Refraction, Crest rings, or Combined (Refraction + Rings).
+- **Shape & Motion Sliders**: Adjusts lifetime, start and max radius, ring count, strength, wave dispersion, and trail timing.
+- **Preset**: Saves and loads named presets for those display and shape sliders.
+- **Reset Default Physics**: Restores the ripple sliders to their defaults.
+- **Elevation & Flight**: Tokens above the water and creatures that are flying leave no ripples.
+- **No water ripples**: Toggle on the Token sheet (**Identity** tab) that suppresses ripples for that token only.
 
 ## Module Settings
 
-Access global defaults and rendering behavior in **Game Settings** > **Configure Settings** > **Ionrift Waterline**.
+Open **Game Settings** > **Configure Settings** > **Ionrift Waterline**.
 
 <img src="images/waterline/waterline-settings.png" alt="Waterline module settings in Foundry VTT" width="700" />
 
-- **Performance Tier**: Select High, Balanced, or Low quality to scale shader sample passes for lower-spec GPUs.
-- **Token Wakes Enabled**: Global toggle for wake simulation.
-- **Sample Rate / Resolution**: Controls offscreen buffer detail for edge-distance and SDF maps.
+- **Open Waterline**: Opens the Waterline Panel.
+- **Support Links**: Shortcuts to Discord, bug reports, and the wiki.
+
+Waterline has no quality tier or sample-rate settings. All water region and ripple controls live in the Waterline Panel.
 
 ## Troubleshooting
 
