@@ -27,6 +27,9 @@
 * **[Setup: Quartermaster](10-Setup-Quartermaster)**
 * **[Setup: Cursewright](11-Setup-Cursewright)**
 
+### Bloodshed
+* **[Setup: Bloodshed](20-Setup-Bloodshed)**
+
 ### Waterline & Quiz Night
 * **[Setup: Waterline](8-Setup-Waterline)**
 * **[Setup: Quiz Night](16-Setup-Quiz-Night)**

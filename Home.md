@@ -42,6 +42,9 @@
 ### Voice (Proximity Audio) ✦
 - **[Setup: Voice](19-Setup-Voice)**: Installation, Discord bridge, shouting, whispers, and acoustics
 
+### Bloodshed (Combat Splatter)
+- **[Setup: Bloodshed](20-Setup-Bloodshed)**: Installation, presets, and settings
+
 ### Waterline (Water FX)
 - **[Setup: Waterline](8-Setup-Waterline)**: Installation, detection, and FX configuration
 
